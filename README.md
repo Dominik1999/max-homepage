@@ -1,89 +1,126 @@
 # 925law – Kanzlei-Homepage
 
-Zweisprachige Ein-Seiten-Website (Deutsch / Englisch) für Rechtsanwalt Max Englhard, Berlin.
-Statisches HTML, selbst gehostete Schriften, ein PHP-Skript für das Kontaktformular.
+Zweisprachige Website (Deutsch / Englisch) für Rechtsanwalt Max Englhard, Berlin.
+Statisches HTML aus einem Python-Generator, selbst gehostete Schriften, ein PHP-Skript für das Kontaktformular.
 Produktiv-Hosting: Hetzner Webhosting. Vorschau: GitHub Pages (siehe unten).
-Englisch ist die Standardsprache unter `925law.de/`, Deutsch liegt unter `925law.de/de/`
-(seit 2026-11-23; `.htaccess` leitet alte `/en/`-Adressen weiter).
+Englisch liegt unter `925law.de/`, Deutsch unter `925law.de/de/` (`.htaccess` leitet alte `/en/`-Adressen weiter).
+Gestaltung: freigegebener Entwurf A, Farbe Koralle (Stand 30.11.2026).
 
-## Ordner
+## Seiten
+
+| Deutsch | Englisch |
+|---|---|
+| `/de/` Startseite | `/` |
+| `/de/wirtschafts-und-vertragsrecht.html` | `/business-and-contract-law.html` |
+| `/de/arbeitsrecht-arbeitgeber.html` | `/employment-law-employers.html` |
+| `/de/arbeitsrecht-beschaeftigte.html` | `/employment-law-employees.html` |
+| `/de/beamtenrecht.html` | `/civil-service-law.html` |
+| `/de/ratgeber/` (Leitfäden + 14 Faustregeln) | `/guides/` |
+| `/de/ratgeber/kuendigung-erhalten.html` | `/guides/dismissal-first-steps.html` |
+| `/de/ratgeber/aufhebungsvertrag-pruefen.html` | `/guides/termination-agreement.html` |
+| `/de/ratgeber/freelancer-vertrag-pruefen.html` | `/guides/freelance-contract-review.html` |
+| `/de/ratgeber/kunde-zahlt-nicht.html` | `/guides/unpaid-invoice.html` |
+| `/de/impressum.html`, `/de/datenschutz.html` | `/impressum.html`, `/datenschutz.html` |
+
+Jede Seite außer Impressum, Datenschutz und `/404.html` endet mit dem Kontaktformular (`#kontakt`, `#contact`).
+`/404.html` (zweisprachig, `noindex`, nicht in der Sitemap) zeigt der Server bei unbekannten Adressen (`ErrorDocument`).
+
+Kontaktformular: Mit JavaScript sendet `script.js` per `fetch` und zeigt Lade-, Erfolgs- und Fehlerzustand.
+Ohne JavaScript prüft der Browser die Pflichtfelder, `kontakt.php` leitet auf die Seite zurück, von der das Formular
+kam (`?sent=1#form-thanks` bzw. `?error=…#form-status`), und das CSS blendet die Meldung über `:target` ein.
+Rate-Limit: `kontakt.php` speichert die gehashte IP in `~/tmp/925law-rl/` (ersatzweise im gesperrten Ordner
+`public_html/.925law-rl/`); der tägliche Cronjob löscht Dateien älter als 24 Stunden. Daraus folgt die Frist
+„spätestens 48 Stunden“ in der Datenschutzerklärung (Ziffer 5): Cronjob deshalb in der konsoleH täglich laufen lassen.
+
+## Ordner und Quellen
 
 | Ordner / Datei | Zweck |
 |---|---|
+| `bearbeiten/seiten/de/…`, `bearbeiten/seiten/en/…` | **Texte und Aufbau jeder Seite**, eine Datei je Seite. Der Pfad bestimmt die Adresse (siehe unten). |
+| `bearbeiten/seiten/rahmen.json` | Texte des Seitenrahmens je Sprache: Kopfzeile, Menü, Kontaktformular, Fußzeile, Standardtext über dem Formular. |
+| `bearbeiten/recht/` | **Einzige Quelle für Impressum und Datenschutzerklärung** (vier Textdateien, nur Inhalt ab `<h1>`). |
+| `bearbeiten/build_site.py` | Generator: schreibt alle Seiten, `sitemap.xml`, `robots.txt`, `.htaccess` nach `website/` und prüft sie. Nur Python 3, keine Zusatzpakete. |
+| `bearbeiten/build_legal.py` | Teil des Generators: liest die Rechtstexte und listet offene `TODO(Max)`-Punkte. |
+| `bearbeiten/htaccess.template` | Vorlage für `website/.htaccess` (HTTPS, Sicherheits-Header, CSP, Caching). |
 | `website/` | Die fertige Seite. Inhalt 1:1 in den Webroot (`public_html`) bei Hetzner laden. |
-| `website/.htaccess` | Server-Einstellungen: HTTPS-Zwang, Sicherheits-Header, Content-Security-Policy, Caching. Wird vom Generator erzeugt. |
-| `website/site.css` | **Einzige Quelle für die Gestaltung** aller sechs Seiten: Farben, Schriften, Marke, Sprachumschalter, Footer (Abschnitt „Gemeinsam“) und das Layout der Startseite. Wird direkt bearbeitet. |
-| `website/legal.css` | Ergänzung für die vier Rechtsseiten (Kopfzeile, Textspalte, Überschriften). Wird nach `site.css` geladen und direkt bearbeitet. |
-| `website/fonts.css` | Einbindung der selbst gehosteten Schriften aus `website/fonts/`. |
-| `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + kurze Eingangsbestätigung. |
-| `bearbeiten/925law.html` | **Einzige Quelle für die Startseiten-Texte** (Wörterbuch `I18N` im `<script>`, je `de` und `en`). |
-| `bearbeiten/build_site.py` | Generator: schreibt `website/index.html` (Englisch, Startseite), `website/de/index.html` (Deutsch), die vier Rechtsseiten, `sitemap.xml`, `robots.txt`, `.htaccess`. |
-| `bearbeiten/recht/` | **Einzige Quelle für Impressum und Datenschutzerklärung** (deutsch und englisch): eine Vorlage, vier Textdateien. |
-| `bearbeiten/build_legal.py` | Teil des Generators: baut aus `bearbeiten/recht/` die vier Rechtsseiten. Wird von `build_site.py` aufgerufen. |
-| `bearbeiten/htaccess.template` | Vorlage für `.htaccess`; die CSP-Hashes der Inline-Scripts setzt der Generator ein. |
+| `website/site.css` | **Einzige Quelle für die Gestaltung** aller Seiten. Wird direkt bearbeitet. |
+| `website/script.js` | **Einziges Script**: Menü, Kontaktformular (Prüfung, Versand per `fetch`, Lade-/Erfolgs-/Fehlerzustand, `fill_ms`), Inhaltsverzeichnis, aufklappbare Blöcke. Wird direkt bearbeitet. |
+| `website/fonts.css`, `website/fonts/` | Selbst gehostete Schriften (Archivo, IBM Plex Sans). |
+| `website/portrait-sw.webp`, `website/portrait-klein.webp` | Porträt in „Über mich“ und rundes Foto im Steckbrief der Startseite (192 × 192). |
+| `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + kurze Eingangsbestätigung. Eigenständig, direkt bearbeiten. |
 | `bearbeiten/fetch_fonts.py` | Lädt die Schriftdateien nach und prüft ihre Prüfsummen. Nur nötig, falls `website/fonts/` je leer ist. |
-| `tasks/review-2026-11-03.md` | Technischer Review mit allen Befunden (Datei + Zeile). |
-| `tasks/todo.md` | Was davon umgesetzt ist und was bewusst offen bleibt. |
-| `UEBERGABE.txt` | Ursprüngliche Übergabe-Notiz des Erstellers. |
+| `bearbeiten/build_og.py` | Erzeugt die Vorschaubilder für geteilte Links (`website/og-925law-de.png`, `og-925law-en.png`, 1200 × 630) im Koralle-Design; Texte stehen oben im Skript, Farben kommen aus `site.css`. Braucht pillow, fonttools, brotli, uharfbuzz (Anleitung im Skript). Danach `build_site.py`. |
+| `bearbeiten/server/logs_aufraeumen.php` | Cronjob (täglich, liegt auf dem Server in `~/cron/`): löscht Zugriffsprotokolle nach 7 Tagen und die Rate-Limit-Dateien des Formulars nach 24 Stunden. |
+
+### Quelldateien der Seiten
+
+Adresse aus dem Pfad: `seiten/de/index.html` → `/de/`, `seiten/de/beamtenrecht.html` → `/de/beamtenrecht.html`,
+`seiten/de/ratgeber/index.html` → `/de/ratgeber/`, `seiten/de/ratgeber/<name>.md` → `/de/ratgeber/<name>.html`;
+unter `seiten/en/` dasselbe ohne `/de` (Englisch liegt im Wurzelverzeichnis).
+
+**`.html`-Dateien** enthalten den Inhalt der Seite (alles innerhalb von `<main>`, ohne Kontaktbereich) und oben einen
+Kommentar mit Angaben:
+
+```
+<!--
+titel: Text für <title> und Vorschau (je Seite eindeutig)
+beschreibung: Meta-Description (je Seite eindeutig, möglichst ≤ 155 Zeichen)
+paar: gemeinsamer Name der deutschen und englischen Fassung (ergibt hreflang und Sprachumschalter)
+kontakt_text: Absatz 1 über dem Formular || Absatz 2   (fehlt die Angabe: Standardtext aus rahmen.json)
+kontakt_hinweis: Satz unter den Kontaktdaten          (fehlt die Angabe: Standardtext aus rahmen.json)
+kontakt: ohne-tint      (optional: Kontaktbereich ohne farbigen Grund; „keine“ = ohne Formular)
+robots: noindex         (optional: nicht indexieren, nicht in der Sitemap)
+nav: ratgeber           (optional: markiert „Ratgeber“ in der Navigation als aktuelle Seite)
+-->
+```
+
+Häufige Bausteine (Klassen stehen in `site.css`): `services` (Leistungsliste), `cases` (Typische Situationen),
+`steps` (Ablauf; `steps-5` für fünf Schritte), `cost-note`, `faq` (Häufige Fragen als `<details>`), `numbered`.
+Die Wertzeile unter der H1 der Startseite ist `<p class="hero-value">`, der Kasten rechts daneben `<aside class="certificate">`
+(Stempel, Kanzleiangaben, Fotozeile `cert-person`); beides direkt in `seiten/de/index.html` bzw. `seiten/en/index.html` ändern.
+
+**`.md`-Dateien** sind Ratgeber-Artikel in einfachem Markdown: Kopf zwischen `---` (`titel`, `beschreibung`, `paar`,
+`rubrik`, `stand`), dann `# Überschrift`, Autorzeile, ein Kasten `> **Das Wichtigste in Kürze**` mit `> - Punkten`,
+Absätze, `## Zwischenüberschriften`, Listen (`- …`, `1. …`), `**fett**`, `[Link](/pfad)`, `*kursiv*`
+(ein ganzer kursiver Absatz am Ende wird zum Hinweis „ersetzt keine Beratung“) und `_Begriff_` für deutsche
+Fachbegriffe im englischen Text (kursiv mit `lang="de"`). Das Inhaltsverzeichnis entsteht aus den `##`-Überschriften.
 
 ## Texte ändern
 
-1. `bearbeiten/925law.html` öffnen, im `I18N`-Wörterbuch den Text ändern (beide Sprachen).
-2. Neu erzeugen:
-   ```sh
-   pip install beautifulsoup4      # einmalig
-   python3 bearbeiten/build_site.py
-   ```
+1. Die Quelldatei in `bearbeiten/seiten/` (oder `rahmen.json`, `recht/`) ändern. Deutsch und Englisch gemeinsam pflegen.
+2. Neu erzeugen: `python3 bearbeiten/build_site.py`
 3. `website/` hochladen.
 
-Zwei Wörterbuch-Einträge sind optional; ist der Wert leer (`""`), erscheint die Zeile gar nicht:
+Der Generator setzt automatisch: `<head>` mit Titel, Description, Canonical, hreflang (de/en/x-default), Open Graph,
+strukturierte Daten (JSON-LD: `Attorney` auf den Startseiten, `FAQPage` auf Seiten mit sichtbaren Fragen und mit
+genau deren Text, `BreadcrumbList` auf Unterseiten, `Article` bei Ratgeber-Artikeln), Kopfzeile, Kontaktbereich,
+Fußzeile, typografische Anführungszeichen in englischen Artikeln, `<lastmod>` in der Sitemap, geschützte Leerzeichen nach `§`, `Abs.`, `Nr.` und vor `€`, die Sitemap und `?v=`-Prüfsummen an CSS, JS
+und Bildern (Cache-Busting).
 
-- `contact_phone` – Telefonnummer (Seitenleiste, Kopfzeile, Kontaktblock, strukturierte Daten). Derzeit leer.
-- `form_response_time` – Zusage „Antwort innerhalb eines Werktags.“ unter dem Senden-Button. Leeren, falls die Zusage nicht gelten soll.
+Er **bricht ab**, wenn eine Seite Google Fonts, einen `<style>`-Block, ein `style`-Attribut, ein ausführbares
+Inline-Script oder einen Inline-Event-Handler enthält, nicht genau eine `<h1>` hat, ungültiges JSON-LD erzeugt,
+einen Gedankenstrich (—) im sichtbaren Text hat (Rechtstexte ausgenommen), einen toten internen Link oder eine
+fehlende Sprungmarke enthält, das Kontaktformular unvollständig ist, zwei Seiten denselben Titel bzw. dieselbe
+Description haben, ein Titel länger als 65 oder eine Description länger als 155 Zeichen ist.
+Titel-Schema: „Thema in Berlin | 925law“.
 
-Die Anschrift (Kaiserkorso 2, 12101 Berlin) steht fest im Markup von `925law.html` (Seitenleiste, Kontaktblock, Footer)
-und in `build_site.py` (strukturierte Daten); bei einem Umzug an allen Stellen und im Impressum ändern.
+### Gestaltung und Verhalten ändern
 
-Der Generator bricht ab, wenn die Ausgabe Google Fonts enthalten würde oder ein
-Übersetzungsschlüssel fehlt. `kontakt.php` ist eine eigenständige Datei in `website/` und
-wird direkt bearbeitet. Nach jeder Änderung an Inline-Scripts den Generator erneut laufen
-lassen, damit die CSP-Hashes in `.htaccess` stimmen.
+`website/site.css` bzw. `website/script.js` direkt bearbeiten und danach `python3 bearbeiten/build_site.py`
+ausführen (neue Prüfsumme an den Links, sonst sehen wiederkehrende Besucher bis zu einem Tag die alte Datei).
 
-### Gestaltung ändern (CSS)
-
-Das CSS steht nicht mehr in den HTML-Dateien, sondern einmal in `website/site.css` (alle
-Seiten) und `website/legal.css` (nur Rechtsseiten). Eine Farbe, Schrift oder Abstandsregel
-wird dort an einer Stelle geändert und gilt für alle Seiten, die sie betrifft.
-
-1. `website/site.css` bzw. `website/legal.css` bearbeiten. Regeln, die mit `.home` beginnen,
-   gelten nur für die Startseiten (der Kommentar am Dateianfang erklärt den Aufbau).
-2. `python3 bearbeiten/build_site.py` ausführen. Der Generator hängt die Prüfsumme jeder
-   CSS-Datei als `?v=…` an die Links in den sechs Seiten. Ohne diesen Schritt zeigen Browser
-   von wiederkehrenden Besuchern bis zu einem Tag lang das alte CSS.
-3. `website/` hochladen (die CSS-Dateien und die HTML-Dateien).
-
-Im HTML sind weder `<style>`-Blöcke noch `style="…"`-Attribute erlaubt: die
-Content-Security-Policy lässt nur die eigenen CSS-Dateien zu (`style-src 'self'`), und der
-Generator bricht ab, falls doch eines in der Ausgabe steht.
+Die Content-Security-Policy erlaubt nur eigene Dateien (`script-src 'self'; style-src 'self'`): keine Inline-Scripts
+(einzige Ausnahme: JSON-LD, das nicht ausgeführt wird), keine `<style>`-Blöcke, keine `style="…"`-Attribute.
 
 ## Impressum und Datenschutzerklärung ändern
 
-Die vier Rechtsseiten (englisch: `website/impressum.html`, `website/datenschutz.html`;
-deutsch: `website/de/impressum.html`, `website/de/datenschutz.html`) werden erzeugt. **Nicht in `website/` bearbeiten**, die Dateien
-werden beim nächsten Lauf überschrieben.
+Text in `bearbeiten/recht/` ändern (`impressum.de.html`, `impressum.en.html`, `datenschutz.de.html`,
+`datenschutz.en.html`; deutsche Fassung maßgeblich, englische nachziehen), dann neu erzeugen. Kopf, Kopfzeile und
+Fußzeile kommen aus demselben Rahmen wie alle Seiten. Die Rechtsseiten sind `noindex` und nicht in der Sitemap.
 
-1. Text in `bearbeiten/recht/` ändern: `impressum.de.html`, `impressum.en.html`,
-   `datenschutz.de.html`, `datenschutz.en.html`. Die Dateien enthalten nur den Inhalt ab der
-   Überschrift, als normales HTML. Jede Änderung am deutschen Text in der englischen Datei
-   nachziehen (die englische Fassung ist eine Übersetzung, die deutsche ist maßgeblich).
-2. Kopf und Fuß aller vier Seiten stehen einmal in `bearbeiten/recht/vorlage.html`, die
-   Gestaltung in `website/site.css` und `website/legal.css` (siehe „Gestaltung ändern“).
-3. `python3 bearbeiten/build_site.py` ausführen, `website/` hochladen.
-
-Offene Punkte stehen als Kommentar `<!-- TODO(Max): … -->` direkt an der betroffenen Stelle
-in den Textdateien. Sie erscheinen nicht auf der Website, der Generator listet sie aber bei
-jedem Lauf auf. Vor dem Livegang mit `python3 bearbeiten/build_site.py --final` bauen: dieser
-Aufruf bricht ab, solange noch ein solcher Punkt offen ist.
+Offene Punkte stehen als Kommentar `<!-- TODO(Max): … -->` direkt an der betroffenen Stelle in den Textdateien. Sie
+erscheinen nicht auf der Website, der Generator listet sie aber bei jedem Lauf auf. Vor dem Livegang mit
+`python3 bearbeiten/build_site.py --final` bauen: dieser Aufruf bricht ab, solange noch ein solcher Punkt offen ist.
 
 ## Vorschau auf GitHub Pages
 
@@ -103,8 +140,18 @@ macOS-Schlüsselbund (einmalig: `security add-internet-password -s www778.your-s
 löscht das Skript nicht.
 
 Bis zum Livegang ist die Seite per Passwort geschützt (`PASSWORD_PROTECT = True` in
-`bearbeiten/build_site.py`, Zugangsdaten in `public_html/.htpasswd` auf dem Server). Zum
-Livegang auf `False` setzen, neu generieren, hochladen.
+`bearbeiten/build_site.py`). Die Zugangsdaten liegen in `public_html/.htpasswd` (geprüft am 30.11.2026 mit
+`--list`; `/usr/www/users/e3ersy/` in `.htaccess` ist bei Hetzner der Webroot `public_html`); `.htaccess` sperrt
+den Abruf der Datei. Zum Livegang auf `False` setzen, neu generieren, hochladen.
+
+Offen (bewusst nicht umgesetzt): Der Passwortdialog kann beim allerersten Aufruf über `http://` erscheinen, weil
+Apache die Anmeldung vor der HTTPS-Weiterleitung prüft. Ein `<If "%{HTTPS} == 'on'">` um den Anmeldeblock würde in
+Apache 2.4 nach den `<FilesMatch>`-Regeln ausgewertet und deren Sperren (z. B. `.json`, `.htpasswd`) für
+angemeldete Nutzer aufheben; ohne Test auf dem Server deshalb nicht eingebaut. Betrifft nur die Zeit bis zum Livegang.
+
+Auf dem Server liegen noch Dateien der alten Fassung, die nicht mehr verwendet werden (das Skript löscht nichts):
+`legal.css`, `portrait.webp`, `og-image.png`, `og-image-en.png` sowie der Ordner `entwuerfe/` (Entwürfe, hinter dem
+Passwort). Vor dem Livegang von Hand löschen.
 
 ## Vor dem Livegang
 

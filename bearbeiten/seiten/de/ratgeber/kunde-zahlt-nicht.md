@@ -1,0 +1,83 @@
+---
+titel: Kunde zahlt nicht: Mahnung, Mahnbescheid, Klage | 925law
+beschreibung: Rechnung offen? Wann Verzug eintritt, welche Zinsen und 40-Euro-Pauschale Sie verlangen können, Mahnbescheid, Klage, Verjährung: Schritt für Schritt.
+paar: artikel-zahlung
+rubrik: Geschäftsleben
+stand: 2026-11-25
+---
+# Kunde zahlt nicht: Ihre Schritte von der Mahnung bis zum Vollstreckungstitel
+
+Max Englhard, Rechtsanwalt, Berlin · Stand: November 2026
+
+> **Das Wichtigste in Kürze**
+> - Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist ein Unternehmer als Kunde automatisch in Verzug. Mit einer Mahnung geht es schneller.
+> - Ab Verzug schulden Unternehmer **9 Prozentpunkte über dem Basiszinssatz** und eine **Pauschale von 40 €**. Beispiel: Im zweiten Halbjahr 2026 lag der Basiszinssatz bei 1,52 %, der Verzugszins also bei 10,52 % pro Jahr.
+> - Der gerichtliche Mahnbescheid ist ein günstiger Weg zum Vollstreckungstitel, wenn der Kunde nicht widerspricht.
+> - Die meisten Forderungen verjähren in drei Jahren ab Jahresende. **Am 31. Dezember jedes Jahres verjähren in der Regel die Forderungen, die drei Jahre zuvor entstanden sind.**
+
+Eine offene Rechnung ist für Selbstständige und kleine Unternehmen schnell ein Liquiditätsproblem. Mit einem klaren Ablauf lässt sich vieles ohne Gericht lösen. Wenn nicht, sind die Schritte bis zum Vollstreckungstitel, etwa einem Vollstreckungsbescheid oder Urteil, klar geregelt.
+
+## Schritt 1: Wann ist der Kunde in Verzug?
+
+Auf den Verzug kommt es an, denn erst ab dann schuldet der Kunde Zinsen und Ersatz weiterer Kosten. In Verzug gerät er auf drei Wegen:
+
+- **Mahnung:** Zahlt der Kunde nach Fälligkeit auf eine Mahnung nicht, ist er ab der Mahnung in Verzug (§ 286 Abs. 1 BGB).
+- **Kalenderdatum:** Ist für die Zahlung ein Termin nach dem Kalender bestimmt, etwa im Vertrag „zahlbar bis 15. Dezember“, braucht es keine Mahnung (§ 286 Abs. 2 Nr. 1 BGB). Ein Datum, das Sie nur einseitig auf die Rechnung schreiben, sollten Sie dafür nicht ohne Weiteres genügen lassen; mahnen Sie nach Ablauf sicherheitshalber.
+- **30-Tage-Regel:** Bei Entgeltforderungen tritt Verzug spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ein (§ 286 Abs. 3 BGB). Gegenüber Verbrauchern gilt das nur, wenn die Rechnung auf diese Folge besonders hinweist.
+
+Eine Mahnung braucht keine bestimmte Form, sollte aber beweisbar zugehen, etwa per Einschreiben, per Bote oder per E-Mail, deren Eingang der Kunde bestätigt. Nennen Sie Rechnungsnummer, Betrag und eine kurze Zahlungsfrist. Eine Kaskade aus drei Mahnungen schreibt das Gesetz nicht vor.
+
+## Schritt 2: Zinsen und Pauschale berechnen
+
+Während des Verzugs ist eine Geldschuld zu verzinsen. Der Zinssatz beträgt fünf Prozentpunkte über dem Basiszinssatz (§ 288 Abs. 1 BGB), bei Geschäften ohne Beteiligung eines Verbrauchers neun Prozentpunkte (§ 288 Abs. 2 BGB). Der Basiszinssatz wird zum 1. Januar und 1. Juli jedes Jahres angepasst (§ 247 BGB); den jeweils geltenden Wert veröffentlicht die Deutsche Bundesbank. Beispiel: Vom 1. Juli bis 31. Dezember 2026 betrug er 1,52 %. Daraus ergaben sich in diesem Zeitraum 10,52 % pro Jahr im Geschäftsverkehr und 6,52 % gegenüber Verbrauchern.
+
+Gegenüber Unternehmern können Sie zusätzlich eine Pauschale von 40 € verlangen, auch für Abschlagszahlungen (§ 288 Abs. 5 BGB). Sie wird auf spätere Rechtsverfolgungskosten angerechnet. Eine im Voraus vereinbarte Klausel, die Verzugszinsen ausschließt, ist unwirksam (§ 288 Abs. 6 BGB).
+
+Ist der Kunde bereits in Verzug, kann er verpflichtet sein, Ihnen auch die Kosten eines Anwalts, den Sie danach beauftragen, als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG (§§ 280 Abs. 1 und 2, 286 BGB, § 288 Abs. 4 BGB); die 40-€-Pauschale wird darauf angerechnet (§ 288 Abs. 5 Satz 3 BGB). Die Kosten der ersten Mahnung, die den Verzug erst begründet, gehören nicht dazu, weil sie vor Verzugseintritt entstehen.
+
+## Schritt 3: Letzte Zahlungsaufforderung
+
+Bevor Sie das Gericht einschalten, lohnt sich oft ein letztes Schreiben mit konkreter Frist und der Ankündigung gerichtlicher Schritte, auf Wunsch von einer Anwaltskanzlei. Ist der Betrag streitig, weil der Kunde Mängel rügt, sollten Sie die Einwände vor dem nächsten Schritt prüfen lassen.
+
+## Schritt 4: Gerichtliches Mahnverfahren
+
+Für Geldforderungen in Euro gibt es das gerichtliche Mahnverfahren (§ 688 Abs. 1 ZPO). Der Antrag wird online gestellt, in Berlin und Brandenburg beim Zentralen Mahngericht am Amtsgericht Wedding. Das Gericht prüft nicht, ob die Forderung besteht (§ 692 Abs. 1 Nr. 2 ZPO). Das Verfahren ist deshalb meist schneller und günstiger als eine Klage.
+
+So läuft es ab:
+
+1. **Mahnbescheid:** Das Gericht stellt ihn dem Schuldner zu. Er hat zwei Wochen Zeit, zu zahlen oder zu widersprechen (§ 692 Abs. 1 Nr. 3 ZPO). Möglich ist ein Widerspruch, solange kein Vollstreckungsbescheid verfügt ist (§ 694 Abs. 1 ZPO).
+2. **Vollstreckungsbescheid:** Widerspricht der Schuldner nicht, beantragen Sie den Vollstreckungsbescheid (§ 699 ZPO), spätestens innerhalb von sechs Monaten ab Zustellung des Mahnbescheids (§ 701 ZPO). Er steht einem vorläufig vollstreckbaren Versäumnisurteil gleich (§ 700 Abs. 1 ZPO) und ist ein Vollstreckungstitel (§ 794 Abs. 1 Nr. 4 ZPO). Gegen ihn ist binnen zwei Wochen Einspruch möglich (§§ 700 Abs. 1, 339 Abs. 1 ZPO).
+3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO), nach einem Einspruch von Amts wegen (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
+
+Das Mahnverfahren findet nicht statt, wenn die Forderung von einer noch nicht erbrachten Gegenleistung abhängt (§ 688 Abs. 2 Nr. 2 ZPO). Rechnen Sie fest mit Einwänden des Kunden, ist oft die direkte Klage der kürzere Weg.
+
+## Schritt 5: Klage
+
+Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht, vor dem Anwaltszwang herrscht (§ 78 Abs. 1 ZPO). Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Ein Urteil zu Ihren Gunsten ist ein Vollstreckungstitel, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
+
+## Verjährung im Blick behalten
+
+Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB). Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und Sie von den Umständen und dem Schuldner Kenntnis hatten (§ 199 Abs. 1 BGB). Beispiel: Eine Forderung, die im März 2026 entstanden ist und deren Schuldner Sie kennen, verjährt danach in der Regel mit Ablauf des 31. Dezember 2029.
+
+Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird sie unter anderem durch Klageerhebung oder die Zustellung eines Mahnbescheids (§ 204 Abs. 1 Nr. 1, 3 BGB). Wird der Mahnbescheid demnächst zugestellt, wirkt die Hemmung schon ab Eingang des Antrags (§ 167 ZPO). Ein Anerkenntnis des Schuldners, etwa eine Abschlagszahlung, lässt die Verjährung neu beginnen (§ 212 Abs. 1 Nr. 1 BGB).
+
+## Checkliste: offene Rechnung
+
+1. Fälligkeit und Zugang der Rechnung dokumentieren.
+2. Verzug klären: Mahnung, Kalenderdatum oder 30-Tage-Regel.
+3. Mahnung mit kurzer Frist, beweisbar zustellen.
+4. Zinsen (B2B 9 Prozentpunkte über Basiszins) und 40 € Pauschale berechnen.
+5. Einwände des Kunden prüfen: Mängel, Abnahme, Gegenforderungen?
+6. Letzte Zahlungsaufforderung, gegebenenfalls anwaltlich.
+7. Mahnbescheid beantragen oder direkt klagen.
+8. Nach Ablauf der Widerspruchsfrist Vollstreckungsbescheid beantragen (innerhalb von sechs Monaten).
+9. Verjährung prüfen, besonders zum Jahresende.
+10. Unterlagen sammeln: Vertrag, Leistungsnachweis, Rechnung, Mahnung, E-Mails.
+
+## Wann Sie anwaltliche Hilfe holen sollten
+
+Wenn der Kunde Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist der Schuldner schon in Verzug, kann er verpflichtet sein, die Kosten eines anwaltlichen Schreibens als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG.
+
+Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) setze ich Forderungen außergerichtlich und gerichtlich durch, für Unternehmen, Gründer und Freelancer. Im Erstgespräch prüfe ich Ihre Unterlagen und sage Ihnen, welchen Weg ich empfehle und womit Sie bei den Kosten rechnen müssen. Es kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+
+*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im November 2026. Er ersetzt keine Beratung im Einzelfall. Der Basiszinssatz ändert sich jeweils zum 1. Januar und 1. Juli; den aktuellen Wert veröffentlicht die Deutsche Bundesbank.*

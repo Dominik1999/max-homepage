@@ -6,12 +6,12 @@ require valid-user
 
 # 925law – Apache-Konfiguration für Hetzner Webhosting
 # Diese Datei wird von bearbeiten/build_site.py nach website/.htaccess geschrieben.
-# Die CSP-Hashes der Inline-Scripts ('sha256-C1ewGlMS13UGy/AI4JpUNSO5DLRUjgXcu4hyAj3zfaY=' 'sha256-anTfkC3ipv9kMOHHB3YP6GKK/XeeacamS2u6BA1trLk=' 'sha256-eaocm8GkW/PDQNWQ2U6oQDJ8STBkwTWO9Jpw+5RGGRI=' 'sha256-y9m4+5IEQG61UE0BNX1cXGxfHmTTfdKfhuwT12kg/XU=') berechnet der Generator aus den
-# fertigen HTML-Dateien. Nach JEDER Änderung an Inline-Scripts neu generieren.
-# CSS ist nur aus eigenen Dateien erlaubt (style-src 'self'): kein <style>-Block und kein
-# style-Attribut im HTML, sonst verwirft der Browser sie.
+# Scripts und CSS sind nur aus eigenen Dateien erlaubt (script-src 'self', style-src 'self'):
+# kein Inline-Script (außer JSON-LD, das nicht ausgeführt wird), kein <style>-Block und kein
+# style-Attribut im HTML. Der Generator prüft das bei jedem Lauf.
 
 Options -Indexes -MultiViews
+ErrorDocument 404 /404.html
 ServerSignature Off
 AddDefaultCharset UTF-8
 
@@ -23,11 +23,11 @@ AddDefaultCharset UTF-8
   RewriteRule ^ https://925law.de%{REQUEST_URI} [R=301,L,NE]
 
   # Quell-/Arbeitsdateien niemals ausliefern, falls versehentlich hochgeladen
-  RewriteRule ^(bearbeiten|tasks|\.git|\.github)(/|$) - [F,L]
+  RewriteRule ^(bearbeiten|tasks|\.git|\.github|\.925law-rl)(/|$) - [F,L]
 
   # Englisch liegt seit 2026-11 auf / (vorher /en/), Deutsch auf /de/: alte EN-Links weiterleiten
-  RewriteRule ^en/?$ / [R=301,L]
-  RewriteRule ^en/(impressum|datenschutz)\.html$ /$1.html [R=301,L]
+  RewriteRule ^en/(index\.html)?$ / [R=301,L]
+  RewriteRule ^en/(.+)$ /$1 [R=301,L]
 </IfModule>
 
 <FilesMatch "\.(py|md|bak|orig|sh|sql|log|ini|env|template|lock|json)$">
@@ -49,17 +49,17 @@ AddDefaultCharset UTF-8
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
   Header always set Cross-Origin-Opener-Policy "same-origin"
-  Header always set Content-Security-Policy "default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self' 'sha256-C1ewGlMS13UGy/AI4JpUNSO5DLRUjgXcu4hyAj3zfaY=' 'sha256-anTfkC3ipv9kMOHHB3YP6GKK/XeeacamS2u6BA1trLk=' 'sha256-eaocm8GkW/PDQNWQ2U6oQDJ8STBkwTWO9Jpw+5RGGRI=' 'sha256-y9m4+5IEQG61UE0BNX1cXGxfHmTTfdKfhuwT12kg/XU='; connect-src 'self'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; upgrade-insecure-requests"
 
   # Caching: Schriften/Bilder lange, CSS einen Tag, HTML kurz
   <FilesMatch "\.(woff2|png|webp|svg|ico)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  # Die CSS-Dateien heißen immer gleich, deshalb kein "immutable". Der Generator hängt ihre
+  # CSS und JavaScript heißen immer gleich, deshalb kein "immutable". Der Generator hängt ihre
   # Prüfsumme als ?v=… an die Links; nach einer Änderung laden Browser sie sofort neu.
-  <FilesMatch "\.css$">
+  <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
   <FilesMatch "\.(html|xml|txt)$">

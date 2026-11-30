@@ -1,0 +1,88 @@
+---
+titel: Termination agreement: what to check before you sign | 925law
+beschreibung: Offered a termination agreement (Aufhebungsvertrag)? No right to withdraw, benefit suspension, severance, reference: what to check before signing.
+paar: artikel-aufhebungsvertrag
+rubrik: Employment
+stand: 2026-11-25
+---
+# Termination agreement: what to check before you sign
+
+Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: November 2026
+
+> **Key points**
+> - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn**. The law provides for no time to think it over; you have to take that time yourself.
+> - Without good cause, you risk a **twelve-week suspension** of unemployment benefit, and the period for which you receive benefit is shortened.
+> - You only get severance if it is in the agreement. The amount is a matter for negotiation.
+> - Besides the severance, check above all the end date, garden leave, reference, remaining holiday and the general settlement clause.
+
+A termination agreement ends the employment by mutual consent. That is attractive for employers because they avoid a dismissal and its risks. They need no grounds for dismissal and no consultation of the works council, and there is no threat of an unfair dismissal claim. For you, a termination agreement can make sense, for example if you want to leave anyway or a good severance is on offer. But you should know what you are giving up before you sign.
+
+## No second chance after signing
+
+The Federal Labour Court has ruled that a termination agreement in employment law cannot be withdrawn under the rules for consumer contracts, even if it was concluded in the employee's home (Federal Labour Court, judgment of 7 February 2019, 6 AZR 75/18). So there is no statutory right of withdrawal.
+
+The same judgment draws a line: a termination agreement is invalid if it came about in breach of the **duty to negotiate fairly**. That is the case if the employer creates or exploits a situation of psychological pressure that makes a free and considered decision considerably more difficult for you, for example by taking you by surprise or by exploiting a recognisable illness or weakness. According to the Federal Labour Court, the mere lack of time to think it over, or the fact that the offer was not announced in advance, is not enough. Anyone relying on a breach has to prove it.
+
+Separately, you can rescind the agreement if you were induced to sign it by fraudulent deception or unlawful threat (section 123 BGB), within one year of discovering the deception or of the coercive situation ending (section 124 BGB).
+
+Both are emergency exits. In practice this means: don't sign at the first meeting. Ask for the draft, take it away and have it checked. A serious offer can withstand that.
+
+## Form
+
+A termination agreement requires written form; electronic form is excluded (section 623 BGB). Both sides must sign the same document by hand, or each side signs the identical copy intended for the other (section 126(2) BGB). An agreement by email does not end the employment.
+
+## Suspension and unemployment benefit
+
+If you end your employment yourself, for example through a termination agreement, and become unemployed as a result, you will as a rule be given a twelve-week suspension period (_Sperrzeit_) unless you have good cause (section 159(1) sentence 2 no. 1 and (3) SGB III). During that time no unemployment benefit is paid. In addition, your entitlement period is shortened, by at least a quarter in the case of a twelve-week suspension (section 148(1) no. 4 SGB III).
+
+When the employment agency accepts good cause is set out in its internal guidelines (_Fachliche Weisungen_) on section 159 SGB III (valid from 1 July 2026). According to these, there is good cause for a termination agreement, among other cases, if
+
+- the employer had definitely announced a dismissal,
+- that dismissal would have been based on operational or personal reasons, not on your conduct,
+- the dismissal would have taken effect on the same date or an earlier one and the notice period is observed,
+- you were not protected against ordinary dismissal,
+
+and, in addition, severance of up to 0.5 months' salary per year of employment is paid. In that case, the agency does not check whether the threatened dismissal would have been lawful. With higher severance there can also be good cause; but then it depends on whether the threatened dismissal would have been lawful. The guidelines bind the agency, not the social courts.
+
+If the employment ends earlier than it would have with ordinary notice from the employer and you receive severance, unemployment benefit is also suspended until the day on which the notice period would have expired (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
+
+With a termination agreement, too, you must register as looking for work within three days if the end is less than three months away (section 38(1) SGB III).
+
+## What the agreement should cover
+
+**End date.** As a rule, the date on which an ordinary dismissal would also have taken effect (see above).
+
+**Severance.** There is only a statutory right to severance in special cases. In a termination agreement, it is a matter for negotiation. Record the amount, whether it is gross or net, when it is due and whether it passes to your heirs. The tax treatment is best clarified with your tax adviser.
+
+**Garden leave.** Agree whether you will be released from work until the end, whether the release is irrevocable, whether your pay, including variable components, continues and whether remaining holiday and overtime are set off against it.
+
+**Remaining holiday.** Holiday that can no longer be taken because the employment ends must be paid out (section 7(4) BUrlG). Put in writing how many days will be granted or paid out.
+
+**Reference.** On request, you are entitled to a qualified reference that also assesses your performance and conduct (section 109 GewO). Agree the overall grade or, better still, the full wording, plus your right to submit your own draft.
+
+**Bonus, company car, company pension, non-compete.** These points are often lost in the rush and frequently involve larger sums than the severance.
+
+**General settlement clause.** Many agreements end with a sentence stating that, once the agreement has been performed, all mutual claims are settled. This can also extinguish claims you have not thought of: outstanding bonuses, overtime, commission, expenses. Check what is still outstanding before you sign and include it expressly in the agreement.
+
+## Checklist before signing
+
+1. Don't sign at the first meeting; take the draft away.
+2. Has a dismissal been concretely threatened, and on what grounds?
+3. Compare the end date with the ordinary notice period.
+4. Check the suspension risk: is the severance up to 0.5 months' salary per year, or higher?
+5. Severance: amount, gross or net, due date, whether it passes to your heirs.
+6. Garden leave: irrevocable? Pay? Holiday and overtime set off?
+7. Remaining holiday: days granted or paid out.
+8. Reference: agree a grade or the text.
+9. Bonus, company car, company pension, non-compete dealt with?
+10. General settlement clause: expressly exclude outstanding claims.
+11. Register as looking for work within three days if the end is less than three months away.
+12. Clarify tax questions with your tax adviser.
+
+## When to get a lawyer involved
+
+Before you sign. After signing, the only routes left are the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
+
+I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+
+*This guide gives a general overview of the law as of November 2026. It is not a substitute for advice on your individual case.*

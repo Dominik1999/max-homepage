@@ -1,25 +1,28 @@
 #!/usr/bin/env python3
-"""Share-Vorschaubilder (Open Graph) für 925law erzeugen.
+"""Share-Vorschaubilder (Open Graph) für 925law erzeugen, Gestaltung Koralle (wie die Website).
 
-Schreibt  website/og-image.png  (DE)  und  website/og-image-en.png  (EN),
-je 1200 x 630 px, 8-Bit-PNG (Palette), ohne Metadaten.
+Schreibt  website/og-925law-de.png  und  website/og-925law-en.png,
+je 1200 x 630 px, 8-Bit-PNG (Palette), ohne Metadaten. Die Seiten verweisen über
+bearbeiten/seiten/rahmen.json ("og_image") auf diese Dateien. Bei einer neuen Gestaltung
+einen NEUEN Dateinamen wählen (Netzwerke speichern Vorschaubilder lange) und rahmen.json anpassen.
 
 Aufruf (aus dem Repo-Wurzelverzeichnis):
 
     python3 -m venv ~/.venvs/925law-assets            # einmalig, außerhalb des Repos
     ~/.venvs/925law-assets/bin/pip install pillow fonttools brotli uharfbuzz
     ~/.venvs/925law-assets/bin/python bearbeiten/build_og.py
+    python3 bearbeiten/build_site.py
 
 Abhängigkeiten: pillow (Zeichnen/PNG), fonttools + brotli (woff2 lesen),
 uharfbuzz (Kerning/Zeichenabstände wie im Browser).
 
-Texte ändern: nur die Konstanten im Block TEXTE unten anpassen und das Skript
-erneut starten. Zeilenumbrüche werden bewusst von Hand gesetzt (ein Listen-
-eintrag = eine Zeile); das Skript bricht ab, wenn eine Zeile nicht in die
-Karte passt oder die letzte Zeile nur aus einem einzelnen Wort besteht.
+Texte ändern: nur die Konstanten im Block TEXTE unten anpassen (sie folgen dem Hero der
+Startseite, bearbeiten/seiten/de/index.html und en/index.html) und das Skript erneut starten.
+Zeilenumbrüche werden von Hand gesetzt (ein Listeneintrag = eine Zeile); das Skript bricht ab,
+wenn eine Zeile nicht passt oder die letzte Zeile nur aus einem einzelnen Wort besteht.
 
-Schriften kommen aus website/fonts/ (woff2, im Speicher entpackt), Farben aus
-den CSS-Variablen in bearbeiten/925law.html. Kein Netzwerkzugriff.
+Schriften kommen aus website/fonts/ (woff2, im Speicher entpackt), Farben aus den
+CSS-Variablen in website/site.css (spätere Definitionen gelten, wie im Browser). Kein Netzwerkzugriff.
 """
 import io
 import re
@@ -31,43 +34,42 @@ from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 
 # ───────────────────────────── TEXTE ──────────────────────────────
-# Quelle: I18N in bearbeiten/925law.html (hero_kicker, hero_h1, hero_sub).
-# *Sternchen* markieren das Wort in der Akzentfarbe.
+# *Sternchen* markieren Zeichen in der Akzentfarbe (wie die 9 und die 5 im Hero).
 # Ein Listeneintrag = eine Zeile auf der Karte.
 
 BRAND = "925law"
 URL = "925law.de"
 STAMP_TEXT = "925"
 
-KICKER_DE = "Max Englhard · Rechtsanwalt · Berlin"
+KICKER_DE = "RECHTSANWALT MAX ENGLHARD · BERLIN"
 HEADLINE_DE = [
-    "Erst *recht*, wenn's",
-    "drauf ankommt.",
+    "Wenn zwischen *9* und *5*",
+    "etwas schiefläuft.",
 ]
 TAGLINE_DE = [
-    "Arbeits- und Vertragsrecht für Unternehmen,",
-    "Führungskräfte und Freelancer. Ohne Umwege.",
+    "Wirtschafts-, Vertrags- und Arbeitsrecht für Unternehmen,",
+    "Selbstständige, Führungskräfte und Angestellte.",
 ]
 
-KICKER_EN = "Max Englhard · Attorney-at-law · Berlin"
+KICKER_EN = "MAX ENGLHARD, RECHTSANWALT · BERLIN"
 HEADLINE_EN = [
-    "When it",
-    "*counts* most.",
+    "When something goes",
+    "wrong between *9* and *5*.",
 ]
 TAGLINE_EN = [
-    "Employment and contract law —",
-    "handled directly, explained plainly.",
+    "Business, contract and employment law for companies,",
+    "the self-employed, executives and employees.",
 ]
 
 CARDS = {
-    "og-image.png": (KICKER_DE, HEADLINE_DE, TAGLINE_DE),
-    "og-image-en.png": (KICKER_EN, HEADLINE_EN, TAGLINE_EN),
+    "og-925law-de.png": (KICKER_DE, HEADLINE_DE, TAGLINE_DE),
+    "og-925law-en.png": (KICKER_EN, HEADLINE_EN, TAGLINE_EN),
 }
 # ──────────────────────────────────────────────────────────────────
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "website" / "fonts"
-SOURCE_HTML = ROOT / "bearbeiten" / "925law.html"
+SOURCE_CSS = ROOT / "website" / "site.css"
 OUT_DIR = ROOT / "website"
 
 W, H = 1200, 630
@@ -75,15 +77,14 @@ SS = 3  # Supersampling: intern 3600 x 1890, am Ende herunterskaliert
 
 
 def css_colors():
-    """CSS-Variablen (--bg, --ink, ...) aus dem :root-Block der Quelle lesen."""
-    css = SOURCE_HTML.read_text(encoding="utf-8")
-    root = re.search(r":root\s*\{(.*?)\}", css, re.S)
-    if not root:
-        sys.exit("FEHLER: :root-Block in 925law.html nicht gefunden")
-    found = dict(re.findall(r"--([\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})\b", root.group(1)))
-    for key in ("bg", "ink", "ink-soft", "accent", "line"):
+    """Farbvariablen aus website/site.css (alle :root-Blöcke, spätere Werte überschreiben frühere)."""
+    css = SOURCE_CSS.read_text(encoding="utf-8")
+    found = {}
+    for block in re.findall(r":root\s*\{(.*?)\}", css, re.S):
+        found.update(re.findall(r"--([\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})\b", block))
+    for key in ("bg", "ink", "ink-2", "muted", "coral"):
         if key not in found:
-            sys.exit(f"FEHLER: CSS-Variable --{key} fehlt in 925law.html")
+            sys.exit(f"FEHLER: CSS-Variable --{key} fehlt in site.css")
     return {k: tuple(int(v[i:i + 2], 16) for i in (1, 3, 5)) for k, v in found.items()}
 
 
@@ -180,20 +181,22 @@ def save_png(img, path, exact=()):
     pal.save(path, "PNG", optimize=True)
 
 
-def draw_stamp(draw, cx, cy, diameter, ink, bg, face700, scale):
-    """Der 925-Stempel wie im Hero der Seite (SVG-viewBox 120: r=52/42, Schrift 26, y=68)."""
-    u = diameter / 105.4  # 1 viewBox-Einheit in Karten-px (Außenring r=52 + halbe Strichstärke)
-    for r, sw, color in ((52, 1.4, ink), (42, 0.8, mix(ink, bg, 0.5))):
-        ro, wpx = (r + sw / 2) * u * scale, max(1, round(sw * u * scale))
-        draw.ellipse([cx * scale - ro, cy * scale - ro, cx * scale + ro, cy * scale + ro],
-                     outline=color, width=wpx)
-    size = 26 * u
-    width = face700.width(STAMP_TEXT, size)
-    face700.draw(draw, cx - width / 2, cy + 8 * u, STAMP_TEXT, size, ink, scale=scale)
+def draw_ring_mark(draw, cx, cy, diameter, ring, ink, face, scale, text_size, stroke, inner=None):
+    """Kreis mit "925" wie das Logo/der Stempel der Seite (Ring in Koralle, Ziffern in Tinte)."""
+    r = diameter / 2
+    w = max(1, round(stroke * scale))
+    draw.ellipse([(cx - r) * scale, (cy - r) * scale, (cx + r) * scale, (cy + r) * scale], outline=ring, width=w)
+    if inner:
+        ri = r * inner
+        draw.ellipse([(cx - ri) * scale, (cy - ri) * scale, (cx + ri) * scale, (cy + ri) * scale],
+                     outline=ring, width=max(1, round(stroke * 0.5 * scale)))
+    width = face.width(STAMP_TEXT, text_size, -0.02)
+    face.draw(draw, cx - width / 2, cy + text_size * 0.36, STAMP_TEXT, text_size, ink, tracking=-0.02, scale=scale)
 
 
 def build_card(filename, kicker, headline, tagline, colors, faces):
-    bg, ink, soft, accent, line = (colors[k] for k in ("bg", "ink", "ink-soft", "accent", "line"))
+    bg, ink, soft, muted, coral = (colors[k] for k in ("bg", "ink", "ink-2", "muted", "coral"))
+    line = mix(ink, bg, 0.15)
     img = Image.new("RGB", (W * SS, H * SS), bg)
     d = ImageDraw.Draw(img)
 
@@ -201,37 +204,37 @@ def build_card(filename, kicker, headline, tagline, colors, faces):
     check_lines(f"{filename} Tagline", tagline)
 
     left, right = 84, W - 84
-    stamp_d = 150
-    stamp_cx = right - stamp_d / 2 - 2
 
-    # Wortmarke oben links (wie die Seitenleiste: Archivo 800, Akzentfarbe)
-    faces["a800"].draw(d, left, 112, BRAND, 36, accent, tracking=-0.01, scale=SS)
+    # Logo oben links: Ring + Wortmarke (wie die Kopfzeile)
+    draw_ring_mark(d, left + 24, 96, 48, coral, ink, faces["a800"], SS, 19, 3.2)
+    faces["a700"].draw(d, left + 64, 106, BRAND, 30, ink, tracking=-0.01, scale=SS)
 
-    # Kicker
-    k_size = 23
-    if left + faces["p400"].width(kicker, k_size) > right:
+    # Stempel rechts (wie im Steckbrief der Startseite)
+    stamp_d = 170
+    stamp_cx, stamp_cy = right - stamp_d / 2, 228
+    draw_ring_mark(d, stamp_cx, stamp_cy, stamp_d, coral, ink, faces["a700"], SS, 50, 2.6, inner=0.857)
+
+    # Kicker (IBM Plex Sans 600, Versalien, gesperrt, gedeckte Farbe)
+    k_size, k_track = 20, 0.12
+    if left + faces["p600"].width(kicker, k_size, k_track) > stamp_cx - stamp_d / 2 - 24:
         sys.exit(f"FEHLER: {filename}: Kicker zu lang")
-    faces["p400"].draw(d, left, 204, kicker, k_size, soft, scale=SS)
+    faces["p600"].draw(d, left, 214, kicker, k_size, muted, tracking=k_track, scale=SS)
 
-    # Headline (Archivo 900, letter-spacing -0.03em, line-height 1.05 wie #hero h1)
-    h_size, h_track = 90, -0.03
-    h_max = stamp_cx - stamp_d / 2 - 36
-    y = 302
-    for text in headline:
-        plain, fills = parse_accent(text, ink, accent)
-        if left + faces["a900"].width(plain, h_size, h_track) > h_max:
+    # Headline (Archivo 500, letter-spacing -0.03em, line-height 1.05 wie die H1)
+    h_size, h_track = 74, -0.03
+    y = 312
+    for i, text in enumerate(headline):
+        plain, fills = parse_accent(text, ink, coral)
+        h_max = (stamp_cx - stamp_d / 2 - 24) if y - h_size < stamp_cy + stamp_d / 2 else right
+        if left + faces["a500"].width(plain, h_size, h_track) > h_max:
             sys.exit(f"FEHLER: {filename}: Headline-Zeile {plain!r} ist zu breit – kürzer umbrechen")
-        faces["a900"].draw(d, left, y, plain, h_size, fills, tracking=h_track, scale=SS)
+        faces["a500"].draw(d, left, y, plain, h_size, fills, tracking=h_track, scale=SS)
         y += h_size * 1.05
     last_baseline = y - h_size * 1.05
 
-    # Stempel rechts neben der ersten Headline-Zeile
-    cap_top = 302 - 0.686 * h_size
-    draw_stamp(d, stamp_cx, cap_top + 6 + stamp_d / 2, stamp_d, ink, bg, faces["a700"], SS)
-
-    # Tagline (IBM Plex Sans 400, weiche Tintenfarbe wie #hero p.sub)
-    t_size = 31
-    y = last_baseline + 68
+    # Unterzeile (IBM Plex Sans 400, Fließtextfarbe)
+    t_size = 27
+    y = last_baseline + 60
     for text in tagline:
         if left + faces["p400"].width(text, t_size) > right:
             sys.exit(f"FEHLER: {filename}: Tagline-Zeile {text!r} ist zu breit – kürzer umbrechen")
@@ -240,16 +243,16 @@ def build_card(filename, kicker, headline, tagline, colors, faces):
 
     # Fußzeile: Linie + URL
     d.rectangle([left * SS, 552 * SS, right * SS, 552 * SS + SS - 1], fill=line)
-    faces["p600"].draw(d, left, 592, URL, 23, ink, scale=SS)
+    faces["p600"].draw(d, left, 594, URL, 22, ink, scale=SS)
 
     out = img.resize((W, H), Image.LANCZOS)
-    save_png(out, OUT_DIR / filename, exact=(bg, ink, accent))
+    save_png(out, OUT_DIR / filename, exact=(bg, ink, coral))
     return OUT_DIR / filename
 
 
 def load_faces():
     return {
-        "a900": Face("archivo-900"),
+        "a500": Face("archivo-500"),
         "a800": Face("archivo-800"),
         "a700": Face("archivo-700"),
         "p400": Face("ibmplexsans-400"),

@@ -28,14 +28,21 @@ $wantsJson = (
 );
 
 $lang = (($_POST['lang'] ?? 'en') === 'de') ? 'de' : 'en';
-$back = ($lang === 'de') ? '/de/' : '/';   // Rücksprung ohne JavaScript: jeweilige Sprachseite
+$back = ($lang === 'de') ? '/de/' : '/';   // Rücksprung ohne JavaScript: jeweilige Startseite …
+// … oder, wenn bekannt, die Seite, auf der das Formular abgeschickt wurde (gleiche Domain, nur der Pfad).
+$refHost = parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_HOST);
+$refPath = parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_PATH);
+if ($refHost === ($_SERVER['HTTP_HOST'] ?? '') && is_string($refPath)
+    && preg_match('#^/[A-Za-z0-9/_.-]*$#', $refPath) && strpos($refPath, '//') === false && strpos($refPath, '..') === false) {
+  $back = $refPath;
+}
 
 function antwort_ok($wantsJson, $back) {
   if ($wantsJson) {
     header('Content-Type: application/json; charset=utf-8');
     echo json_encode(['ok' => true]);
   } else {
-    header('Location: ' . $back . '?sent=1#contact', true, 303);
+    header('Location: ' . $back . '?sent=1#form-thanks', true, 303);   // #form-thanks: ohne JavaScript per CSS :target sichtbar
   }
   exit;
 }
@@ -45,7 +52,7 @@ function antwort_fehler($code, $wantsJson, $back, $status = 400) {
     header('Content-Type: application/json; charset=utf-8');
     echo json_encode(['ok' => false, 'error' => $code]);
   } else {
-    header('Location: ' . $back . '?error=' . rawurlencode($code) . '#contact', true, 303);
+    header('Location: ' . $back . '?error=' . rawurlencode($code) . '#form-status', true, 303);
   }
   exit;
 }
@@ -81,11 +88,22 @@ if (!$consent) {
 }
 
 // ---------------------------------------------------------------
-// Rate-Limit je IP (Datei im Temp-Verzeichnis, IP nur als Tages-Hash)
+// Rate-Limit je IP (IP nur als Tages-Hash). Die Dateien liegen in ~/tmp/925law-rl/ außerhalb
+// des Webroots, damit auch der tägliche Cronjob (bearbeiten/server/logs_aufraeumen.php) sie
+// löschen kann: so gilt die Frist "spätestens 48 Stunden" aus der Datenschutzerklärung.
 // ---------------------------------------------------------------
+// Erste Wahl: ~/tmp/925law-rl (Home-Verzeichnis; __DIR__ ist public_html mit aufgelösten Symlinks).
+// Ist das nicht beschreibbar: public_html/.925law-rl (per .htaccess gesperrt). Der Cronjob räumt beide auf.
+$RL_DIR = dirname(__DIR__) . '/tmp/925law-rl';
+if (!is_dir($RL_DIR)) { @mkdir($RL_DIR, 0700, true); }
+if (!is_dir($RL_DIR) || !is_writable($RL_DIR)) {
+  $RL_DIR = __DIR__ . '/.925law-rl';
+  if (!is_dir($RL_DIR)) { @mkdir($RL_DIR, 0700, true); }
+  if (!is_dir($RL_DIR) || !is_writable($RL_DIR)) { $RL_DIR = sys_get_temp_dir(); }   // Notfall: Formular soll nie daran scheitern
+}
 $ip = $_SERVER['REMOTE_ADDR'] ?? '';
 if ($ip !== '') {
-  $rlFile = sys_get_temp_dir() . '/925law-rl-' . hash('sha256', $ip . '|' . gmdate('Y-m-d')) . '.json';
+  $rlFile = $RL_DIR . '/925law-rl-' . hash('sha256', $ip . '|' . gmdate('Y-m-d')) . '.json';
   $fh = @fopen($rlFile, 'c+');
   if ($fh && flock($fh, LOCK_EX)) {
     $raw   = stream_get_contents($fh);
@@ -100,8 +118,8 @@ if ($ip !== '') {
     ftruncate($fh, 0); rewind($fh); fwrite($fh, json_encode($times));
     flock($fh, LOCK_UN); fclose($fh);
   }
-  // Alte Rate-Limit-Dateien (älter als 24 Stunden) löschen, so steht es in der Datenschutzerklärung
-  foreach (glob(sys_get_temp_dir() . '/925law-rl-*.json') ?: [] as $old) {
+  // Alte Rate-Limit-Dateien (älter als 24 Stunden) löschen; zusätzlich räumt der tägliche Cronjob auf
+  foreach (glob($RL_DIR . '/925law-rl-*.json') ?: [] as $old) {
     if (@filemtime($old) < time() - 86400) { @unlink($old); }
   }
 }
@@ -149,14 +167,14 @@ $replySubject = ($lang === 'en') ? 'Your message to 925law' : 'Ihre Nachricht an
 if ($lang === 'en') {
   $replyText =
     "Hello " . $safeName . ",\n\n" .
-    "Thank you for your enquiry. Your message has been received and I'll get back to you at this address shortly.\n\n" .
+    "Thank you for your enquiry. Your message has been received and I'll usually get back to you at this address within one business day.\n\n" .
     "Kind regards\nMax Englhard\n925law\n\n" .
     "This is an automated confirmation. Please do not reply to this email. " .
     "If you did not submit a message via 925law.de, please ignore this email.\n";
 } else {
   $replyText =
     "Guten Tag " . $safeName . ",\n\n" .
-    "Vielen Dank für Ihre Anfrage. Ihre Nachricht ist eingegangen, ich melde mich in Kürze unter dieser Adresse.\n\n" .
+    "Vielen Dank für Ihre Anfrage. Ihre Nachricht ist eingegangen, ich melde mich in der Regel innerhalb eines Arbeitstags unter dieser Adresse.\n\n" .
     "Mit freundlichen Grüßen\nMax Englhard\n925law\n\n" .
     "Diese E-Mail wurde automatisch erzeugt. Bitte antworten Sie nicht direkt darauf. " .
     "Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.\n";
@@ -169,13 +187,13 @@ $brandFont = "'Archivo', 'IBM Plex Sans', Arial, Helvetica, sans-serif";
 if ($lang === 'en') {
   $htmlLang = 'en';
   $greet    = 'Hello ' . $nameHtml . ',';
-  $intro    = 'Thank you for your enquiry. Your message has been received and I&rsquo;ll get back to you at this address shortly.';
+  $intro    = 'Thank you for your enquiry. Your message has been received and I&rsquo;ll usually get back to you at this address within one business day.';
   $signoff  = 'Kind regards';
   $autoNote = 'This is an automated confirmation. Please do not reply to this email. If you did not submit a message via 925law.de, please ignore it.';
 } else {
   $htmlLang = 'de';
   $greet    = 'Guten Tag ' . $nameHtml . ',';
-  $intro    = 'Vielen Dank für Ihre Anfrage. Ihre Nachricht ist eingegangen, ich melde mich in Kürze unter dieser Adresse.';
+  $intro    = 'Vielen Dank für Ihre Anfrage. Ihre Nachricht ist eingegangen, ich melde mich in der Regel innerhalb eines Arbeitstags unter dieser Adresse.';
   $signoff  = 'Mit freundlichen Grüßen';
   $autoNote = 'Diese E-Mail wurde automatisch erzeugt. Bitte antworten Sie nicht direkt darauf. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.';
 }

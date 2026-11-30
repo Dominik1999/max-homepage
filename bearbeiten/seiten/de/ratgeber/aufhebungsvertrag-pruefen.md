@@ -1,0 +1,88 @@
+---
+titel: Aufhebungsvertrag: Was Sie vor der Unterschrift prüfen | 925law
+beschreibung: Aufhebungsvertrag angeboten? Kein Widerrufsrecht, Sperrzeit beim Arbeitslosengeld, Abfindung, Zeugnis, Urlaub: was Sie vor der Unterschrift prüfen sollten.
+paar: artikel-aufhebungsvertrag
+rubrik: Arbeitsverhältnis
+stand: 2026-11-25
+---
+# Aufhebungsvertrag: Worauf Sie vor der Unterschrift achten sollten
+
+Max Englhard, Rechtsanwalt, Berlin · Stand: November 2026
+
+> **Das Wichtigste in Kürze**
+> - Ein unterschriebener Aufhebungsvertrag lässt sich **nicht widerrufen**. Eine Bedenkzeit sieht das Gesetz nicht vor; Sie müssen sie sich selbst nehmen.
+> - Ohne wichtigen Grund droht beim Arbeitslosengeld eine **Sperrzeit von zwölf Wochen**, und die Bezugsdauer verkürzt sich.
+> - Eine Abfindung gibt es nur, wenn sie im Vertrag steht. Ihre Höhe ist Verhandlungssache.
+> - Prüfen Sie neben der Abfindung vor allem Beendigungsdatum, Freistellung, Zeugnis, Resturlaub und die Ausgleichsklausel.
+
+Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Sie brauchen keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht. Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
+
+## Keine zweite Chance nach der Unterschrift
+
+Das Bundesarbeitsgericht hat entschieden, dass ein arbeitsrechtlicher Aufhebungsvertrag nicht nach den Regeln für Verbraucherverträge widerrufen werden kann, auch nicht, wenn er in der Wohnung des Arbeitnehmers geschlossen wurde (BAG, Urteil vom 7. Februar 2019, 6 AZR 75/18). Ein gesetzliches Widerrufsrecht gibt es also nicht.
+
+Dasselbe Urteil zieht eine Grenze: Ein Aufhebungsvertrag ist unwirksam, wenn er unter Missachtung des **Gebots fairen Verhandelns** zustande gekommen ist. Das ist der Fall, wenn der Arbeitgeber eine psychische Drucksituation schafft oder ausnutzt, die Ihnen eine freie und überlegte Entscheidung erheblich erschwert, etwa durch Überrumpelung oder das Ausnutzen einer erkennbaren Krankheit oder Schwäche. Allein das Fehlen einer Bedenkzeit oder eine fehlende Ankündigung des Angebots reicht nach dem BAG dafür nicht aus. Wer sich auf einen Verstoß beruft, muss ihn beweisen.
+
+Daneben bleibt die Anfechtung, wenn Sie durch arglistige Täuschung oder widerrechtliche Drohung zur Unterschrift gebracht wurden (§ 123 BGB), binnen eines Jahres, nachdem Sie die Täuschung entdeckt haben oder die Zwangslage beendet ist (§ 124 BGB).
+
+Beides sind Notlösungen. Praktisch heißt das: Unterschreiben Sie nicht im ersten Gespräch. Bitten Sie um den Entwurf, nehmen Sie ihn mit und lassen Sie ihn prüfen. Ein seriöses Angebot hält das aus.
+
+## Die Form
+
+Ein Aufhebungsvertrag bedarf der Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Beide Seiten müssen dieselbe Urkunde eigenhändig unterschreiben, oder jede Seite unterschreibt das für die andere bestimmte gleichlautende Exemplar (§ 126 Abs. 2 BGB). Eine Einigung per E-Mail beendet das Arbeitsverhältnis nicht.
+
+## Sperrzeit und Arbeitslosengeld
+
+Wer sein Beschäftigungsverhältnis selbst löst, zum Beispiel durch einen Aufhebungsvertrag, und dadurch arbeitslos wird, bekommt ohne wichtigen Grund in der Regel eine Sperrzeit von zwölf Wochen (§ 159 Abs. 1 Satz 2 Nr. 1, Abs. 3 SGB III). In dieser Zeit ruht das Arbeitslosengeld. Zusätzlich verkürzt sich die Anspruchsdauer, bei einer zwölfwöchigen Sperrzeit um mindestens ein Viertel (§ 148 Abs. 1 Nr. 4 SGB III).
+
+Wann die Agentur für Arbeit einen wichtigen Grund anerkennt, regeln ihre Fachlichen Weisungen zu § 159 SGB III (gültig ab 1. Juli 2026). Danach liegt ein wichtiger Grund für einen Aufhebungsvertrag unter anderem vor, wenn
+
+- der Arbeitgeber eine Kündigung mit Bestimmtheit in Aussicht gestellt hat,
+- diese auf betriebliche oder personenbezogene Gründe gestützt würde, nicht auf Ihr Verhalten,
+- die Kündigung zum selben oder einem früheren Zeitpunkt wirksam geworden wäre und die Kündigungsfrist eingehalten ist,
+- Sie nicht unkündbar waren,
+
+und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigungsjahr gezahlt wird. In diesem Fall prüft die Agentur nicht, ob die angedrohte Kündigung rechtmäßig gewesen wäre. Bei höheren Abfindungen kann ebenfalls ein wichtiger Grund vorliegen; dann kommt es aber darauf an, dass die drohende Kündigung rechtmäßig wäre. Die Weisungen binden die Agentur, nicht die Sozialgerichte.
+
+Endet das Arbeitsverhältnis früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und erhalten Sie eine Abfindung, ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
+
+Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbeitsuchend zu melden, wenn das Ende weniger als drei Monate entfernt ist (§ 38 Abs. 1 SGB III).
+
+## Was im Vertrag stehen sollte
+
+**Beendigungsdatum.** Im Regelfall das Datum, zu dem auch eine ordentliche Kündigung gewirkt hätte (siehe oben).
+
+**Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest. Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
+
+**Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden, ob die Freistellung unwiderruflich ist, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
+
+**Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden.
+
+**Zeugnis.** Auf Verlangen haben Sie Anspruch auf ein qualifiziertes Zeugnis, das auch Leistung und Verhalten bewertet (§ 109 GewO). Vereinbaren Sie die Gesamtnote oder besser einen abgestimmten Text, dazu das Recht, einen eigenen Entwurf vorzulegen.
+
+**Bonus, Dienstwagen, betriebliche Altersversorgung, Wettbewerbsverbot.** Diese Punkte gehen in der Eile oft unter und betreffen häufig größere Beträge als die Abfindung.
+
+**Ausgleichsklausel.** Viele Verträge enthalten am Ende den Satz, dass mit Erfüllung des Vertrags alle gegenseitigen Ansprüche erledigt sind. Damit können auch Ansprüche erlöschen, an die Sie nicht gedacht haben: offene Boni, Überstunden, Provisionen, Spesen. Prüfen Sie vor der Unterschrift, was noch offen ist, und nehmen Sie es ausdrücklich in den Vertrag auf.
+
+## Checkliste vor der Unterschrift
+
+1. Nicht im ersten Gespräch unterschreiben; Entwurf mitnehmen.
+2. Liegt eine konkrete Kündigungsdrohung vor, und mit welcher Begründung?
+3. Beendigungsdatum mit der ordentlichen Kündigungsfrist abgleichen.
+4. Sperrzeitrisiko prüfen: Abfindung bis 0,5 Monatsgehälter pro Jahr oder höher?
+5. Abfindung: Betrag, brutto/netto, Fälligkeit, Vererblichkeit.
+6. Freistellung: unwiderruflich? Vergütung? Verrechnung von Urlaub und Überstunden?
+7. Resturlaub: Tage gewähren oder abgelten.
+8. Zeugnis: Note oder Text vereinbaren.
+9. Bonus, Dienstwagen, Altersversorgung, Wettbewerbsverbot geregelt?
+10. Ausgleichsklausel: offene Ansprüche ausdrücklich ausnehmen.
+11. Innerhalb von drei Tagen arbeitsuchend melden, wenn das Ende näher als drei Monate liegt.
+12. Steuerfragen mit der Steuerberatung klären.
+
+## Wann Sie anwaltliche Hilfe holen sollten
+
+Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über das Gebot fairen Verhandelns oder die Anfechtung, und beide sind schwer zu beweisen. Vor der Unterschrift ist dagegen noch alles verhandelbar.
+
+Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+
+*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im November 2026. Er ersetzt keine Beratung im Einzelfall.*

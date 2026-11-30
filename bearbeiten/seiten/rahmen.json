@@ -1,0 +1,255 @@
+{
+  "_hinweis": "Texte des Seitenrahmens (Kopfzeile, Menü, Kontaktformular, Fußzeile) je Sprache. Die Inhalte der Seiten stehen in de/ und en/. Nach jeder Änderung: python3 bearbeiten/build_site.py",
+  "de": {
+    "skip": "Zum Inhalt springen",
+    "brand_label": "925law, zur Startseite",
+    "nav_label": "Hauptnavigation",
+    "nav_mobile_label": "Mobile Navigation",
+    "nav": [
+      [
+        "#rechtsgebiete",
+        "Rechtsgebiete"
+      ],
+      [
+        "#ueber-mich",
+        "Über mich"
+      ],
+      [
+        "#kosten",
+        "Ablauf &amp; Kosten"
+      ],
+      [
+        "/de/ratgeber/",
+        "Ratgeber",
+        "ratgeber"
+      ]
+    ],
+    "nav_mobile": [
+      [
+        "#rechtsgebiete",
+        "Rechtsgebiete"
+      ],
+      [
+        "#situationen",
+        "Typische Situationen"
+      ],
+      [
+        "#ueber-mich",
+        "Über mich"
+      ],
+      [
+        "#kosten",
+        "Ablauf &amp; Kosten"
+      ],
+      [
+        "/de/ratgeber/",
+        "Ratgeber",
+        "ratgeber"
+      ]
+    ],
+    "tel_label": "Anrufen: 030 75003173",
+    "cta": "Erstgespräch anfragen",
+    "cta_short": "Erstgespräch",
+    "menu": "Menü",
+    "crumbs_label": "Brotkrümelnavigation",
+    "crumb_home": "Startseite",
+    "crumb_guides": "Ratgeber",
+    "toc_label": "Auf dieser Seite",
+    "toc_contact": "Kontakt",
+    "guides_kicker": "Ratgeber",
+    "keypoints_fallback": "Das Wichtigste in Kürze",
+    "contact_label": "Kontakt",
+    "contact_h": "Erstgespräch anfragen",
+    "kontakt_text_standard": "Schreiben Sie mir kurz, worum es geht, und nennen Sie jede Frist, die Sie kennen. Bei einer Kündigung ist das der Tag, an dem Sie sie erhalten haben, bei einem Vertrag der Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 226,10&nbsp;€ inkl.&nbsp;USt (190&nbsp;€ netto).",
+    "kontakt_hinweis_standard": "Verträge und andere Unterlagen schicken Sie mir am einfachsten per E-Mail.",
+    "f_hp": "Bitte leer lassen",
+    "f_name": "Name",
+    "f_name_err": "Bitte geben Sie Ihren Namen an.",
+    "f_email": "E-Mail",
+    "f_email_err": "Bitte geben Sie eine gültige E-Mail-Adresse an.",
+    "f_msg": "Ihr Anliegen",
+    "f_msg_err": "Bitte beschreiben Sie kurz Ihr Anliegen.",
+    "f_consent": "Ich habe die <a href=\"/de/datenschutz.html\">Datenschutzerklärung</a> zur Kenntnis genommen.",
+    "f_consent_err": "Bitte bestätigen Sie, dass Sie die Datenschutzerklärung zur Kenntnis genommen haben.",
+    "f_submit": "Anfrage senden",
+    "f_busy": "Wird gesendet …",
+    "f_note": "Ihre Anfrage lese und beantworte ich selbst.",
+    "f_error": "Das hat nicht geklappt. Bitte schreiben Sie direkt an <a href=\"mailto:kontakt@925law.de\">kontakt@925law.de</a> oder rufen Sie an: <a href=\"tel:+493075003173\">030&nbsp;75003173</a>.",
+    "f_preview": "Vorschau: In dieser Testversion ist das Formular deaktiviert. Auf der echten Seite geht die Nachricht an kontakt@925law.de.",
+    "f_thanks_h": "Danke, Ihre Anfrage ist angekommen.",
+    "f_thanks": "Ich melde mich in der Regel innerhalb eines Arbeitstags. Läuft eine Frist, rufen Sie mich bitte an: <a href=\"tel:+493075003173\">030&nbsp;75003173</a>.",
+    "direct_address": "925law · Kaiserkorso 2, 12101 Berlin",
+    "footnote": "925 steht für <span lang=\"en\">9 to 5</span>, die Zeit, in der Sie arbeiten, angestellt oder im eigenen Unternehmen. Und für Sterlingsilber: 925 von 1000 Teilen sind reines Silber, robust und wertbeständig. Daran messe ich meine Arbeit.",
+    "foot_office_h": "Kanzlei",
+    "foot_office": "Max Englhard, Rechtsanwalt<br>Kaiserkorso 2<br>12101 Berlin",
+    "foot_admitted": "Zugelassen bei der Rechtsanwaltskammer Berlin",
+    "foot_areas_h": "Rechtsgebiete",
+    "foot_areas": [
+      [
+        "/de/wirtschafts-und-vertragsrecht.html",
+        "Wirtschafts- und Vertragsrecht"
+      ],
+      [
+        "/de/arbeitsrecht-arbeitgeber.html",
+        "Arbeitsrecht für Arbeitgeber"
+      ],
+      [
+        "/de/arbeitsrecht-beschaeftigte.html",
+        "Arbeitsrecht für Beschäftigte"
+      ],
+      [
+        "/de/beamtenrecht.html",
+        "Beamtenrecht"
+      ],
+      [
+        "/de/ratgeber/",
+        "Ratgeber"
+      ]
+    ],
+    "foot_legal_h": "Rechtliches",
+    "foot_legal": [
+      [
+        "/de/impressum.html",
+        "Impressum"
+      ],
+      [
+        "/de/datenschutz.html",
+        "Datenschutz"
+      ]
+    ],
+    "legal_titles": {
+      "impressum": "Impressum",
+      "datenschutz": "Datenschutzerklärung"
+    },
+    "legal_title_suffix": " | 925law",
+    "og_locale": "de_DE",
+    "og_image": "/og-925law-de.png",
+    "og_image_alt": "925law: Wenn zwischen 9 und 5 etwas schiefläuft. Rechtsanwalt Max Englhard, Berlin"
+  },
+  "en": {
+    "skip": "Skip to content",
+    "brand_label": "925law, to the home page",
+    "nav_label": "Main navigation",
+    "nav_mobile_label": "Mobile navigation",
+    "nav": [
+      [
+        "#practice-areas",
+        "Practice areas"
+      ],
+      [
+        "#about",
+        "About"
+      ],
+      [
+        "#costs",
+        "Process &amp; costs"
+      ],
+      [
+        "/guides/",
+        "Guides",
+        "ratgeber"
+      ]
+    ],
+    "nav_mobile": [
+      [
+        "#practice-areas",
+        "Practice areas"
+      ],
+      [
+        "#situations",
+        "Typical situations"
+      ],
+      [
+        "#about",
+        "About"
+      ],
+      [
+        "#costs",
+        "Process &amp; costs"
+      ],
+      [
+        "/guides/",
+        "Guides",
+        "ratgeber"
+      ]
+    ],
+    "tel_label": "Call +49 30 75003173",
+    "cta": "Request a consultation",
+    "cta_short": "Consultation",
+    "menu": "Menu",
+    "crumbs_label": "Breadcrumb",
+    "crumb_home": "Home",
+    "crumb_guides": "Guides",
+    "toc_label": "On this page",
+    "toc_contact": "Contact",
+    "guides_kicker": "Guides",
+    "keypoints_fallback": "Key points",
+    "contact_label": "Contact",
+    "contact_h": "Request a consultation",
+    "kontakt_text_standard": "Tell me briefly what it is about and mention any deadline you know of. After a dismissal, that is the day you received it; for a contract, the day by which you are meant to sign. || The first consultation costs €226.10 incl. VAT (€190 net).",
+    "kontakt_hinweis_standard": "The easiest way to send me contracts and other documents is by email.",
+    "f_hp": "Please leave empty",
+    "f_name": "Name",
+    "f_name_err": "Please enter your name.",
+    "f_email": "Email",
+    "f_email_err": "Please enter a valid email address.",
+    "f_msg": "Your enquiry",
+    "f_msg_err": "Please describe briefly what your enquiry is about.",
+    "f_consent": "I have read the <a href=\"/datenschutz.html\">privacy policy</a>.",
+    "f_consent_err": "Please confirm that you have read the privacy policy.",
+    "f_submit": "Send enquiry",
+    "f_busy": "Sending …",
+    "f_note": "I read and answer your enquiry myself.",
+    "f_error": "That didn’t work. Please write to me directly at <a href=\"mailto:kontakt@925law.de\">kontakt@925law.de</a> or call <a href=\"tel:+493075003173\">+49&nbsp;30&nbsp;75003173</a>.",
+    "f_preview": "Preview: the form is disabled in this test version. On the live site your message goes to kontakt@925law.de.",
+    "f_thanks_h": "Thank you, your enquiry has arrived.",
+    "f_thanks": "I usually reply within one business day. If a deadline is running, please call me: <a href=\"tel:+493075003173\">+49&nbsp;30&nbsp;75003173</a>.",
+    "direct_address": "925law · Kaiserkorso 2, 12101 Berlin",
+    "footnote": "925 stands for 9 to 5, the hours you work, whether you are employed or run your own business. And for sterling silver: 925 parts in 1,000 are pure silver, a durable metal that holds its value. I measure my work against that.",
+    "foot_office_h": "Office",
+    "foot_office": "Max Englhard, Rechtsanwalt<br>Kaiserkorso 2<br>12101 Berlin",
+    "foot_admitted": "Admitted to the Berlin Bar (<i lang=\"de\">Rechtsanwaltskammer Berlin</i>)",
+    "foot_areas_h": "Practice areas",
+    "foot_areas": [
+      [
+        "/business-and-contract-law.html",
+        "Business and contract law"
+      ],
+      [
+        "/employment-law-employers.html",
+        "Employment law for employers"
+      ],
+      [
+        "/employment-law-employees.html",
+        "Employment law for employees"
+      ],
+      [
+        "/civil-service-law.html",
+        "Civil service law"
+      ],
+      [
+        "/guides/",
+        "Guides"
+      ]
+    ],
+    "foot_legal_h": "Legal",
+    "foot_legal": [
+      [
+        "/impressum.html",
+        "Legal notice (<i lang=\"de\">Impressum</i>)"
+      ],
+      [
+        "/datenschutz.html",
+        "Privacy policy"
+      ]
+    ],
+    "legal_titles": {
+      "impressum": "Legal notice",
+      "datenschutz": "Privacy policy"
+    },
+    "legal_title_suffix": " | 925law",
+    "og_locale": "en_GB",
+    "og_image": "/og-925law-en.png",
+    "og_image_alt": "925law: When something goes wrong between 9 and 5. Max Englhard, Rechtsanwalt, Berlin"
+  }
+}
