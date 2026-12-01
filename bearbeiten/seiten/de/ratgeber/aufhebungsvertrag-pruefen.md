@@ -1,21 +1,21 @@
 ---
 titel: Aufhebungsvertrag: Was Sie vor der Unterschrift prüfen | 925law
-beschreibung: Aufhebungsvertrag angeboten? Kein Widerrufsrecht, Sperrzeit beim Arbeitslosengeld, Abfindung, Zeugnis, Urlaub: was Sie vor der Unterschrift prüfen sollten.
+beschreibung: Aufhebungsvertrag angeboten? Kein gesetzliches Widerrufsrecht, Sperrzeit, Abfindung, Zeugnis, Urlaub: was Sie vor der Unterschrift prüfen sollten.
 paar: artikel-aufhebungsvertrag
 rubrik: Arbeitsverhältnis
-stand: 2026-11-25
+stand: 2026-12-01
 ---
 # Aufhebungsvertrag: Worauf Sie vor der Unterschrift achten sollten
 
-Max Englhard, Rechtsanwalt, Berlin · Stand: November 2026
+Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 > **Das Wichtigste in Kürze**
-> - Ein unterschriebener Aufhebungsvertrag lässt sich **nicht widerrufen**. Eine Bedenkzeit sieht das Gesetz nicht vor; Sie müssen sie sich selbst nehmen.
+> - Ein unterschriebener Aufhebungsvertrag lässt sich **nicht widerrufen**, sofern nicht ausdrücklich etwas anderes vereinbart ist. Eine Bedenkzeit sieht das Gesetz nicht vor; Sie müssen sie sich selbst nehmen.
 > - Ohne wichtigen Grund droht beim Arbeitslosengeld eine **Sperrzeit von zwölf Wochen**, und die Bezugsdauer verkürzt sich.
 > - Eine Abfindung gibt es nur, wenn sie im Vertrag steht. Ihre Höhe ist Verhandlungssache.
 > - Prüfen Sie neben der Abfindung vor allem Beendigungsdatum, Freistellung, Zeugnis, Resturlaub und die Ausgleichsklausel.
 
-Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Sie brauchen keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht. Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
+Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Der Arbeitgeber braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht. Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
 
 ## Keine zweite Chance nach der Unterschrift
 
@@ -42,9 +42,9 @@ Wann die Agentur für Arbeit einen wichtigen Grund anerkennt, regeln ihre Fachli
 - die Kündigung zum selben oder einem früheren Zeitpunkt wirksam geworden wäre und die Kündigungsfrist eingehalten ist,
 - Sie nicht unkündbar waren,
 
-und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigungsjahr gezahlt wird. In diesem Fall prüft die Agentur nicht, ob die angedrohte Kündigung rechtmäßig gewesen wäre. Bei höheren Abfindungen kann ebenfalls ein wichtiger Grund vorliegen; dann kommt es aber darauf an, dass die drohende Kündigung rechtmäßig wäre. Die Weisungen binden die Agentur, nicht die Sozialgerichte.
+und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigungsjahr gezahlt wird. In diesem Fall prüft die Agentur nicht, ob die angedrohte Kündigung rechtmäßig gewesen wäre. Bei höheren Abfindungen kann ebenfalls ein wichtiger Grund vorliegen; dann prüft die Agentur aber, ob die drohende Kündigung rechtmäßig, auch sozial gerechtfertigt, gewesen wäre. Die Weisungen sind interne Vorgaben der Agentur für Arbeit.
 
-Endet das Arbeitsverhältnis früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und erhalten Sie eine Abfindung, ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
+Endet das Arbeitsverhältnis früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und erhalten Sie eine Abfindung, ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre; gerechnet wird ab dem Tag, an dem Sie den Aufhebungsvertrag schließen (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
 
 Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbeitsuchend zu melden, wenn das Ende weniger als drei Monate entfernt ist (§ 38 Abs. 1 SGB III).
 
@@ -56,7 +56,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden, ob die Freistellung unwiderruflich ist, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
 
-**Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden.
+**Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden. Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG). Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG).
 
 **Zeugnis.** Auf Verlangen haben Sie Anspruch auf ein qualifiziertes Zeugnis, das auch Leistung und Verhalten bewertet (§ 109 GewO). Vereinbaren Sie die Gesamtnote oder besser einen abgestimmten Text, dazu das Recht, einen eigenen Entwurf vorzulegen.
 
@@ -68,7 +68,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 1. Nicht im ersten Gespräch unterschreiben; Entwurf mitnehmen.
 2. Liegt eine konkrete Kündigungsdrohung vor, und mit welcher Begründung?
-3. Beendigungsdatum mit der ordentlichen Kündigungsfrist abgleichen.
+3. Beendigungsdatum mit der ordentlichen Kündigungsfrist abgleichen, gerechnet ab dem Tag der Unterschrift.
 4. Sperrzeitrisiko prüfen: Abfindung bis 0,5 Monatsgehälter pro Jahr oder höher?
 5. Abfindung: Betrag, brutto/netto, Fälligkeit, Vererblichkeit.
 6. Freistellung: unwiderruflich? Vergütung? Verrechnung von Urlaub und Überstunden?
@@ -85,4 +85,4 @@ Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über 
 
 Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
 
-*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im November 2026. Er ersetzt keine Beratung im Einzelfall.*
+*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

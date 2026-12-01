@@ -3,15 +3,15 @@ titel: Client won't pay: reminder, court payment order, lawsuit | 925law
 beschreibung: Invoice unpaid? When default begins, what interest and €40 flat fee you can claim, court payment order, lawsuit, limitation: step by step.
 paar: artikel-zahlung
 rubrik: Business
-stand: 2026-11-25
+stand: 2026-12-01
 ---
 # Client won't pay: your steps from reminder to enforceable title
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: November 2026
+Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
 > - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder makes it happen sooner.
-> - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**. Example: from 1 July to 31 December 2026 the base rate is 1.52%, so default interest is 10.52% a year.
+> - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**. Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%, so default interest between businesses for that period is 10.52% a year.
 > - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable title if the client doesn't object.
 > - Most claims become time-barred three years after the end of the year in which they arose. **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
 
@@ -19,17 +19,17 @@ For the self-employed and small businesses, an unpaid invoice quickly becomes a 
 
 ## Step 1: When is the client in default?
 
-Default (_Verzug_) is what matters, because only from then on does the client owe interest and compensation for further costs. There are three ways it begins:
+Default (_Verzug_) is what matters, because only from then on does the client owe interest and compensation for further costs. There are three main ways it begins:
 
 - **Reminder:** if the client does not pay in response to a reminder sent after the payment fell due, they are in default from the reminder (section 286(1) BGB).
-- **Calendar date:** if a date has been set for payment by the calendar, for example "payable by 15 December" in the contract, no reminder is needed (section 286(2) no. 1 BGB). A date you only put on the invoice yourself should not, without more, be treated as enough for this; to be safe, send a reminder once it has passed.
+- **Calendar date:** if a date has been set for payment by the calendar, for example "payable by 15 December" in the contract, no reminder is needed (section 286(2) no. 1 BGB). The same applies if the contract sets a period running from an event, such as "payable 14 days after receipt of the invoice" (section 286(2) no. 2 BGB). A date you only put on the invoice yourself should not, without more, be treated as enough for this; to be safe, send a reminder once it has passed.
 - **30-day rule:** for payment claims, default begins no later than 30 days after the due date and receipt of the invoice (section 286(3) BGB). With consumers, this only applies if the invoice specifically points out this consequence.
 
 A reminder needs no particular form, but you should be able to prove it arrived, for example by registered post, by courier or by email whose receipt the client confirms. State the invoice number, the amount and a short deadline for payment. The law does not require a series of three reminders.
 
 ## Step 2: Calculate interest and the flat fee
 
-During default, a money debt bears interest. The rate is five percentage points above the base rate (section 288(1) BGB), or nine percentage points for transactions not involving a consumer (section 288(2) BGB). The base rate is adjusted on 1 January and 1 July each year (section 247 BGB); the Deutsche Bundesbank publishes the current figure. Example: from 1 July to 31 December 2026 it is 1.52%. That means 10.52% a year in business transactions and 6.52% with consumers during that period.
+During default, a money debt bears interest. The rate is five percentage points above the base rate (section 288(1) BGB), or nine percentage points for payment claims (_Entgeltforderungen_) from transactions not involving a consumer (section 288(2) BGB). The base rate is adjusted on 1 January and 1 July each year (section 247 BGB); the Deutsche Bundesbank publishes the current figure. Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%. That means 10.52% a year in business transactions and 6.52% with consumers for that period.
 
 From businesses, you can also claim a flat fee of €40, including for instalment payments (section 288(5) BGB). It is set off against later costs of legal action. A clause agreed in advance that excludes default interest is invalid (section 288(6) BGB).
 
@@ -41,7 +41,7 @@ Before you involve the court, a final letter with a specific deadline and notice
 
 ## Step 4: Court payment order procedure
 
-For money claims in euros, there is the court payment order procedure (_Mahnverfahren_) (section 688(1) ZPO). The application is made online; in Berlin and Brandenburg it goes to the central payment order court at the Wedding local court (_Amtsgericht Wedding_). The court does not check whether the claim exists (section 692(1) no. 2 ZPO). The procedure is therefore usually faster and cheaper than a lawsuit.
+For money claims in euros, there is the court payment order procedure (_Mahnverfahren_) (section 688(1) ZPO). The application is usually made via the online portal (_Online-Mahnantrag_). If you live or have your business in Berlin or Brandenburg, it goes to the central payment order court at the Wedding local court (_Amtsgericht Wedding_). The court does not check whether the claim exists (section 692(1) no. 2 ZPO). The procedure is therefore usually faster and cheaper than a lawsuit.
 
 How it works:
 
@@ -53,13 +53,13 @@ The court payment order procedure is not available if the claim depends on a cou
 
 ## Step 5: Lawsuit
 
-Claims up to €10,000 go to the local court (_Amtsgericht_) (section 23 no. 1 GVG); above that, to the regional court (_Landgericht_), where you must be represented by a lawyer (section 78(1) ZPO). For a lawsuit you need evidence: contract or order, proof of the work done, invoice, reminder, correspondence. A judgment in your favour is an enforceable title as soon as it is final or has been declared provisionally enforceable (section 704 ZPO).
+Claims up to €10,000 go to the local court (_Amtsgericht_) (section 23 no. 1 GVG); above that, to the regional court (_Landgericht_) (section 71(1) GVG), where you must be represented by a lawyer (section 78(1) ZPO). As a rule, the losing party bears the court fees and the statutory legal fees of both sides (section 91 ZPO). For a lawsuit you need evidence: contract or order, proof of the work done, invoice, reminder, correspondence. A judgment in your favour is an enforceable title as soon as it is final or has been declared provisionally enforceable (section 704 ZPO).
 
 ## Keep an eye on limitation
 
-The standard limitation period is three years (section 195 BGB). It begins at the end of the year in which the claim arose and you knew of the circumstances and the debtor (section 199(1) BGB). Example: a claim that arose in March 2026, where you know who the debtor is, will therefore as a rule become time-barred at the end of 31 December 2029.
+The standard limitation period is three years (section 195 BGB). It begins at the end of the year in which the claim arose and you knew, or without gross negligence ought to have known, of the circumstances and the debtor (section 199(1) BGB). Example: a claim that arose in March 2026, where you know who the debtor is, will therefore as a rule become time-barred at the end of 31 December 2029.
 
-Reminders by letter or email do not stop the limitation period. It is suspended, among other things, by filing a lawsuit or by service of a payment order (section 204(1) nos. 1 and 3 BGB). If the payment order is served promptly, the suspension takes effect from the date the application was received (section 167 ZPO). An acknowledgement by the debtor, such as an instalment payment, makes the limitation period start again (section 212(1) no. 1 BGB).
+Reminders by letter or email do not stop the limitation period. It is suspended, among other things, by filing a lawsuit or by service of a payment order (section 204(1) nos. 1 and 3 BGB). If the payment order is served promptly, the suspension takes effect from the date the application was received (section 167 ZPO). The suspension ends six months after the proceedings end or, if nobody pursues them, after the last procedural step (section 204(2) BGB). After an objection, you should therefore apply for the case to proceed promptly. An acknowledgement by the debtor, such as an instalment payment, makes the limitation period start again (section 212(1) no. 1 BGB).
 
 ## Checklist: unpaid invoice
 
@@ -80,4 +80,4 @@ When the client raises defects or counterclaims, when larger sums are involved, 
 
 In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
-*This guide gives a general overview of the law as of November 2026. It is not a substitute for advice on your individual case. The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank publishes the current rate.*
+*This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case. The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank publishes the current rate.*

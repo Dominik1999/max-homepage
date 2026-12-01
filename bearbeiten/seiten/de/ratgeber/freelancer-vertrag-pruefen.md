@@ -3,11 +3,11 @@ titel: Freelancer-Vertrag prüfen: Die entscheidenden Klauseln | 925law
 beschreibung: Vertrag vom Kunden bekommen? Haftung, Zahlungsziel, Nutzungsrechte, Kündigung, Vertragsstrafe, Scheinselbstständigkeit: worauf Sie achten sollten.
 paar: artikel-freelancer
 rubrik: Geschäftsleben
-stand: 2026-11-25
+stand: 2026-12-01
 ---
 # Freelancer-Vertrag prüfen: Die Klauseln, auf die es ankommt
 
-Max Englhard, Rechtsanwalt, Berlin · Stand: November 2026
+Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 > **Das Wichtigste in Kürze**
 > - Ohne Regelung haften Sie für jede Fahrlässigkeit in unbegrenzter Höhe. Eine Haftungsbegrenzung ist möglich, hat aber Grenzen.
@@ -26,6 +26,7 @@ Eine Begrenzung ist üblich und sinnvoll, etwa auf die Auftragssumme oder die De
 
 - Die Haftung für Vorsatz kann im Voraus nicht ausgeschlossen werden (§ 276 Abs. 3 BGB).
 - In vorformulierten Bedingungen (AGB) ist ein Ausschluss oder eine Begrenzung für Schäden an Leben, Körper und Gesundheit sowie für grobe Fahrlässigkeit unwirksam (§ 309 Nr. 7 BGB). Gegenüber Unternehmern gilt § 309 nicht unmittelbar; solche Klauseln können dann aber über § 307 BGB ebenfalls unwirksam sein (§ 310 Abs. 1 Satz 2 BGB).
+- Auch die Haftung für Pflichten, auf deren Erfüllung der Vertragspartner vertrauen darf, weil sonst der Vertragszweck gefährdet ist, kann in AGB nicht beliebig begrenzt werden (§ 307 Abs. 2 Nr. 2 BGB). Eine Obergrenze sollte deshalb die typischerweise vorhersehbaren Schäden abdecken.
 
 Als Auftraggeber achten Sie umgekehrt darauf, dass die Begrenzung zu dem Risiko passt, das Sie tatsächlich tragen.
 
@@ -37,13 +38,13 @@ Achten Sie außerdem auf Abschlagszahlungen bei längeren Projekten und darauf, 
 
 ## Nutzungsrechte
 
-Bei Texten, Designs, Fotos oder Software entstehen Urheberrechte beim Freelancer. Der Kunde darf das Ergebnis nur nutzen, soweit ihm Nutzungsrechte eingeräumt sind. Sind die Nutzungsarten nicht ausdrücklich einzeln bezeichnet, richtet sich ihr Umfang nach dem Vertragszweck, den beide Seiten zugrunde gelegt haben (§ 31 Abs. 5 UrhG, sogenannte Zweckübertragungslehre).
+Bei Texten, Designs, Fotos oder Software entstehen in aller Regel Urheberrechte beim Freelancer. Der Kunde darf das Ergebnis nur nutzen, soweit ihm Nutzungsrechte eingeräumt sind. Sind die Nutzungsarten nicht ausdrücklich einzeln bezeichnet, richtet sich ihr Umfang nach dem Vertragszweck, den beide Seiten zugrunde gelegt haben (§ 31 Abs. 5 UrhG, sogenannte Zweckübertragungslehre).
 
-Für Auftraggeber heißt das: Wer das Ergebnis später auch für andere Zwecke, in anderen Ländern oder nach einer Bearbeitung nutzen will, muss das ausdrücklich vereinbaren. Für Freelancer heißt das: Sie können den Umfang (einfach oder ausschließlich, Zeit, Gebiet, Medien) gezielt begrenzen und für weitergehende Rechte mehr verlangen. Häufig wird vereinbart, dass die Rechte erst mit vollständiger Zahlung übergehen. Unabhängig vom Vertrag hat der Urheber Anspruch auf eine angemessene Vergütung (§ 32 UrhG).
+Für Auftraggeber heißt das: Wer das Ergebnis später auch für andere Zwecke, in anderen Ländern oder nach einer Bearbeitung nutzen will, muss das ausdrücklich vereinbaren. Für Freelancer heißt das: Sie können den Umfang (einfach oder ausschließlich, Zeit, Gebiet, Medien) gezielt begrenzen und für weitergehende Rechte mehr verlangen. Häufig wird vereinbart, dass die Rechte erst mit vollständiger Zahlung übergehen. Ist die vereinbarte Vergütung nicht angemessen, kann der Urheber verlangen, dass der Vertrag entsprechend angepasst wird; davon kann der Vertrag nicht zu seinem Nachteil abweichen (§ 32 Abs. 1 Satz 3, Abs. 3 UrhG).
 
 ## Kündigung
 
-Ist der Vertrag ein Dienstvertrag (geschuldet ist Tätigkeit), richten sich die gesetzlichen Fristen danach, wie die Vergütung bemessen ist, und reichen bis zu sechs Wochen zum Quartalsende (§ 621 BGB). Bei Diensten höherer Art, die auf besonderem Vertrauen beruhen, ist eine Kündigung jederzeit möglich, wenn kein dauerndes Dienstverhältnis mit festen Bezügen besteht (§ 627 BGB). Ist ein Werkvertrag vereinbart (geschuldet ist ein Ergebnis), kann der Auftraggeber bis zur Fertigstellung jederzeit kündigen; der Freelancer behält dann die Vergütung abzüglich ersparter Aufwendungen und anderweitigen Erwerbs (§ 648 BGB). Die Kündigung aus wichtigem Grund bleibt immer möglich (§§ 314, 626 BGB).
+Ist der Vertrag ein Dienstvertrag (geschuldet ist Tätigkeit) und unbefristet, richten sich die gesetzlichen Fristen danach, wie die Vergütung bemessen ist, und reichen bis zu sechs Wochen zum Quartalsende (§§ 620 Abs. 2, 621 BGB). Ist er befristet, endet er mit Ablauf der Zeit; ordentlich kündigen kann dann nur, wer das vereinbart hat (§ 620 Abs. 1 BGB). Bei Diensten höherer Art, die auf besonderem Vertrauen beruhen, ist eine Kündigung jederzeit möglich, wenn kein dauerndes Dienstverhältnis mit festen Bezügen besteht (§ 627 BGB). Ist ein Werkvertrag vereinbart (geschuldet ist ein Ergebnis), kann der Auftraggeber bis zur Fertigstellung jederzeit kündigen; der Freelancer behält dann die Vergütung abzüglich ersparter Aufwendungen und anderweitigen Erwerbs (§ 648 BGB). Die Kündigung aus wichtigem Grund bleibt immer möglich (§§ 314, 626, 648a BGB).
 
 Regeln Sie im Vertrag ausdrücklich Fristen, was mit bereits erbrachten Teilleistungen geschieht und wie sie abgerechnet werden.
 
@@ -53,7 +54,7 @@ Vertragsstrafen sichern meist Geheimhaltung, Abwerbeverbote oder Termine. Prüfe
 
 ## Wettbewerbsverbot und Kundenschutz
 
-Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein. Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind. Ein Kundenschutz, der nur die konkreten Kunden des Auftraggebers betrifft, ist meist das mildere und sauberere Mittel.
+Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein. Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind. Auch eine Kundenschutzklausel, die Ihnen nur verbietet, für bestimmte Kunden des Auftraggebers zu arbeiten, ist ein Wettbewerbsverbot. In dem Fall des Bundesgerichtshofs ging es gerade um eine solche Klausel; sie war ohne Entschädigung unverbindlich. Sie greift weniger stark ein als ein allgemeines Verbot, braucht bei wirtschaftlich abhängigen Freelancern aber ebenfalls eine Entschädigung.
 
 ## Scheinselbstständigkeit
 
@@ -61,12 +62,12 @@ Ob jemand selbstständig oder beschäftigt ist, entscheidet sich nach den tatsä
 
 Das Risiko liegt vor allem beim Auftraggeber: Er schuldet den Gesamtsozialversicherungsbeitrag (§ 28e SGB IV) und kann den Arbeitnehmeranteil nur eingeschränkt über spätere Lohnabzüge zurückholen (§ 28g SGB IV). Für den Freelancer kann eine Umqualifizierung arbeitsrechtliche Folgen haben, etwa Urlaubs- und Kündigungsschutzansprüche.
 
-Klarheit verschafft das Statusfeststellungsverfahren bei der Deutschen Rentenversicherung Bund (§ 7a SGB IV). Nach derzeitiger Rechtslage ist es auf Antrag schon vor Beginn der Tätigkeit möglich (§ 7a Abs. 4a SGB IV); diese Regel tritt mit Ablauf des 30. Juni 2027 außer Kraft, wenn der Gesetzgeber sie nicht verlängert (§ 7a Abs. 7 SGB IV). Das Bundeswirtschafts- und das Bundesarbeitsministerium haben im Oktober 2026 Eckpunkte für eine Reform vorgelegt; geltendes Recht ist das noch nicht (Stand: November 2026).
+Klarheit verschafft das Statusfeststellungsverfahren bei der Deutschen Rentenversicherung Bund (§ 7a SGB IV). Nach derzeitiger Rechtslage ist es auf Antrag schon vor Beginn der Tätigkeit möglich (§ 7a Abs. 4a SGB IV); diese Regel tritt mit Ablauf des 30. Juni 2027 außer Kraft, wenn der Gesetzgeber sie nicht verlängert (§ 7a Abs. 7 SGB IV). Das Bundeswirtschafts- und das Bundesarbeitsministerium haben im Oktober 2026 Eckpunkte für eine Reform vorgelegt, die diese Befristung aufheben sollen; einen Gesetzentwurf gibt es dazu noch nicht (Stand: Dezember 2026).
 
 Typische Warnsignale:
 
 - feste Arbeitszeiten und Anwesenheitspflicht
-- eigene Firmen-E-Mail-Adresse und Einbindung in Teamstrukturen wie bei Angestellten
+- eine E-Mail-Adresse des Auftraggebers und Einbindung in Teamstrukturen wie bei Angestellten
 - nur ein Auftraggeber über lange Zeit
 - keine eigenen Betriebsmittel
 - keine Möglichkeit, Aufträge abzulehnen
@@ -80,7 +81,7 @@ Typische Warnsignale:
 5. Nutzungsrechte: Art, Umfang, Zeit, Gebiet; Übergang erst nach Zahlung?
 6. Kündigung: Fristen, Abrechnung von Teilleistungen?
 7. Vertragsstrafe: Anlass, Höhe, Obergrenze?
-8. Wettbewerbsverbot: nur während der Laufzeit, oder danach mit Entschädigung? Kundenschutz als Alternative?
+8. Wettbewerbsverbot oder Kundenschutz: nur während der Laufzeit, oder danach mit Entschädigung?
 9. Status: Arbeitsweise, Weisungen, Eingliederung im Alltag wirklich frei? Statusfeststellung erwägen.
 10. Geheimhaltung und Datenschutz geregelt?
 
@@ -90,4 +91,4 @@ Wenn der Vertrag vom Kunden kommt und Haftung oder Rechte weit über das Projekt
 
 Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) prüfe, entwerfe und verhandle ich Dienstleistungs- und Kooperationsverträge für Unternehmen, Gründer und Freelancer, auf Deutsch und Englisch. Im Erstgespräch sehen wir uns Ihren Vertrag gemeinsam an. Ich sage Ihnen, welche Klauseln ich ändern würde und womit Sie bei einer weitergehenden Prüfung rechnen müssen. Wie abgerechnet wird, vereinbaren wir vorab. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags. Das Erstgespräch kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen.
 
-*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im November 2026. Er ersetzt keine Beratung im Einzelfall.*
+*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

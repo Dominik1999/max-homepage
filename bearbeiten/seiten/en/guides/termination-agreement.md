@@ -1,16 +1,16 @@
 ---
 titel: Termination agreement: what to check before you sign | 925law
-beschreibung: Offered a termination agreement (Aufhebungsvertrag)? No right to withdraw, benefit suspension, severance, reference: what to check before signing.
+beschreibung: Offered a termination agreement (Aufhebungsvertrag)? No statutory withdrawal right, benefit suspension, severance, reference: what to check before signing.
 paar: artikel-aufhebungsvertrag
 rubrik: Employment
-stand: 2026-11-25
+stand: 2026-12-01
 ---
 # Termination agreement: what to check before you sign
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: November 2026
+Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
-> - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn**. The law provides for no time to think it over; you have to take that time yourself.
+> - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn** unless a right to do so has been expressly agreed. The law provides for no time to think it over; you have to take that time yourself.
 > - Without good cause, you risk a **twelve-week suspension** of unemployment benefit, and the period for which you receive benefit is shortened.
 > - You only get severance if it is in the agreement. The amount is a matter for negotiation.
 > - Besides the severance, check above all the end date, garden leave, reference, remaining holiday and the general settlement clause.
@@ -42,9 +42,9 @@ When the employment agency accepts good cause is set out in its internal guideli
 - the dismissal would have taken effect on the same date or an earlier one and the notice period is observed,
 - you were not protected against ordinary dismissal,
 
-and, in addition, severance of up to 0.5 months' salary per year of employment is paid. In that case, the agency does not check whether the threatened dismissal would have been lawful. With higher severance there can also be good cause; but then it depends on whether the threatened dismissal would have been lawful. The guidelines bind the agency, not the social courts.
+and, in addition, severance of up to 0.5 months' salary per year of employment is paid. In that case, the agency does not check whether the threatened dismissal would have been lawful. With higher severance there can also be good cause; but the agency then checks whether the threatened dismissal would have been lawful, including whether it would have been socially justified. The guidelines are internal instructions of the employment agency.
 
-If the employment ends earlier than it would have with ordinary notice from the employer and you receive severance, unemployment benefit is also suspended until the day on which the notice period would have expired (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
+If the employment ends earlier than it would have with ordinary notice from the employer and you receive severance, unemployment benefit is also suspended until the day on which the notice period would have expired, counted from the day you conclude the termination agreement (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
 
 With a termination agreement, too, you must register as looking for work within three days if the end is less than three months away (section 38(1) SGB III).
 
@@ -56,7 +56,7 @@ With a termination agreement, too, you must register as looking for work within 
 
 **Garden leave.** Agree whether you will be released from work until the end, whether the release is irrevocable, whether your pay, including variable components, continues and whether remaining holiday and overtime are set off against it.
 
-**Remaining holiday.** Holiday that can no longer be taken because the employment ends must be paid out (section 7(4) BUrlG). Put in writing how many days will be granted or paid out.
+**Remaining holiday.** Holiday that can no longer be taken because the employment ends must be paid out (section 7(4) BUrlG). Put in writing how many days will be granted or paid out. You cannot validly waive your statutory minimum leave while the employment continues, not even by a clause stating it has already been granted (section 13(1) BUrlG).
 
 **Reference.** On request, you are entitled to a qualified reference that also assesses your performance and conduct (section 109 GewO). Agree the overall grade or, better still, the full wording, plus your right to submit your own draft.
 
@@ -68,7 +68,7 @@ With a termination agreement, too, you must register as looking for work within 
 
 1. Don't sign at the first meeting; take the draft away.
 2. Has a dismissal been concretely threatened, and on what grounds?
-3. Compare the end date with the ordinary notice period.
+3. Compare the end date with the ordinary notice period, counted from the day you sign.
 4. Check the suspension risk: is the severance up to 0.5 months' salary per year, or higher?
 5. Severance: amount, gross or net, due date, whether it passes to your heirs.
 6. Garden leave: irrevocable? Pay? Holiday and overtime set off?
@@ -85,4 +85,4 @@ Before you sign. After signing, the only routes left are the duty to negotiate f
 
 I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
-*This guide gives a general overview of the law as of November 2026. It is not a substitute for advice on your individual case.*
+*This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

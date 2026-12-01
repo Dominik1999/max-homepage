@@ -3,11 +3,11 @@ titel: Dismissed in Germany? What to do in the first few days | 925law
 beschreibung: Received notice of dismissal? Three weeks to file a claim, registering with the employment agency, signing nothing: the first steps, with a checklist.
 paar: artikel-kuendigung
 rubrik: Employment
-stand: 2026-11-25
+stand: 2026-12-01
 ---
 # You've been dismissed: what to do in the first few days
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: November 2026
+Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
 > - You can only challenge a dismissal by filing a claim with the labour court **within three weeks of receiving it**. After that, it is as a rule treated as valid.
@@ -20,27 +20,27 @@ A dismissal catches most people unprepared. If you leave the letter in a drawer 
 
 ## 1. Note the date of receipt and work out the deadline
 
-If you want to argue that a dismissal is invalid, you must file a claim with the labour court (_Arbeitsgericht_) within three weeks of receiving the written notice (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is deemed valid from the outset (section 7 KSchG). The court only allows a late claim in exceptional cases, for example if you were prevented from filing despite taking all reasonable care (section 5 KSchG).
+If you want to argue that a dismissal is invalid, you must file a claim with the labour court (_Arbeitsgericht_) within three weeks of receiving the written notice (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is deemed valid from the outset (section 7 KSchG). A late claim is only possible in exceptional cases, for example if you were prevented from filing despite taking all reasonable care (section 5 KSchG).
 
-The dismissal counts as received once it has reached your sphere in such a way that you could, under normal circumstances, take note of it (section 130(1) BGB). If it is handed to you in person, that is immediate. If it is put through your letterbox, what counts is when you could normally be expected to check your letterbox next. Whether you open the letter straight away or happen to be away is in principle irrelevant (Federal Labour Court, judgment of 22 August 2019, 2 AZR 111/19). If an absence prevented you from filing in time despite all reasonable care, the court can admit the claim late (section 5 KSchG).
+The dismissal counts as received once it has reached your sphere in such a way that you could, under normal circumstances, take note of it (section 130(1) BGB; Federal Labour Court, judgment of 22 August 2019, 2 AZR 111/19). If it is handed to you in person, that is immediate. If it is put through your letterbox, what counts is when you could normally be expected to check your letterbox next. Whether you open the letter straight away or happen to be away is in principle irrelevant. If an absence prevented you from filing in time despite all reasonable care, the court must admit the claim late on application. The application must be made within two weeks of the obstacle ending (section 5(1) and (3) KSchG).
 
 How to calculate it: the day of receipt is not counted (section 187(1) BGB). The deadline ends three weeks later on the same weekday as the day of receipt (section 188(2) BGB). If the dismissal was received on a Tuesday, the deadline ends at midnight on the Tuesday three weeks later. If the last day falls on a Saturday, Sunday or public holiday, the deadline runs until the end of the next working day (section 193 BGB, section 222(2) ZPO).
 
 Keep the envelope and write down when and how you received the letter.
 
-Important: the three-week deadline also applies in small businesses and during the first six months, in other words even where the Dismissal Protection Act otherwise does not apply (section 23(1) KSchG). Other defects, such as a missing consultation of the works council, must also be raised within this deadline. Only if the dismissal was not given in writing at all does the deadline, on the wording of section 4 KSchG, not start to run; but you should not rely on that. Act early anyway.
+Important: the three-week deadline also applies in small businesses and during the first six months, in other words even where the Dismissal Protection Act otherwise does not apply (section 23(1) KSchG). Other defects, such as a missing consultation of the works council, must also be raised within this deadline. The deadline does not start to run if the dismissal was not given in writing at all. If the dismissal requires the consent of a public authority, for example because the employer knew of your pregnancy or severe disability, it only runs from when the authority's decision is notified to you (section 4 sentence 4 KSchG). Do not rely on either. Act early anyway.
 
 ## 2. Register with the employment agency
 
 Whether or not you intend to challenge the dismissal, you must register as looking for work. The obligation applies no later than three months before your employment ends. If there are less than three months between the dismissal and the end of your employment, you have three days from learning of it (section 38(1) SGB III). This expressly also applies if you go to court (section 38(1) sentence 3 SGB III).
 
-If you register late, you risk a one-week suspension of unemployment benefit (section 159(1) sentence 2 no. 9 and (6) SGB III). Registering as looking for work is not the same as registering as unemployed later; that is a separate step, due by the first day without employment at the latest (section 141 SGB III).
+If you register late, you risk a one-week suspension of unemployment benefit, and the period for which you receive benefit is shortened by those days (section 159(1) sentence 2 no. 9 and (6), section 148(1) no. 3 SGB III). Registering as looking for work is not the same as registering as unemployed later; that is a separate step, in person or online, by the first day without employment at the latest, because unemployment benefit is only paid from the date you register as unemployed (sections 137(1) no. 2, 141 SGB III).
 
 ## 3. Sign nothing beyond an acknowledgement of receipt
 
 Some employers present a further document along with the dismissal: a termination agreement, a waiver receipt (_Ausgleichsquittung_), a declaration that you will not sue, or a confirmation that you have "noted and accepted" the dismissal. With these you can lose rights you do not even know about yet. You may confirm receipt. For everything else, take your time until you have had your situation checked.
 
-If the dismissal states that it is based on urgent operational requirements and that you can claim severance if you let the deadline for a claim pass, section 1a KSchG applies: the severance is then 0.5 months' pay per year of employment, but you only become entitled to it if you do not sue. Whether the offer is a good one can only be judged once the dismissal has been reviewed.
+If the dismissal states that it is based on urgent operational requirements and that you can claim severance if you let the deadline for a claim pass, section 1a KSchG applies: the severance is then 0.5 months' pay per year of employment, but you only become entitled to it if you do not sue, and only when the notice period expires; a part-year of more than six months counts as a full year. Whether the offer is a good one can only be judged once the dismissal has been reviewed.
 
 ## 4. Check the form
 
@@ -52,7 +52,7 @@ If someone signed on the employer's behalf and no original power of attorney was
 
 If there is a works council (_Betriebsrat_) in your business, it must be consulted before every dismissal. A dismissal without consultation is invalid (section 102(1) BetrVG). Whether the consultation took place and was carried out properly is usually not apparent from the letter of dismissal. Note whether there is a works council and ask there. If the works council objected, the employer must send you a copy of its statement together with the dismissal (section 102(4) BetrVG).
 
-Special protection applies to certain groups. Pregnant employees may in principle not be dismissed; if the employer did not know about the pregnancy, it must be notified within two weeks of receiving the dismissal (section 17(1) MuSchG). During parental leave there is in principle a ban on dismissal (section 18 BEEG). Severely disabled employees can only be dismissed with the prior consent of the Integration Office (_Integrationsamt_) (section 168 SGB IX).
+Special protection applies to certain groups. Pregnant employees may in principle not be dismissed; if the employer did not know about the pregnancy, it must be notified within two weeks of receiving the dismissal (section 17(1) MuSchG); if you miss that period through no fault of your own, for example because you did not yet know you were pregnant, you must notify the employer without delay. During parental leave there is in principle a ban on dismissal (section 18 BEEG). After the first six months of employment, severely disabled employees and those with equivalent status can in principle only be dismissed with the prior consent of the Integration Office (_Integrationsamt_); as a rule, the disability must have been established or applied for when the dismissal is received (sections 151(3), 168, 173 SGB IX).
 
 Whether the Dismissal Protection Act applies as a whole depends mainly on two points: your employment has lasted more than six months (section 1(1) KSchG), and the business regularly employs more than ten employees, with part-timers counted pro rata (section 23(1) KSchG). The employer then needs a reason relating to your person or your conduct, or urgent operational requirements (section 1(2) KSchG).
 
@@ -92,4 +92,4 @@ At the latest when you think the dismissal is unjustified, severance is on the t
 
 In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
 
-*This guide gives a general overview of the law as of November 2026. It is not a substitute for advice on your individual case.*
+*This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*
