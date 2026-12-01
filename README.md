@@ -31,6 +31,12 @@ kam (`?sent=1#form-thanks` bzw. `?error=…#form-status`), und das CSS blendet d
 Rate-Limit: `kontakt.php` speichert die gehashte IP in `~/tmp/925law-rl/` (ersatzweise im gesperrten Ordner
 `public_html/.925law-rl/`); der tägliche Cronjob löscht Dateien älter als 24 Stunden. Daraus folgt die Frist
 „spätestens 48 Stunden“ in der Datenschutzerklärung (Ziffer 5): Cronjob deshalb in der konsoleH täglich laufen lassen.
+Eingangsbestätigung: `kontakt.php` schickt dem Absender eine Mail auf Deutsch und Englisch (zuerst die Sprache der
+Formularseite, Feld `lang`), ohne den Nachrichtentext zu wiederholen. Die Texte stehen oben im Abschnitt 2 im Array `$T`.
+Aufbau: `multipart/related` mit `multipart/alternative` (Text + HTML, beide Base64) und dem Logo als Inline-PNG
+(`cid:logo925@925law.de`). Das PNG (925-Stempel, Koralle-Ringe, 192 × 192, angezeigt 96 × 96) steckt als Base64 in
+`$LOGO_B64`, damit es ohne Bild-URL und trotz Passwortschutz der Seite angezeigt wird. Vorschau ohne Server:
+`arbeitsstand/mail-vorschau.eml` (in Apple Mail öffnen) und `arbeitsstand/mail-vorschau.html`.
 
 ## Ordner und Quellen
 
@@ -47,7 +53,7 @@ Rate-Limit: `kontakt.php` speichert die gehashte IP in `~/tmp/925law-rl/` (ersat
 | `website/script.js` | **Einziges Script**: Menü, Kontaktformular (Prüfung, Versand per `fetch`, Lade-/Erfolgs-/Fehlerzustand, `fill_ms`), Inhaltsverzeichnis, aufklappbare Blöcke. Wird direkt bearbeitet. |
 | `website/fonts.css`, `website/fonts/` | Selbst gehostete Schriften (Archivo, IBM Plex Sans). |
 | `website/portrait-sw.webp`, `website/portrait-klein.webp` | Porträt in „Über mich“ und rundes Foto im Steckbrief der Startseite (192 × 192). |
-| `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + kurze Eingangsbestätigung. Eigenständig, direkt bearbeiten. |
+| `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + zweisprachige Eingangsbestätigung mit Logo. Eigenständig, direkt bearbeiten. |
 | `bearbeiten/fetch_fonts.py` | Lädt die Schriftdateien nach und prüft ihre Prüfsummen. Nur nötig, falls `website/fonts/` je leer ist. |
 | `bearbeiten/build_og.py` | Erzeugt die Vorschaubilder für geteilte Links (`website/og-925law-de.png`, `og-925law-en.png`, 1200 × 630) im Koralle-Design; Texte stehen oben im Skript, Farben kommen aus `site.css`. Braucht pillow, fonttools, brotli, uharfbuzz (Anleitung im Skript). Danach `build_site.py`. |
 | `bearbeiten/server/logs_aufraeumen.php` | Cronjob (täglich, liegt auf dem Server in `~/cron/`): löscht Zugriffsprotokolle nach 7 Tagen und die Rate-Limit-Dateien des Formulars nach 24 Stunden. |
