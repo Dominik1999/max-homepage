@@ -90,6 +90,6 @@ At first instance in the labour court, each side bears its own lawyer's fees, ev
 
 At the latest when you think the dismissal is unjustified, severance is on the table or you are handed a further document to sign. The earlier, the more options remain: a rejection under section 174 BGB, for example, has to be made within a few days.
 
-In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
+In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

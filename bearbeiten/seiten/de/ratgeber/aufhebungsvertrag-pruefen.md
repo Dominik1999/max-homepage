@@ -83,6 +83,6 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über das Gebot fairen Verhandelns oder die Anfechtung, und beide sind schwer zu beweisen. Vor der Unterschrift ist dagegen noch alles verhandelbar.
 
-Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet pauschal 225 € inklusive USt und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

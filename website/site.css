@@ -1059,3 +1059,25 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: auto; -webkit-hyphens: auto; }
 /* Kontaktformular ohne JavaScript: Rücksprung von kontakt.php auf #form-thanks bzw. #form-status */
 .form-thanks[hidden]:target, .form-status[hidden]:target { display: block !important; }
 .form-wrap:has(.form-thanks:target) .form { display: none; }
+
+/* ---------- Kosten: Startseiten-Kasten (Fließtext statt Liste) und Kostenseite ---------- */
+.fee-info { padding: 24px; }
+.fee-info p { color: var(--ink-2); font-size: 0.9375rem; max-width: 34em; }
+.fee-info p + p { margin-top: .9em; }
+.fee-info .more { color: var(--ink); font-weight: 600; }
+@media (min-width: 900px) { .fee-info { padding: 40px; align-self: center; } }
+.cost-more { margin-top: 20px; }
+.fee-table-wrap { margin-top: 1.25em; max-width: 46em; overflow-x: auto; }
+.fee-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; border-top: 1px solid var(--ink); }
+.fee-table caption { text-align: left; font-weight: 600; color: var(--ink); padding-bottom: 10px; }
+.fee-table th, .fee-table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
+.fee-table thead th { font-size: 0.75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.fee-table td.num, .fee-table th.num { text-align: right; padding-right: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fee-table tr.sum th, .fee-table tr.sum td { color: var(--ink); font-weight: 600; }
+.fee-table tbody th { font-weight: 400; }
+.fee-examples { margin-top: 28px; }
+.fee-examples .faq-a { max-width: 46em; }
+.fee-examples h3 { font-family: var(--display); font-weight: 500; font-size: 1.0625rem; letter-spacing: -0.01em; color: var(--ink); margin-top: 1.5em; }
+.fee-examples h3:first-child { margin-top: 0; }
+.fee-examples .fee-table-wrap { margin-top: .75em; }
+.fee-stand { font-size: 0.875rem; color: var(--muted); }

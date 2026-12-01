@@ -90,6 +90,6 @@ Im ersten Rechtszug vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten 
 
 Spätestens dann, wenn Sie die Kündigung für unberechtigt halten, eine Abfindung im Raum steht oder Ihnen ein weiteres Papier zur Unterschrift vorgelegt wird. Je früher, desto mehr Möglichkeiten bleiben: Eine Zurückweisung nach § 174 BGB etwa muss innerhalb weniger Tage erfolgen.
 
-Im Erstgespräch sehe ich mir Ihre Kündigung und Ihre Unterlagen an. Sie erfahren, welche Fristen laufen, wo ich Ansatzpunkte sehe und was ein Vorgehen kosten würde. Es kostet pauschal 226,10 € inklusive USt (190 € netto) und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags, auf Deutsch oder Englisch.
+Im Erstgespräch sehe ich mir Ihre Kündigung und Ihre Unterlagen an. Sie erfahren, welche Fristen laufen, wo ich Ansatzpunkte sehe und was ein Vorgehen kosten würde. Es kostet pauschal 225 € inklusive USt und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags, auf Deutsch oder Englisch.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

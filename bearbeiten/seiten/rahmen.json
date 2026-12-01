@@ -60,7 +60,7 @@
     "keypoints_fallback": "Das Wichtigste in Kürze",
     "contact_label": "Kontakt",
     "contact_h": "Erstgespräch anfragen",
-    "kontakt_text_standard": "Schreiben Sie mir kurz, worum es geht, und nennen Sie jede Frist, die Sie kennen. Bei einer Kündigung ist das der Tag, an dem Sie sie erhalten haben, bei einem Vertrag der Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 226,10&nbsp;€ inkl.&nbsp;USt (190&nbsp;€ netto).",
+    "kontakt_text_standard": "Schreiben Sie mir kurz, worum es geht, und nennen Sie jede Frist, die Sie kennen. Bei einer Kündigung ist das der Tag, an dem Sie sie erhalten haben, bei einem Vertrag der Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 225&nbsp;€ inkl.&nbsp;USt.",
     "kontakt_hinweis_standard": "Verträge und andere Unterlagen schicken Sie mir am einfachsten per E-Mail.",
     "f_hp": "Bitte leer lassen",
     "f_name": "Name",
@@ -104,6 +104,10 @@
       [
         "/de/ratgeber/",
         "Ratgeber"
+      ],
+      [
+        "/de/kosten.html",
+        "Kosten"
       ]
     ],
     "foot_legal_h": "Rechtliches",
@@ -186,7 +190,7 @@
     "keypoints_fallback": "Key points",
     "contact_label": "Contact",
     "contact_h": "Request a consultation",
-    "kontakt_text_standard": "Tell me briefly what it is about and mention any deadline you know of. After a dismissal, that is the day you received it; for a contract, the day by which you are meant to sign. || The first consultation costs €226.10 incl. VAT (€190 net).",
+    "kontakt_text_standard": "Tell me briefly what it is about and mention any deadline you know of. After a dismissal, that is the day you received it; for a contract, the day by which you are meant to sign. || The first consultation costs €225 incl. VAT.",
     "kontakt_hinweis_standard": "The easiest way to send me contracts and other documents is by email.",
     "f_hp": "Please leave empty",
     "f_name": "Name",
@@ -230,6 +234,10 @@
       [
         "/guides/",
         "Guides"
+      ],
+      [
+        "/fees.html",
+        "Fees"
       ]
     ],
     "foot_legal_h": "Legal",

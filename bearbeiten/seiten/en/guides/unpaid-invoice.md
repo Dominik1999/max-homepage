@@ -78,6 +78,6 @@ Reminders by letter or email do not stop the limitation period. It is suspended,
 
 When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, they can be obliged to reimburse the cost of a lawyer's letter as damages for delay, as a rule only up to the amount of the statutory fees under the RVG.
 
-In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case. The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank publishes the current rate.*

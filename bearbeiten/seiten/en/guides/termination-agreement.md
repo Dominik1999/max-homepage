@@ -83,6 +83,6 @@ With a termination agreement, too, you must register as looking for work within 
 
 Before you sign. After signing, the only routes left are the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
 
-I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It is a fixed fee of €226.10 incl. VAT (€190 net), credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*
