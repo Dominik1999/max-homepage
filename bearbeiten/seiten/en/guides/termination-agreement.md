@@ -2,6 +2,7 @@
 titel: Termination agreement: what to check before you sign | 925law
 beschreibung: Offered a termination agreement (Aufhebungsvertrag)? No statutory withdrawal right, benefit suspension, severance, reference: what to check before signing.
 paar: artikel-aufhebungsvertrag
+nav: ratgeber
 rubrik: Employment
 stand: 2026-12-01
 ---
@@ -14,6 +15,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Without good cause, you risk a **twelve-week suspension** of unemployment benefit, and the period for which you receive benefit is shortened.
 > - You only get severance if it is in the agreement. The amount is a matter for negotiation.
 > - Besides the severance, check above all the end date, garden leave, reference, remaining holiday and the general settlement clause.
+> - **Asked to sign soon?** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 A termination agreement ends the employment by mutual consent. That is attractive for employers because they avoid a dismissal and its risks. They need no grounds for dismissal and no consultation of the works council, and there is no threat of an unfair dismissal claim. For you, a termination agreement can make sense, for example if you want to leave anyway or a good severance is on offer. But you should know what you are giving up before you sign.
 
@@ -67,7 +69,7 @@ With a termination agreement, too, you must register as looking for work within 
 ## Checklist before signing
 
 1. Don't sign at the first meeting; take the draft away.
-2. Has a dismissal been concretely threatened, and on what grounds?
+2. Has your employer specifically threatened to dismiss you, and on what grounds?
 3. Compare the end date with the ordinary notice period, counted from the day you sign.
 4. Check the suspension risk: is the severance up to 0.5 months' salary per year, or higher?
 5. Severance: amount, gross or net, due date, whether it passes to your heirs.
@@ -83,6 +85,6 @@ With a termination agreement, too, you must register as looking for work within 
 
 Before you sign. After signing, the only routes left are the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
 
-I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

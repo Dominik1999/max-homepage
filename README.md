@@ -56,7 +56,7 @@ Aufbau: `multipart/related` mit `multipart/alternative` (Text + HTML, beide Base
 | `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + zweisprachige Eingangsbestätigung mit Logo. Eigenständig, direkt bearbeiten. |
 | `bearbeiten/fetch_fonts.py` | Lädt die Schriftdateien nach und prüft ihre Prüfsummen. Nur nötig, falls `website/fonts/` je leer ist. |
 | `bearbeiten/build_og.py` | Erzeugt die Vorschaubilder für geteilte Links (`website/og-925law-de.png`, `og-925law-en.png`, 1200 × 630) im Koralle-Design; Texte stehen oben im Skript, Farben kommen aus `site.css`. Braucht pillow, fonttools, brotli, uharfbuzz (Anleitung im Skript). Danach `build_site.py`. |
-| `bearbeiten/server/logs_aufraeumen.php` | Cronjob (täglich, liegt auf dem Server in `~/cron/`): löscht Zugriffsprotokolle nach 7 Tagen und die Rate-Limit-Dateien des Formulars nach 24 Stunden. |
+| `bearbeiten/server/logs_aufraeumen.php` | Cronjob (täglich, liegt auf dem Server in `~/cron/`): löscht Zugriffsprotokolle mit Dateidatum älter als 5 Tagen (damit kein Eintrag älter als 7 Tage ist, Datenschutz Ziffer 3) und die Rate-Limit-Dateien des Formulars nach 24 Stunden (auch Altlasten in `~/.tmp/`). |
 
 ### Quelldateien der Seiten
 
@@ -76,7 +76,7 @@ kontakt_text: Absatz 1 über dem Formular || Absatz 2   (fehlt die Angabe: Stand
 kontakt_hinweis: Satz unter den Kontaktdaten          (fehlt die Angabe: Standardtext aus rahmen.json)
 kontakt: ohne-tint      (optional: Kontaktbereich ohne farbigen Grund; „keine“ = ohne Formular)
 robots: noindex         (optional: nicht indexieren, nicht in der Sitemap)
-nav: ratgeber           (optional: markiert „Ratgeber“ in der Navigation als aktuelle Seite)
+nav: ratgeber           (optional: markiert den Menüpunkt als aktuelle Seite: ratgeber, rechtsgebiete oder kosten)
 -->
 ```
 
@@ -100,7 +100,7 @@ Fachbegriffe im englischen Text (kursiv mit `lang="de"`). Das Inhaltsverzeichnis
 Der Generator setzt automatisch: `<head>` mit Titel, Description, Canonical, hreflang (de/en/x-default), Open Graph,
 strukturierte Daten (JSON-LD: `Attorney` auf den Startseiten, `FAQPage` auf Seiten mit sichtbaren Fragen und mit
 genau deren Text, `BreadcrumbList` auf Unterseiten, `Article` bei Ratgeber-Artikeln), Kopfzeile, Kontaktbereich,
-Fußzeile, typografische Anführungszeichen in englischen Artikeln, `<lastmod>` in der Sitemap, geschützte Leerzeichen nach `§`, `Abs.`, `Nr.` und vor `€`, die Sitemap und `?v=`-Prüfsummen an CSS, JS
+Fußzeile, typografische Anführungszeichen in englischen Artikeln, `<lastmod>` in der Sitemap (Angabe `stand`, sonst Datum des letzten Commits der Quelldatei), `datePublished` der Artikel (Angabe `veroeffentlicht`, sonst 2026-11-30), das Inhaltsverzeichnis als aufklappbaren Block (mobil zu, ab 1100 px Seitenleiste), geschützte Leerzeichen nach `§`, `Abs.`, `Nr.` und vor `€`, die Sitemap und `?v=`-Prüfsummen an CSS, JS
 und Bildern (Cache-Busting).
 
 Er **bricht ab**, wenn eine Seite Google Fonts, einen `<style>`-Block, ein `style`-Attribut, ein ausführbares

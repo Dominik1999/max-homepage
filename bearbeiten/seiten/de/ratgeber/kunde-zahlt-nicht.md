@@ -2,10 +2,11 @@
 titel: Kunde zahlt nicht: Mahnung, Mahnbescheid, Klage | 925law
 beschreibung: Rechnung offen? Wann Verzug eintritt, welche Zinsen und 40-Euro-Pauschale Sie verlangen können, Mahnbescheid, Klage, Verjährung: Schritt für Schritt.
 paar: artikel-zahlung
+nav: ratgeber
 rubrik: Geschäftsleben
 stand: 2026-12-01
 ---
-# Kunde zahlt nicht: Ihre Schritte von der Mahnung bis zum Vollstreckungstitel
+# Kunde zahlt nicht: von der Mahnung zum Titel
 
 Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
@@ -33,11 +34,11 @@ Während des Verzugs ist eine Geldschuld zu verzinsen. Der Zinssatz beträgt fü
 
 Gegenüber Unternehmern können Sie zusätzlich eine Pauschale von 40 € verlangen, auch für Abschlagszahlungen (§ 288 Abs. 5 BGB). Sie wird auf spätere Rechtsverfolgungskosten angerechnet. Eine im Voraus vereinbarte Klausel, die Verzugszinsen ausschließt, ist unwirksam (§ 288 Abs. 6 BGB).
 
-Ist der Kunde bereits in Verzug, kann er verpflichtet sein, Ihnen auch die Kosten eines Anwalts, den Sie danach beauftragen, als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG (§§ 280 Abs. 1 und 2, 286 BGB, § 288 Abs. 4 BGB); die 40-€-Pauschale wird darauf angerechnet (§ 288 Abs. 5 Satz 3 BGB). Die Kosten der ersten Mahnung, die den Verzug erst begründet, gehören nicht dazu, weil sie vor Verzugseintritt entstehen.
+Ist der Kunde schon in Verzug, muss er Ihnen meist auch die Kosten eines Anwalts ersetzen, den Sie danach beauftragen (§§ 280 Abs. 1 und 2, 286, 288 Abs. 4 BGB). Das gilt in der Regel bis zur Höhe der gesetzlichen Gebühren nach dem RVG. Die 40-€-Pauschale wird darauf angerechnet (§ 288 Abs. 5 Satz 3 BGB). Die Kosten der ersten Mahnung, die den Verzug erst begründet, gehören nicht dazu, weil sie vor Verzugseintritt entstehen.
 
 ## Schritt 3: Letzte Zahlungsaufforderung
 
-Bevor Sie das Gericht einschalten, lohnt sich oft ein letztes Schreiben mit konkreter Frist und der Ankündigung gerichtlicher Schritte, auf Wunsch von einer Anwaltskanzlei. Ist der Betrag streitig, weil der Kunde Mängel rügt, sollten Sie die Einwände vor dem nächsten Schritt prüfen lassen.
+Bevor Sie das Gericht einschalten, lohnt sich oft ein letztes Schreiben mit konkreter Frist und der Ankündigung gerichtlicher Schritte, auf Wunsch von mir. Ist der Betrag streitig, weil der Kunde Mängel rügt, sollten Sie die Einwände vor dem nächsten Schritt prüfen lassen.
 
 ## Schritt 4: Gerichtliches Mahnverfahren
 
@@ -78,6 +79,6 @@ Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird s
 
 Wenn der Kunde Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist der Schuldner schon in Verzug, kann er verpflichtet sein, die Kosten eines anwaltlichen Schreibens als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG.
 
-Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) setze ich Forderungen außergerichtlich und gerichtlich durch, für Unternehmen, Gründer und Freelancer. Im Erstgespräch prüfe ich Ihre Unterlagen und sage Ihnen, welchen Weg ich empfehle und womit Sie bei den Kosten rechnen müssen. Es kostet pauschal 225 € inklusive USt und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) setze ich Forderungen außergerichtlich und gerichtlich durch, für Unternehmen, Gründer und Freelancer. Im Erstgespräch prüfe ich Ihre Unterlagen und sage Ihnen, welchen Weg ich empfehle und womit Sie bei den Kosten rechnen müssen. Es kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall. Der Basiszinssatz ändert sich jeweils zum 1. Januar und 1. Juli; den aktuellen Wert veröffentlicht die Deutsche Bundesbank.*

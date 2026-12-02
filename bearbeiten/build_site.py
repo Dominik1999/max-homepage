@@ -31,7 +31,7 @@ Sicherheitsnetz: Der Lauf bricht ab, wenn eine Seite Google Fonts, <style>-Blöc
 ausführbare Inline-Scripts (nur JSON-LD ist inline erlaubt), mehr oder weniger als eine <h1>,
 ungültiges JSON-LD, Gedankenstriche (—) im sichtbaren Text oder einen toten internen Link enthält.
 """
-import hashlib, html, json, pathlib, re, sys, time
+import hashlib, html, json, pathlib, re, subprocess, sys, time
 
 from build_legal import legal_sources, path_of as legal_path
 
@@ -449,6 +449,10 @@ def footer(page):
       </ul>
     </div>
     <div class="foot-col">
+      <p class="foot-h">{R["foot_more_h"]}</p>
+      <ul>
+{links(R["foot_more"])}
+      </ul>
       <p class="foot-h">{R["foot_legal_h"]}</p>
       <ul>
 {links(R["foot_legal"])}
@@ -509,6 +513,9 @@ def jsonld_breadcrumbs(page, body):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
 
 
+ARTICLE_PUBLISHED_DEFAULT = "2026-11-30"   # Erstveröffentlichung der Ratgeber; je Artikel änderbar mit „veroeffentlicht:“
+
+
 def jsonld_article(page, h1):
     stand = page["meta"].get("stand", "")
     data = {
@@ -520,9 +527,9 @@ def jsonld_article(page, h1):
         "publisher": {"@type": "Organization", "name": "925law", "url": DOMAIN + home_of(page["lang"])},
         "image": DOMAIN + RAHMEN[page["lang"]]["og_image"],
     }
-    if stand:
-        data["datePublished"] = stand
-        data["dateModified"] = stand
+    published = page["meta"].get("veroeffentlicht") or ARTICLE_PUBLISHED_DEFAULT
+    data["datePublished"] = published
+    data["dateModified"] = max(stand, published) if stand else published
     return data
 
 
@@ -598,7 +605,7 @@ def collect_pages():
             pages.append({"src": rel, "lang": lang, "kind": kind, "meta": meta, "source": body, "url": url,
                           "is_home": url == home_of(lang), "has_contact": meta.get("kontakt") != "keine",
                           "nav": meta.get("nav"), "noindex": meta.get("robots") == "noindex",
-                          "mtime": f.stat().st_mtime})
+                          "mtime": f.stat().st_mtime, "path": f})
     for page, lang, content, todos in legal_sources():
         R = RAHMEN[lang]
         title = re.search(r"<h1>(.*?)</h1>", content).group(1)
@@ -615,6 +622,15 @@ def collect_pages():
     for p in pages:
         p["alternates"] = pairs.get(p["meta"].get("paar"), {p["lang"]: p["url"]})
     return pages
+
+
+TOC_BOX = re.compile(r'<div class="aside-inner">\s*<p class="toc-h">(.*?)</p>\s*<ul class="toc">(.*?)</ul>\s*</div>', re.S)
+
+
+def toc_details(body):
+    """Inhaltsverzeichnis als aufklappbarer Block: mobil zu (unter dem Kopfbereich), ab 1100 px offen in der Seitenleiste."""
+    return TOC_BOX.sub(lambda m: '<details class="aside-inner toc-box">\n        <summary class="toc-h">%s</summary>\n'
+                       '        <ul class="toc">%s</ul>\n      </details>' % (m.group(1), m.group(2)), body)
 
 
 def render(page):
@@ -642,7 +658,7 @@ def render(page):
     else:
         body = page["source"].rstrip("\n") + "\n"
     if page["kind"] != "legal":
-        body = nb(body)
+        body = nb(toc_details(body))
     if page["is_home"]:
         ld.append(jsonld_attorney(page))
     faq = jsonld_faq(body)
@@ -756,6 +772,16 @@ def check_links(outputs):
                 fail("%s: toter Link %s" % (url, target))
 
 
+def git_date(path):
+    """Datum des letzten Commits, der die Quelldatei geändert hat (JJJJ-MM-TT); leer, wenn git fehlt."""
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(path)], cwd=ROOT,
+                             capture_output=True, text=True, timeout=10)
+        return out.stdout.strip() if out.returncode == 0 else ""
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
 def main():
     pages = collect_pages()
     outputs, todos = {}, []
@@ -785,7 +811,7 @@ def main():
     for page in pages:
         if page["kind"] == "legal" or page.get("noindex"):
             continue
-        lastmod = page["meta"].get("stand") or time.strftime("%Y-%m-%d", time.localtime(page["mtime"]))
+        lastmod = page["meta"].get("stand") or git_date(page["path"]) or time.strftime("%Y-%m-%d", time.localtime(page["mtime"]))
         sm += "  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n" % (DOMAIN + page["url"], lastmod)
         if len(page["alternates"]) > 1:
             for code in LANGS:

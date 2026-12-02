@@ -73,9 +73,11 @@ if (isset($_POST['fill_ms']) && ctype_digit((string)$_POST['fill_ms']) && (int)$
   $spamVerdacht = true;
 }
 
-$name    = trim($_POST['name'] ?? '');
-$email   = trim($_POST['email'] ?? '');
-$message = trim($_POST['message'] ?? '');
+// Nur Zeichenketten annehmen: name[]=… o. Ä. ergibt sonst in PHP 8 einen TypeError (Fehler 500)
+$str     = function ($k) { return is_string($_POST[$k] ?? null) ? trim($_POST[$k]) : ''; };
+$name    = $str('name');
+$email   = $str('email');
+$message = $str('message');
 $consent = !empty($_POST['consent']);
 
 if ($name === '' || $message === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
@@ -89,12 +91,12 @@ if (!$consent) {
 }
 
 // ---------------------------------------------------------------
-// Rate-Limit je IP (IP nur als Tages-Hash). Die Dateien liegen in ~/tmp/925law-rl/ außerhalb
-// des Webroots, damit auch der tägliche Cronjob (bearbeiten/server/logs_aufraeumen.php) sie
-// löschen kann: so gilt die Frist "spätestens 48 Stunden" aus der Datenschutzerklärung.
+// Rate-Limit je IP (IP nur als Tages-Hash). Der tägliche Cronjob (bearbeiten/server/logs_aufraeumen.php)
+// löscht die Dateien nach 24 Stunden: so gilt die Frist "spätestens 48 Stunden" aus der Datenschutzerklärung.
 // ---------------------------------------------------------------
-// Erste Wahl: ~/tmp/925law-rl (Home-Verzeichnis; __DIR__ ist public_html mit aufgelösten Symlinks).
-// Ist das nicht beschreibbar: public_html/.925law-rl (per .htaccess gesperrt). Der Cronjob räumt beide auf.
+// Speicherort auf Hetzner: public_html/.925law-rl/ (per .htaccess gesperrt). __DIR__ ist dort
+// /usr/www/users/e3ersy (der Webroot), der erste Versuch dirname(__DIR__)/tmp/925law-rl ist daher
+// nicht beschreibbar und greift nur auf anderen Servern. Der Cronjob räumt beide Ordner auf.
 $RL_DIR = dirname(__DIR__) . '/tmp/925law-rl';
 if (!is_dir($RL_DIR)) { @mkdir($RL_DIR, 0700, true); }
 if (!is_dir($RL_DIR) || !is_writable($RL_DIR)) {
@@ -127,6 +129,10 @@ if ($ip !== '') {
 
 $safeName  = str_replace(["\r", "\n"], ' ', $name);
 $safeEmail = str_replace(["\r", "\n"], '', $email);
+// Anrede der Bestätigung: Namen nur übernehmen, wenn er wie reiner Text aussieht (kein "@", "http", "www.",
+// höchstens 60 Zeichen). Sonst neutrale Anrede, damit niemand über das Namensfeld Links oder Adressen
+// als Mail von kontakt@925law.de an fremde Empfänger schicken kann.
+$greetName = (mb_strlen($safeName) <= 60 && !preg_match('#(@|http|www\.)#i', $safeName)) ? $safeName : '';
 $zeit      = gmdate('Y-m-d H:i') . ' UTC';
 
 // ---------------------------------------------------------------
@@ -171,12 +177,13 @@ $T = [
     'below'   => 'Deutsche Fassung unten.',
     'subject' => 'Ihre Nachricht an 925law',
     'greet'   => 'Guten Tag {NAME},',
-    'p1'      => 'vielen Dank für Ihre Anfrage. Ihre Nachricht ist bei mir eingegangen. Ich melde mich in der Regel innerhalb eines Arbeitstags unter dieser E-Mail-Adresse.',
+    'greet0'  => 'Guten Tag,',
+    'p1'      => 'vielen Dank für Ihre Nachricht, sie ist bei mir angekommen. Ich melde mich in der Regel innerhalb eines Arbeitstags unter dieser E-Mail-Adresse.',
     'p2'      => 'Läuft eine Frist, rufen Sie mich bitte an: {TEL}.',
     'tel'     => '030 75003173',
     'p3'      => 'Bitte beachten Sie: Diese automatische Bestätigung ist noch keine Rechtsberatung. Eine rechtliche Einschätzung erhalten Sie erst, nachdem ich Ihr Anliegen persönlich geprüft habe.',
     'signoff' => 'Mit freundlichen Grüßen',
-    'auto'    => 'Diese E-Mail wurde automatisch erzeugt. Bitte antworten Sie nicht direkt darauf. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.',
+    'auto'    => 'Diese E-Mail wurde automatisch erzeugt. Unterlagen wie Verträge oder Schreiben können Sie mir als Antwort auf diese E-Mail schicken. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.',
     'phone'   => 'Telefon',
     'imprint' => 'Impressum',
     'impUrl'  => 'https://925law.de/de/impressum.html',
@@ -186,12 +193,13 @@ $T = [
     'below'   => 'English version below.',
     'subject' => 'Your message to 925law',
     'greet'   => 'Hello {NAME},',
+    'greet0'  => 'Hello,',
     'p1'      => 'Thank you for your enquiry. Your message has been received. I will usually get back to you at this email address within one business day.',
     'p2'      => 'If a deadline is running, please call me: {TEL}.',
     'tel'     => '+49 30 75003173',
     'p3'      => 'Please note: this automated confirmation is not legal advice. You will only receive a legal assessment once I have personally reviewed your matter.',
     'signoff' => 'Kind regards',
-    'auto'    => 'This is an automated confirmation. Please do not reply to this email. If you did not submit a message via 925law.de, please ignore this email.',
+    'auto'    => 'This is an automated confirmation. You can send me documents such as contracts or letters by replying to this email. If you did not submit a message via 925law.de, please ignore this email.',
     'phone'   => 'Phone',
     'imprint' => 'Legal notice (Impressum)',
     'impUrl'  => 'https://925law.de/impressum.html',
@@ -211,7 +219,7 @@ foreach ($order as $i => $l) {
   if ($i > 0) { $replyText .= "\n" . $line . "\n\n"; }
   $replyText .=
     strtoupper($t['label']) . "\n\n" .
-    str_replace('{NAME}', $safeName, $t['greet']) . "\n\n" .
+    ($greetName !== '' ? str_replace('{NAME}', $greetName, $t['greet']) : $t['greet0']) . "\n\n" .
     $t['p1'] . "\n\n" .
     str_replace('{TEL}', $t['tel'], $t['p2']) . "\n\n" .
     $t['p3'] . "\n\n" .
@@ -223,13 +231,13 @@ $replyText .=
   "925law · Max Englhard, Rechtsanwalt\n" .
   "Kaiserkorso 2, 12101 Berlin\n" .
   $T['de']['phone'] . ' / ' . $T['en']['phone'] . ": +49 30 75003173\n" .
-  "E-Mail: kontakt@925law.de\n" .
+  "E-Mail / Email: kontakt@925law.de\n" .
   $first['imprint'] . ': ' . $first['impUrl'] . "\n" .
   $other['imprint'] . ': ' . $other['impUrl'] . "\n";
 $replyText = wordwrap($replyText, 76, "\n", false);
 
 // ---- HTML-Fassung (Tabellenlayout, nur Inline-Styles, keine externen Ressourcen) ----
-$nameHtml = htmlspecialchars($safeName, ENT_QUOTES, 'UTF-8');
+$nameHtml = htmlspecialchars($greetName, ENT_QUOTES, 'UTF-8');
 $font     = "Arial, Helvetica, sans-serif";
 $pStyle   = 'margin:0 0 14px 0;font-family:' . $font . ';font-size:15px;line-height:1.6;color:#161616;';
 $smallP   = 'margin:0;font-family:' . $font . ';font-size:12px;line-height:1.5;color:#6b6b6b;';
@@ -246,7 +254,7 @@ foreach ($order as $i => $l) {
   $sections .=
     '<tr><td lang="' . $l . '" style="padding:0;">' .
     '<p style="margin:0 0 16px 0;font-family:' . $font . ';font-size:11px;line-height:1.4;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:#6b6b6b;">' . $t['label'] . '</p>' .
-    '<p style="' . $pStyle . '">' . str_replace('{NAME}', $nameHtml, htmlspecialchars($t['greet'], ENT_QUOTES, 'UTF-8')) . '</p>' .
+    '<p style="' . $pStyle . '">' . ($greetName !== '' ? str_replace('{NAME}', $nameHtml, htmlspecialchars($t['greet'], ENT_QUOTES, 'UTF-8')) : htmlspecialchars($t['greet0'], ENT_QUOTES, 'UTF-8')) . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p1'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . 'font-weight:bold;">' . str_replace('{TEL}', $tel, htmlspecialchars($t['p2'], ENT_QUOTES, 'UTF-8')) . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p3'], ENT_QUOTES, 'UTF-8') . '</p>' .
@@ -271,7 +279,7 @@ $replyHtml =
   '<p style="' . $smallP . '"><strong style="color:#161616;">925law</strong> · Max Englhard, Rechtsanwalt<br>' .
   'Kaiserkorso 2, 12101 Berlin<br>' .
   $T['de']['phone'] . ' / ' . $T['en']['phone'] . ': <a href="tel:+493075003173" style="color:#6b6b6b;text-decoration:underline;white-space:nowrap;">+49 30 75003173</a><br>' .
-  'E-Mail: <a href="mailto:kontakt@925law.de" style="color:#6b6b6b;text-decoration:underline;">kontakt@925law.de</a><br>' .
+  'E-Mail / Email: <a href="mailto:kontakt@925law.de" style="color:#6b6b6b;text-decoration:underline;">kontakt@925law.de</a><br>' .
   '<a href="' . $first['impUrl'] . '" style="color:#6b6b6b;text-decoration:underline;">' . htmlspecialchars($first['imprint'], ENT_QUOTES, 'UTF-8') . '</a> · ' .
   '<a href="' . $other['impUrl'] . '" style="color:#6b6b6b;text-decoration:underline;">' . htmlspecialchars($other['imprint'], ENT_QUOTES, 'UTF-8') . '</a></p>' .
   '</td></tr></table></td></tr>' .

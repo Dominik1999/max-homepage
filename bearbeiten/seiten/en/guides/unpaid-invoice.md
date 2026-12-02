@@ -1,28 +1,29 @@
 ---
-titel: Client won't pay: reminder, court payment order, lawsuit | 925law
+titel: Client won’t pay: reminder, court payment order, lawsuit | 925law
 beschreibung: Invoice unpaid? When default begins, what interest and €40 flat fee you can claim, court payment order, lawsuit, limitation: step by step.
 paar: artikel-zahlung
+nav: ratgeber
 rubrik: Business
 stand: 2026-12-01
 ---
-# Client won't pay: your steps from reminder to enforceable title
+# Client won't pay: your steps from reminder to enforceable court order
 
 Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
 > - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder makes it happen sooner.
 > - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**. Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%, so default interest between businesses for that period is 10.52% a year.
-> - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable title if the client doesn't object.
+> - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable court order if the client doesn't object.
 > - Most claims become time-barred three years after the end of the year in which they arose. **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
 
-For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If not, the steps towards an enforceable title, such as an enforcement order or a judgment, are clearly laid down.
+For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If not, the steps towards an enforceable title (a court order you can enforce), such as an enforcement order or a judgment, are clearly laid down.
 
 ## Step 1: When is the client in default?
 
 Default (_Verzug_) is what matters, because only from then on does the client owe interest and compensation for further costs. There are three main ways it begins:
 
 - **Reminder:** if the client does not pay in response to a reminder sent after the payment fell due, they are in default from the reminder (section 286(1) BGB).
-- **Calendar date:** if a date has been set for payment by the calendar, for example "payable by 15 December" in the contract, no reminder is needed (section 286(2) no. 1 BGB). The same applies if the contract sets a period running from an event, such as "payable 14 days after receipt of the invoice" (section 286(2) no. 2 BGB). A date you only put on the invoice yourself should not, without more, be treated as enough for this; to be safe, send a reminder once it has passed.
+- **Calendar date:** if a date has been set for payment by the calendar, for example "payable by 15 December" in the contract, no reminder is needed (section 286(2) no. 1 BGB). The same applies if the contract sets a period running from an event, such as "payable 14 days after receipt of the invoice" (section 286(2) no. 2 BGB). A date you only put on the invoice yourself is generally not enough on its own; to be safe, send a reminder once it has passed.
 - **30-day rule:** for payment claims, default begins no later than 30 days after the due date and receipt of the invoice (section 286(3) BGB). With consumers, this only applies if the invoice specifically points out this consequence.
 
 A reminder needs no particular form, but you should be able to prove it arrived, for example by registered post, by courier or by email whose receipt the client confirms. State the invoice number, the amount and a short deadline for payment. The law does not require a series of three reminders.
@@ -78,6 +79,6 @@ Reminders by letter or email do not stop the limitation period. It is suspended,
 
 When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, they can be obliged to reimburse the cost of a lawyer's letter as damages for delay, as a rule only up to the amount of the statutory fees under the RVG.
 
-In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case. The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank publishes the current rate.*

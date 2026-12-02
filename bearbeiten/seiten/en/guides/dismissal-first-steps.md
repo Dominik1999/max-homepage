@@ -2,6 +2,7 @@
 titel: Dismissed in Germany? What to do in the first few days | 925law
 beschreibung: Received notice of dismissal? Three weeks to file a claim, registering with the employment agency, signing nothing: the first steps, with a checklist.
 paar: artikel-kuendigung
+nav: ratgeber
 rubrik: Employment
 stand: 2026-12-01
 ---
@@ -15,6 +16,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - In the first few days, sign nothing except a plain acknowledgement of receipt.
 > - Check the form: a dismissal by email, WhatsApp, fax or as a scan is invalid.
 > - Gather your documents and have the dismissal reviewed early, while all options are still open.
+> - **The deadline runs from receipt.** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 A dismissal catches most people unprepared. If you leave the letter in a drawer for a few days, you lose time you cannot spare: the deadlines are short. This guide shows what you should get done in the first week.
 
@@ -24,11 +26,11 @@ If you want to argue that a dismissal is invalid, you must file a claim with the
 
 The dismissal counts as received once it has reached your sphere in such a way that you could, under normal circumstances, take note of it (section 130(1) BGB; Federal Labour Court, judgment of 22 August 2019, 2 AZR 111/19). If it is handed to you in person, that is immediate. If it is put through your letterbox, what counts is when you could normally be expected to check your letterbox next. Whether you open the letter straight away or happen to be away is in principle irrelevant. If an absence prevented you from filing in time despite all reasonable care, the court must admit the claim late on application. The application must be made within two weeks of the obstacle ending (section 5(1) and (3) KSchG).
 
-How to calculate it: the day of receipt is not counted (section 187(1) BGB). The deadline ends three weeks later on the same weekday as the day of receipt (section 188(2) BGB). If the dismissal was received on a Tuesday, the deadline ends at midnight on the Tuesday three weeks later. If the last day falls on a Saturday, Sunday or public holiday, the deadline runs until the end of the next working day (section 193 BGB, section 222(2) ZPO).
+How to calculate it: the day of receipt is not counted (section 187(1) BGB). The deadline ends three weeks later on the same weekday as the day of receipt (section 188(2) BGB). If the dismissal was received on a Tuesday, the deadline ends at the end of the Tuesday (24:00) three weeks later. If the last day falls on a Saturday, Sunday or public holiday, the deadline runs until the end of the next working day (section 193 BGB, section 222(2) ZPO).
 
 Keep the envelope and write down when and how you received the letter.
 
-Important: the three-week deadline also applies in small businesses and during the first six months, in other words even where the Dismissal Protection Act otherwise does not apply (section 23(1) KSchG). Other defects, such as a missing consultation of the works council, must also be raised within this deadline. The deadline does not start to run if the dismissal was not given in writing at all. If the dismissal requires the consent of a public authority, for example because the employer knew of your pregnancy or severe disability, it only runs from when the authority's decision is notified to you (section 4 sentence 4 KSchG). Do not rely on either. Act early anyway.
+Important: the three-week deadline also applies in small businesses and during the first six months, in other words even where the Dismissal Protection Act otherwise does not apply (section 23(1) KSchG). Other defects, such as a failure to consult the works council, must also be raised within this deadline. The deadline does not start to run if the dismissal was not given in writing at all. If the dismissal requires the consent of a public authority, for example because the employer knew of your pregnancy or severe disability, it only runs from when the authority's decision is notified to you (section 4 sentence 4 KSchG). Do not rely on either. Act early anyway.
 
 ## 2. Register with the employment agency
 
@@ -90,6 +92,6 @@ At first instance in the labour court, each side bears its own lawyer's fees, ev
 
 At the latest when you think the dismissal is unjustified, severance is on the table or you are handed a further document to sign. The earlier, the more options remain: a rejection under section 174 BGB, for example, has to be made within a few days.
 
-In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
+In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

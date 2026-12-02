@@ -572,7 +572,6 @@ button[disabled] { opacity: .6; cursor: progress; }
 .cost-note dd { color: var(--ink-2); max-width: 40em; }
 @media (min-width: 768px) { .cost-note > div { display: grid; grid-template-columns: 14rem 1fr; gap: 24px; } }
 
-.area-aside { display: none; }
 @media (min-width: 1100px) {
   .area-layout { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 24px; }
   .area-aside { display: block; grid-column: 1 / span 3; padding-top: clamp(56px, 7vw, 96px); padding-bottom: 96px; }
@@ -874,7 +873,7 @@ h2 .hl { color: var(--hl-fg); background: var(--hl-bg); padding: 0 .06em; }
 /* Hero: Kasten ab 1100px näher an den Text */
 @media (min-width: 1100px) {
   .hero-copy { grid-column: 1 / span 7; }
-  .certificate { grid-column: 8 / span 4; justify-self: start; }
+  .certificate { grid-column: 8 / -1; justify-self: stretch; }
 }
 .fee-price { text-decoration-skip-ink: none; }
 
@@ -965,7 +964,7 @@ h2 .acc { color: var(--coral); }
 @media (min-width: 1200px) { .area-main .steps-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; } }
 
 /* Nummerierte Liste (Schritte, Checklisten) und einfache Aufzählung */
-.numbered { counter-reset: n; margin-top: 28px; border-top: 1px solid var(--ink); max-width: 46em; }
+.numbered { counter-reset: n; margin-top: 28px; border-top: 1px solid var(--ink); max-width: none; }
 .numbered li { counter-increment: n; position: relative; padding: 16px 0 16px 48px; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
 .numbered li::before { content: counter(n); position: absolute; left: 0; top: 14px; font-family: var(--display); font-weight: 500; font-size: 1.25rem; line-height: 1.4; color: var(--accent-text); font-variant-numeric: tabular-nums; }
 .numbered strong { color: var(--ink); font-weight: 600; }
@@ -1017,7 +1016,10 @@ h2 .acc { color: var(--coral); }
    Endkontrolle 30.11.2026 (final-check/design.md, technik.md)
    ================================================================= */
 /* Überschriften: nie mitten im Wort umbrechen, sondern nach Sprache trennen */
-h1, h2, h3 { overflow-wrap: normal; hyphens: auto; -webkit-hyphens: auto; }
+h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
+@media (max-width: 479px) {
+  :lang(de) h1, :lang(de) h2, :lang(de) h3 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+}
 .area-hero h1 { max-width: 16ch; font-size: clamp(2.125rem, 1.3rem + 3.4vw, 4rem); }
 
 /* Startseite: Steckbrief bei 1440 × 900 vollständig über dem Falz */
@@ -1067,7 +1069,8 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: auto; -webkit-hyphens: auto; }
 .fee-info .more { color: var(--ink); font-weight: 600; }
 @media (min-width: 900px) { .fee-info { padding: 40px; align-self: center; } }
 .cost-more { margin-top: 20px; }
-.fee-table-wrap { margin-top: 1.25em; max-width: 46em; overflow-x: auto; }
+.fee-table-wrap { margin-top: 1.25em; max-width: none; overflow-x: auto; }
+.fee-table-wrap:has(th.num) { max-width: 30rem; }
 .fee-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; border-top: 1px solid var(--ink); }
 .fee-table caption { text-align: left; font-weight: 600; color: var(--ink); padding-bottom: 10px; }
 .fee-table th, .fee-table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
@@ -1081,3 +1084,64 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: auto; -webkit-hyphens: auto; }
 .fee-examples h3:first-child { margin-top: 0; }
 .fee-examples .fee-table-wrap { margin-top: .75em; }
 .fee-stand { font-size: 0.875rem; color: var(--muted); }
+
+/* =================================================================
+   Final-Audit 01.12.2026 (arbeitsstand/final-audit/design.md, conversion.md)
+   ================================================================= */
+/* Gebührensätze (3 Spalten): mobil als zweizeilige Einträge, Vorschrift klein darunter */
+.fee-rates td:last-child { white-space: nowrap; }
+@media (max-width: 639px) {
+  .fee-rates thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .fee-rates tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .fee-rates th, .fee-rates td { border: 0; padding: 0; }
+  .fee-rates td:nth-child(2) { grid-column: 2; grid-row: 1; text-align: right; }
+  .fee-rates td:last-child { grid-column: 1 / -1; font-size: .8125rem; color: var(--muted); }
+}
+
+/* Mobiles Menü: Panel mit Kante und Schatten, damit es nicht abgeschnitten wirkt */
+.menu[open] .menu-panel { border-bottom: 1px solid var(--rule); box-shadow: 0 16px 32px -12px rgba(22, 22, 22, .18); }
+
+/* Fristkasten im Hero: auf dem Tablet so breit wie die Buttons und der Steckbrief */
+@media (max-width: 899px) { .deadline { max-width: none; } }
+
+/* Beispielrechnungen: der Bruttobetrag (was Sie zahlen) ist die stärkste Zeile */
+.fee-table tr.sum th, .fee-table tr.sum td { border-top: 1px solid var(--ink); }
+
+/* Fußzeile: zweite Gruppe in derselben Spalte */
+.foot-col ul + .foot-h { margin-top: 24px; }
+
+/* Kostenkasten (wie auf der Startseite) auf den Rechtsgebietsseiten */
+.area-main .fees { margin-top: 40px; }
+
+/* Inhaltsverzeichnis: mobil als zugeklappter Block unter dem Kopfbereich, ab 1100 px Seitenleiste */
+.toc-box > summary { list-style: none; }
+.toc-box > summary::-webkit-details-marker { display: none; }
+@media (max-width: 1099px) {
+  .area-aside { padding-top: 24px; }
+  .toc-box { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
+  .toc-box > summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 52px; font-size: 0.75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .toc-box > summary::after {
+    content: ""; flex: none; width: 14px; height: 14px;
+    background:
+      linear-gradient(var(--ink), var(--ink)) center / 14px 1.5px no-repeat,
+      linear-gradient(var(--ink), var(--ink)) center / 1.5px 14px no-repeat;
+    transition: background-size var(--dur) var(--ease-out);
+  }
+  .toc-box[open] > summary::after { background-size: 14px 1.5px, 1.5px 0; }
+  .toc-box .toc { padding-bottom: 12px; }
+  .toc-box .toc li + li { border-top: 1px solid var(--rule); }
+  .toc-box .toc a { display: flex; align-items: center; min-height: 44px; font-size: 0.9375rem; color: var(--ink-2); text-decoration: none; }
+  @media (hover: hover) { .toc-box > summary:hover { color: var(--ink); } .toc-box .toc a:hover { color: var(--accent-dk); } }
+}
+@media (min-width: 1100px) {
+  .toc-box > summary { cursor: default; display: block; }
+  /* Ohne JavaScript trotzdem offen (Browser mit ::details-content) */
+  .toc-box::details-content { content-visibility: visible; display: block; block-size: auto; }
+}
+
+/* 404: Kontaktweg je Sprache unter den Buttons */
+.nf-contact { margin-top: 16px; color: var(--ink-2); }
+.nf-contact + .nf-contact { margin-top: 4px; }
+.nf-contact a { font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: hover) { .nf-contact a:hover { color: var(--accent-dk); } }
+.hero-actions + .nf-contact { margin-top: 28px; }

@@ -2,6 +2,7 @@
 titel: Aufhebungsvertrag: Was Sie vor der Unterschrift prüfen | 925law
 beschreibung: Aufhebungsvertrag angeboten? Kein gesetzliches Widerrufsrecht, Sperrzeit, Abfindung, Zeugnis, Urlaub: was Sie vor der Unterschrift prüfen sollten.
 paar: artikel-aufhebungsvertrag
+nav: ratgeber
 rubrik: Arbeitsverhältnis
 stand: 2026-12-01
 ---
@@ -14,6 +15,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Ohne wichtigen Grund droht beim Arbeitslosengeld eine **Sperrzeit von zwölf Wochen**, und die Bezugsdauer verkürzt sich.
 > - Eine Abfindung gibt es nur, wenn sie im Vertrag steht. Ihre Höhe ist Verhandlungssache.
 > - Prüfen Sie neben der Abfindung vor allem Beendigungsdatum, Freistellung, Zeugnis, Resturlaub und die Ausgleichsklausel.
+> - **Sie sollen bald unterschreiben?** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Der Arbeitgeber braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht. Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
 
@@ -56,7 +58,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden, ob die Freistellung unwiderruflich ist, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
 
-**Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden. Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG). Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG).
+**Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden. Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG).
 
 **Zeugnis.** Auf Verlangen haben Sie Anspruch auf ein qualifiziertes Zeugnis, das auch Leistung und Verhalten bewertet (§ 109 GewO). Vereinbaren Sie die Gesamtnote oder besser einen abgestimmten Text, dazu das Recht, einen eigenen Entwurf vorzulegen.
 
@@ -83,6 +85,6 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über das Gebot fairen Verhandelns oder die Anfechtung, und beide sind schwer zu beweisen. Vor der Unterschrift ist dagegen noch alles verhandelbar.
 
-Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet pauschal 225 € inklusive USt und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

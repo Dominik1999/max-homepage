@@ -15,8 +15,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=dc4f5fb850">
-<script src="/script.js?v=d0e82d768b" defer></script>
+<link rel="stylesheet" href="/site.css?v=04a461db2a">
+<script src="/script.js?v=e3bc52bedf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Business and contract law in Berlin | 925law">
@@ -39,7 +39,7 @@
       "name": "Is a contract review worth it for a freelancer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule, yes, if the contract runs for a longer period or a lot of money is at stake. The risks usually sit in a few clauses: liability, payment terms, rights of use, termination, contractual penalties. If you wish, I take over the negotiation. I tell you how much work it involves before I start."
+        "text": "As a rule, yes, if the contract runs for a longer period or a lot of money is at stake. The risks usually sit in a few clauses: liability, payment terms, rights of use, termination, contractual penalties. If you wish, I take over the negotiation. I tell you how much work it involves before I do any further work."
       }
     },
     {
@@ -102,7 +102,7 @@
 
     <nav class="nav" aria-label="Main navigation">
       <ul>
-        <li><a href="/#practice-areas">Practice areas</a></li>
+        <li><a href="/#practice-areas" class="is-current" aria-current="page">Practice areas</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#costs">Process &amp; costs</a></li>
         <li><a href="/guides/">Guides</a></li>
@@ -118,7 +118,7 @@
         <div class="menu-panel">
           <nav aria-label="Mobile navigation">
             <ul>
-              <li><a href="/#practice-areas">Practice areas</a></li>
+              <li><a href="/#practice-areas" class="is-current" aria-current="page">Practice areas</a></li>
               <li><a href="/#situations">Typical situations</a></li>
               <li><a href="/#about">About</a></li>
               <li><a href="/#costs">Process &amp; costs</a></li>
@@ -160,14 +160,16 @@
         <div><dt>Who it’s for</dt><dd>Businesses, founders and freelancers</dd></div>
         <div><dt>Topics</dt><dd>Contracts, standard terms, unpaid claims</dd></div>
         <div><dt>Languages</dt><dd>English and German</dd></div>
+        <div><dt>Admission</dt><dd>Berlin Bar (<i lang="de">Rechtsanwaltskammer Berlin</i>)</dd></div>
+        <div><dt>Handled by</dt><dd>me personally, from the first consultation to the conclusion</dd></div>
       </dl>
     </div>
   </section>
 
   <div class="wrap area-layout">
     <aside class="area-aside" aria-label="On this page">
-      <div class="aside-inner">
-        <p class="toc-h">On this page</p>
+      <details class="aside-inner toc-box">
+        <summary class="toc-h">On this page</summary>
         <ul class="toc">
           <li><a href="#leistungen">What I take on for you</a></li>
           <li><a href="#situationen">Typical situations</a></li>
@@ -176,7 +178,7 @@
           <li><a href="#fragen">FAQ</a></li>
           <li><a href="#kontakt">Contact</a></li>
         </ul>
-      </div>
+      </details>
     </aside>
 
     <div class="area-main">
@@ -251,8 +253,8 @@
           </li>
           <li>
             <p class="step-k">Next</p>
-            <h3>Cost estimate</h3>
-            <p>Before I do any further work, I tell you how much work and what costs to expect.</p>
+            <h3>Assessment and costs</h3>
+            <p>Before I do any further work, I tell you how much work is involved and what it will cost.</p>
           </li>
           <li>
             <p class="step-k">Once instructed</p>
@@ -265,14 +267,22 @@
       <section id="kosten" aria-labelledby="k-h">
         <h2 id="k-h">What it costs</h2>
         <dl class="cost-note">
-          <div><dt>First consultation</dt><dd>€225 incl. VAT. If you then instruct me in the same matter, I credit the amount in full.</dd></div>
-          <div><dt>Contracts and out-of-court representation</dt><dd>Cost estimate up front; on request at a fixed price, with a cost cap or as a fixed fee</dd></div>
+          <div><dt>Contracts and out-of-court representation</dt><dd>Cost estimate up front; on request a fixed price for a defined task, a cost cap, or a flat fee for ongoing work</dd></div>
           <div><dt>Ongoing advice</dt><dd>Hourly rate</dd></div>
           <div><dt>In court</dt><dd>At least the statutory fees under the Lawyers’ Remuneration Act (<i lang="de">RVG</i>)</dd></div>
           <div><dt>Recovering costs on unpaid claims</dt><dd>If your client was already in default when you instructed me, they can be obliged to reimburse your legal fees as damages for delay. As a rule, this only applies up to the amount of the statutory fees under the RVG.</dd></div>
         </dl>
-        <div class="prose cost-more">
-          <p>How the statutory fees are calculated, with worked examples such as an unpaid&nbsp;€5,000 invoice, is shown on my <a href="/fees.html">fees page</a>.</p>
+        <div class="fees">
+          <div class="fee-main">
+            <p class="fee-label">First consultation at a fixed price</p>
+            <p class="fee-price">€225</p>
+            <p class="fee-sub">incl. VAT. If you then instruct me in the same matter, I credit the amount in full.</p>
+            <a class="more" href="#kontakt">Request a consultation</a>
+          </div>
+          <div class="fee-info">
+            <p>My fees page shows how the statutory fees are calculated, with worked examples such as an unpaid&nbsp;€5,000 invoice.</p>
+            <p><a class="more" href="/fees.html">How my fees work</a></p>
+          </div>
         </div>
       </section>
 
@@ -281,7 +291,7 @@
         <div class="faq">
           <details>
             <summary><span class="faq-q">Is a contract review worth it for a freelancer?</span></summary>
-            <div class="faq-a"><p>As a rule, yes, if the contract runs for a longer period or a lot of money is at stake. The risks usually sit in a few clauses: liability, payment terms, rights of use, termination, contractual penalties. If you wish, I take over the negotiation. I tell you how much work it involves before I start.</p></div>
+            <div class="faq-a"><p>As a rule, yes, if the contract runs for a longer period or a lot of money is at stake. The risks usually sit in a few clauses: liability, payment terms, rights of use, termination, contractual penalties. If you wish, I take over the negotiation. I tell you how much work it involves before I do any further work.</p></div>
           </details>
           <details>
             <summary><span class="faq-q">Do I need my own terms and conditions as a small business?</span></summary>
@@ -308,7 +318,7 @@
         <div class="contact-intro" id="contact-intro">
           <h2 id="contact-h">Request a consultation</h2>
           <p>Tell me briefly what it is about, for example which contract you would like reviewed or how long an invoice has been outstanding.</p>
-          <p>The first consultation costs&nbsp;€225 incl. VAT.</p>
+          <p>The first consultation costs&nbsp;€225 incl. VAT and is credited in full if you then instruct me in the same matter. I usually reply within one business day. You are welcome to write in German or English.</p>
         </div>
 
         <div class="form-wrap">
@@ -342,8 +352,8 @@
             <p class="form-status" id="form-status" role="alert" hidden>That didn’t work. Please write to me directly at <a href="mailto:kontakt@925law.de">kontakt@925law.de</a> or call <a href="tel:+493075003173">+49&nbsp;30&nbsp;75003173</a>.</p>
           </form>
           <div class="form-thanks" id="form-thanks" hidden>
-            <p class="form-thanks-h">Thank you, your enquiry has arrived.</p>
-            <p>I usually reply within one business day. If a deadline is running, please call me: <a href="tel:+493075003173">+49&nbsp;30&nbsp;75003173</a>.</p>
+            <p class="form-thanks-h">Thank you. Your enquiry has reached me.</p>
+            <p>You will shortly receive a confirmation by email. If it doesn’t arrive, please check your spam folder. I usually reply within one business day. If a deadline is running, please call me: <a href="tel:+493075003173">+49&nbsp;30&nbsp;75003173</a>.</p>
           </div>
         </div>
 
@@ -384,11 +394,14 @@
         <li><a href="/employment-law-employers.html">Employment law for employers</a></li>
         <li><a href="/employment-law-employees.html">Employment law for employees</a></li>
         <li><a href="/civil-service-law.html">Civil service law</a></li>
-        <li><a href="/guides/">Guides</a></li>
-        <li><a href="/fees.html">Fees</a></li>
       </ul>
     </div>
     <div class="foot-col">
+      <p class="foot-h">More</p>
+      <ul>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/fees.html">Fees</a></li>
+      </ul>
       <p class="foot-h">Legal</p>
       <ul>
         <li><a href="/impressum.html">Legal notice (<i lang="de">Impressum</i>)</a></li>

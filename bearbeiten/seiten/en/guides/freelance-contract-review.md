@@ -2,6 +2,7 @@
 titel: Reviewing a freelance contract: the clauses that matter | 925law
 beschreibung: Received a contract from a client? Liability, payment terms, rights of use, termination, penalties, false self-employment: what to look out for.
 paar: artikel-freelancer
+nav: ratgeber
 rubrik: Business
 stand: 2026-12-01
 ---
@@ -14,7 +15,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Payment terms of more than 60 days are only valid under narrow conditions; in the client's standard terms, even more than 30 days is presumed to be too long.
 > - Without precise provisions, rights of use only extend as far as the purpose of the contract requires.
 > - Contractual penalties and post-contractual non-competes deserve a second look.
-> - What decides false self-employment is how the contract is actually lived; the heading "freelance work" alone decides nothing.
+> - What decides false self-employment is how the work is actually done in practice; the heading "freelance work" alone decides nothing.
 
 Freelance contracts are often signed quickly because the project is pressing. The disputes come later, and they are often about the same few clauses. This guide goes through them one by one. It is aimed at freelancers and at businesses that engage freelancers; their interests are often mirror images of each other.
 
@@ -38,7 +39,7 @@ Also look out for interim payments on longer projects and for when work is deeme
 
 ## Rights of use
 
-With texts, designs, photos or software, the copyright as a rule arises with the freelancer. The client may only use the result to the extent that rights of use have been granted. If the types of use are not expressly specified one by one, their scope is determined by the purpose of the contract on which both sides based it (section 31(5) UrhG, the so-called purpose-of-transfer rule).
+With texts, designs, photos or software, as a rule, the freelancer owns the copyright. The client may only use the result to the extent that rights of use have been granted. If the types of use are not expressly specified one by one, their scope is determined by the purpose of the contract on which both sides based it (section 31(5) UrhG, the so-called purpose-of-transfer rule).
 
 For clients, this means: if you want to use the result later for other purposes, in other countries or after editing it, you have to agree this expressly. For freelancers, it means: you can deliberately limit the scope (non-exclusive or exclusive, duration, territory, media) and ask for more for further-reaching rights. It is often agreed that the rights only pass once payment has been made in full. If the agreed fee is not fair, the author can demand that the contract be adjusted accordingly; the contract cannot deviate from this to the author's disadvantage (section 32(1) sentence 3, (3) UrhG).
 
@@ -89,6 +90,6 @@ Typical warning signs:
 
 When the contract comes from the client and liability or rights go far beyond the project, when it contains a non-compete or a contractual penalty, or when, as a business, you use several freelancers on a long-term basis. A review before signing usually costs less than a dispute afterwards.
 
-In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together. I tell you which clauses I would change and what to expect for a more extensive review. We agree in advance how it will be billed. I usually reply to enquiries within one business day. The first consultation is a fixed fee of €225 incl. VAT, credited in full if you then instruct me in the same matter.
+In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together. I tell you which clauses I would change and what to expect for a more extensive review. We agree in advance how it will be billed. I usually reply to enquiries within one business day. The first consultation costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

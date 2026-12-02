@@ -1,5 +1,5 @@
 /* 925law · Verhalten aller Seiten: Menü, Kontaktformular (Prüfung + Versand per fetch an /kontakt.php),
-   Inhaltsverzeichnis der Unterseiten, aufklappbare Blöcke, Zeilenausgleich "Wie ich arbeite".
+   Inhaltsverzeichnis der Unterseiten (mobil aufklappbar), aufklappbare Blöcke, Zeilenausgleich "Wie ich arbeite".
    Einzige Script-Datei der Website (die CSP erlaubt nur script-src 'self', keine Inline-Scripts).
    Wird direkt bearbeitet; danach python3 bearbeiten/build_site.py ausführen (neue ?v=-Prüfsumme). */
 (function () {
@@ -181,6 +181,24 @@
   mcs.forEach(function (d) {
     d.querySelector('summary').addEventListener('click', function (e) { if (wide && wide.matches) e.preventDefault(); });
   });
+
+  // ---- Inhaltsverzeichnis der Unterseiten (details.toc-box): mobil zu und aufklappbar,
+  //      ab 1100px offen in der Seitenleiste und nicht zuklappbar. Nach Linkklick mobil wieder zu.
+  var tocWide = window.matchMedia ? window.matchMedia('(min-width: 1100px)') : null;
+  var tocs = document.querySelectorAll('details.toc-box');
+  var syncToc = function () {
+    tocs.forEach(function (d) {
+      var sum = d.querySelector('summary');
+      if (tocWide && tocWide.matches) { d.open = true; sum.setAttribute('tabindex', '-1'); }
+      else { d.open = false; sum.removeAttribute('tabindex'); }
+    });
+  };
+  tocs.forEach(function (d) {
+    d.querySelector('summary').addEventListener('click', function (e) { if (tocWide && tocWide.matches) e.preventDefault(); });
+    d.addEventListener('click', function (e) { if (!(tocWide && tocWide.matches) && e.target.closest('a')) d.open = false; });
+  });
+  syncToc();
+  if (tocWide && tocWide.addEventListener) tocWide.addEventListener('change', syncToc);
 
   // ---- Typische Situationen: Überschriften je Zeile (2 Spalten) auf gleiche Höhe bringen
   // (gilt auch für die zwei Spalten in "Warum 925law")

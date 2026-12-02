@@ -2,6 +2,7 @@
 titel: Freelancer-Vertrag prüfen: Die entscheidenden Klauseln | 925law
 beschreibung: Vertrag vom Kunden bekommen? Haftung, Zahlungsziel, Nutzungsrechte, Kündigung, Vertragsstrafe, Scheinselbstständigkeit: worauf Sie achten sollten.
 paar: artikel-freelancer
+nav: ratgeber
 rubrik: Geschäftsleben
 stand: 2026-12-01
 ---
@@ -54,7 +55,7 @@ Vertragsstrafen sichern meist Geheimhaltung, Abwerbeverbote oder Termine. Prüfe
 
 ## Wettbewerbsverbot und Kundenschutz
 
-Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein. Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind. Auch eine Kundenschutzklausel, die Ihnen nur verbietet, für bestimmte Kunden des Auftraggebers zu arbeiten, ist ein Wettbewerbsverbot. In dem Fall des Bundesgerichtshofs ging es gerade um eine solche Klausel; sie war ohne Entschädigung unverbindlich. Sie greift weniger stark ein als ein allgemeines Verbot, braucht bei wirtschaftlich abhängigen Freelancern aber ebenfalls eine Entschädigung.
+Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein. Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind. Auch eine Kundenschutzklausel, die Ihnen nur verbietet, für bestimmte Kunden des Auftraggebers zu arbeiten, ist ein Wettbewerbsverbot. Eine Kundenschutzklausel greift weniger stark ein als ein allgemeines Verbot. Bei wirtschaftlich abhängigen Freelancern braucht aber auch sie eine Entschädigung. Genau darum ging es im Fall des Bundesgerichtshofs: Die Klausel war ohne Entschädigung unverbindlich.
 
 ## Scheinselbstständigkeit
 
@@ -89,6 +90,6 @@ Typische Warnsignale:
 
 Wenn der Vertrag vom Kunden kommt und Haftung oder Rechte weit über das Projekt hinausgehen, wenn ein Wettbewerbsverbot oder eine Vertragsstrafe enthalten ist oder wenn Sie als Unternehmen mehrere Freelancer dauerhaft einsetzen. Eine Prüfung vor der Unterschrift kostet in der Regel weniger als ein Streit danach.
 
-Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) prüfe, entwerfe und verhandle ich Dienstleistungs- und Kooperationsverträge für Unternehmen, Gründer und Freelancer, auf Deutsch und Englisch. Im Erstgespräch sehen wir uns Ihren Vertrag gemeinsam an. Ich sage Ihnen, welche Klauseln ich ändern würde und womit Sie bei einer weitergehenden Prüfung rechnen müssen. Wie abgerechnet wird, vereinbaren wir vorab. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags. Das Erstgespräch kostet pauschal 225 € inklusive USt und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen.
+Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) prüfe, entwerfe und verhandle ich Dienstleistungs- und Kooperationsverträge für Unternehmen, Gründer und Freelancer, auf Deutsch und Englisch. Im Erstgespräch sehen wir uns Ihren Vertrag gemeinsam an. Ich sage Ihnen, welche Klauseln ich ändern würde und womit Sie bei einer weitergehenden Prüfung rechnen müssen. Wie abgerechnet wird, vereinbaren wir vorab. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags. Das Erstgespräch kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

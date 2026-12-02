@@ -2,7 +2,6 @@
 # Das ist NICHT der Produktiv-Deploy (der geht 1:1 nach Hetzner, siehe README):
 #  - kontakt.php läuft auf GitHub Pages nicht (kein PHP) und wird weggelassen;
 #    das Formular zeigt auf *.github.io einen Vorschau-Hinweis (website/script.js).
-#  - Plausible wird entfernt, damit die Vorschau keine Besucher zählt.
 #  - Absolute Pfade (/fonts.css, /site.css, /de/ …) bekommen das Repo-Präfix der Pages-URL,
 #    im HTML und in url('/…') innerhalb der CSS-Dateien.
 name: Preview on GitHub Pages
@@ -34,8 +33,6 @@ jobs:
           rm -rf _site && mkdir _site
           cp -R website/. _site/
           rm -f _site/kontakt.php _site/.htaccess
-          # Plausible-Tag entfernen
-          find _site -name '*.html' -print0 | xargs -0 sed -i -E 's#<script[^>]*plausible\.io[^>]*></script>##g'
           # Root-relative Pfade auf das Pages-Unterverzeichnis umbiegen
           find _site -name '*.html' -print0 | xargs -0 sed -i -E "s#(href|src|action)=\"/#\1=\"${BASE}/#g"
           find _site -name '*.css' -print0 | xargs -0 sed -i -E "s#url\((['\"]?)/#url(\1${BASE}/#g"
@@ -46,7 +43,6 @@ jobs:
           grep -c "${BASE}/site.css" _site/index.html _site/de/index.html _site/impressum.html _site/de/datenschutz.html _site/de/ratgeber/index.html
           grep -c "${BASE}/script.js" _site/index.html _site/de/index.html _site/guides/index.html
           grep -c "url('${BASE}/fonts/" _site/fonts.css
-          ! grep -rl 'plausible.io/js' _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -8,7 +8,8 @@
     "nav": [
       [
         "#rechtsgebiete",
-        "Rechtsgebiete"
+        "Rechtsgebiete",
+        "rechtsgebiete"
       ],
       [
         "#ueber-mich",
@@ -16,7 +17,8 @@
       ],
       [
         "#kosten",
-        "Ablauf &amp; Kosten"
+        "Ablauf &amp; Kosten",
+        "kosten"
       ],
       [
         "/de/ratgeber/",
@@ -27,7 +29,8 @@
     "nav_mobile": [
       [
         "#rechtsgebiete",
-        "Rechtsgebiete"
+        "Rechtsgebiete",
+        "rechtsgebiete"
       ],
       [
         "#situationen",
@@ -39,7 +42,8 @@
       ],
       [
         "#kosten",
-        "Ablauf &amp; Kosten"
+        "Ablauf &amp; Kosten",
+        "kosten"
       ],
       [
         "/de/ratgeber/",
@@ -60,7 +64,7 @@
     "keypoints_fallback": "Das Wichtigste in Kürze",
     "contact_label": "Kontakt",
     "contact_h": "Erstgespräch anfragen",
-    "kontakt_text_standard": "Schreiben Sie mir kurz, worum es geht, und nennen Sie jede Frist, die Sie kennen. Bei einer Kündigung ist das der Tag, an dem Sie sie erhalten haben, bei einem Vertrag der Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 225&nbsp;€ inkl.&nbsp;USt.",
+    "kontakt_text_standard": "Schreiben Sie mir kurz, worum es geht, und nennen Sie jede Frist, die Sie kennen. Bei einer Kündigung ist das der Tag, an dem Sie sie erhalten haben, bei einem Vertrag der Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 225&nbsp;€ inkl.&nbsp;USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Ich antworte in der Regel innerhalb eines Arbeitstags. Sie können mir gern auf Englisch schreiben.",
     "kontakt_hinweis_standard": "Verträge und andere Unterlagen schicken Sie mir am einfachsten per E-Mail.",
     "f_hp": "Bitte leer lassen",
     "f_name": "Name",
@@ -77,7 +81,7 @@
     "f_error": "Das hat nicht geklappt. Bitte schreiben Sie direkt an <a href=\"mailto:kontakt@925law.de\">kontakt@925law.de</a> oder rufen Sie an: <a href=\"tel:+493075003173\">030&nbsp;75003173</a>.",
     "f_preview": "Vorschau: In dieser Testversion ist das Formular deaktiviert. Auf der echten Seite geht die Nachricht an kontakt@925law.de.",
     "f_thanks_h": "Danke, Ihre Anfrage ist angekommen.",
-    "f_thanks": "Ich melde mich in der Regel innerhalb eines Arbeitstags. Läuft eine Frist, rufen Sie mich bitte an: <a href=\"tel:+493075003173\">030&nbsp;75003173</a>.",
+    "f_thanks": "Sie erhalten gleich eine Eingangsbestätigung per E-Mail. Falls nicht, sehen Sie bitte im Spam-Ordner nach. Ich melde mich in der Regel innerhalb eines Arbeitstags. Läuft eine Frist, rufen Sie mich bitte an: <a href=\"tel:+493075003173\">030&nbsp;75003173</a>.",
     "direct_address": "925law · Kaiserkorso 2, 12101 Berlin",
     "footnote": "925 steht für <span lang=\"en\">9 to 5</span>, die Zeit, in der Sie arbeiten, angestellt oder im eigenen Unternehmen. Und für Sterlingsilber: 925 von 1000 Teilen sind reines Silber, robust und wertbeständig. Daran messe ich meine Arbeit.",
     "foot_office_h": "Kanzlei",
@@ -100,14 +104,6 @@
       [
         "/de/beamtenrecht.html",
         "Beamtenrecht"
-      ],
-      [
-        "/de/ratgeber/",
-        "Ratgeber"
-      ],
-      [
-        "/de/kosten.html",
-        "Kosten"
       ]
     ],
     "foot_legal_h": "Rechtliches",
@@ -128,7 +124,18 @@
     "legal_title_suffix": " | 925law",
     "og_locale": "de_DE",
     "og_image": "/og-925law-de.png",
-    "og_image_alt": "925law: Wenn zwischen 9 und 5 etwas schiefläuft. Rechtsanwalt Max Englhard, Berlin"
+    "og_image_alt": "925law: Wenn zwischen 9 und 5 etwas schiefläuft. Rechtsanwalt Max Englhard, Berlin",
+    "foot_more_h": "Mehr",
+    "foot_more": [
+      [
+        "/de/ratgeber/",
+        "Ratgeber"
+      ],
+      [
+        "/de/kosten.html",
+        "Kosten"
+      ]
+    ]
   },
   "en": {
     "skip": "Skip to content",
@@ -138,7 +145,8 @@
     "nav": [
       [
         "#practice-areas",
-        "Practice areas"
+        "Practice areas",
+        "rechtsgebiete"
       ],
       [
         "#about",
@@ -146,7 +154,8 @@
       ],
       [
         "#costs",
-        "Process &amp; costs"
+        "Process &amp; costs",
+        "kosten"
       ],
       [
         "/guides/",
@@ -157,7 +166,8 @@
     "nav_mobile": [
       [
         "#practice-areas",
-        "Practice areas"
+        "Practice areas",
+        "rechtsgebiete"
       ],
       [
         "#situations",
@@ -169,7 +179,8 @@
       ],
       [
         "#costs",
-        "Process &amp; costs"
+        "Process &amp; costs",
+        "kosten"
       ],
       [
         "/guides/",
@@ -190,7 +201,7 @@
     "keypoints_fallback": "Key points",
     "contact_label": "Contact",
     "contact_h": "Request a consultation",
-    "kontakt_text_standard": "Tell me briefly what it is about and mention any deadline you know of. After a dismissal, that is the day you received it; for a contract, the day by which you are meant to sign. || The first consultation costs €225 incl. VAT.",
+    "kontakt_text_standard": "Tell me briefly what it is about and mention any deadline you know of. After a dismissal, that is the day you received it; for a contract, the day by which you are meant to sign. || The first consultation costs €225 incl. VAT and is credited in full if you then instruct me in the same matter. I usually reply within one business day. You are welcome to write in German or English.",
     "kontakt_hinweis_standard": "The easiest way to send me contracts and other documents is by email.",
     "f_hp": "Please leave empty",
     "f_name": "Name",
@@ -206,8 +217,8 @@
     "f_note": "I read and answer your enquiry myself.",
     "f_error": "That didn’t work. Please write to me directly at <a href=\"mailto:kontakt@925law.de\">kontakt@925law.de</a> or call <a href=\"tel:+493075003173\">+49&nbsp;30&nbsp;75003173</a>.",
     "f_preview": "Preview: the form is disabled in this test version. On the live site your message goes to kontakt@925law.de.",
-    "f_thanks_h": "Thank you, your enquiry has arrived.",
-    "f_thanks": "I usually reply within one business day. If a deadline is running, please call me: <a href=\"tel:+493075003173\">+49&nbsp;30&nbsp;75003173</a>.",
+    "f_thanks_h": "Thank you. Your enquiry has reached me.",
+    "f_thanks": "You will shortly receive a confirmation by email. If it doesn’t arrive, please check your spam folder. I usually reply within one business day. If a deadline is running, please call me: <a href=\"tel:+493075003173\">+49&nbsp;30&nbsp;75003173</a>.",
     "direct_address": "925law · Kaiserkorso 2, 12101 Berlin",
     "footnote": "925 stands for 9 to 5, the hours you work, whether you are employed or run your own business. And for sterling silver: 925 parts in 1,000 are pure silver, a durable metal that holds its value. I measure my work against that.",
     "foot_office_h": "Office",
@@ -230,14 +241,6 @@
       [
         "/civil-service-law.html",
         "Civil service law"
-      ],
-      [
-        "/guides/",
-        "Guides"
-      ],
-      [
-        "/fees.html",
-        "Fees"
       ]
     ],
     "foot_legal_h": "Legal",
@@ -258,6 +261,17 @@
     "legal_title_suffix": " | 925law",
     "og_locale": "en_GB",
     "og_image": "/og-925law-en.png",
-    "og_image_alt": "925law: When something goes wrong between 9 and 5. Max Englhard, Rechtsanwalt, Berlin"
+    "og_image_alt": "925law: When something goes wrong between 9 and 5. Max Englhard, Rechtsanwalt, Berlin",
+    "foot_more_h": "More",
+    "foot_more": [
+      [
+        "/guides/",
+        "Guides"
+      ],
+      [
+        "/fees.html",
+        "Fees"
+      ]
+    ]
   }
 }
