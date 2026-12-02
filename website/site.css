@@ -1145,3 +1145,168 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 .nf-contact a { font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
 @media (hover: hover) { .nf-contact a:hover { color: var(--accent-dk); } }
 .hero-actions + .nf-contact { margin-top: 28px; }
+
+/* =================================================================
+   Mobil ruhiger (02.12.2026, arbeitsstand/mobile/diagnose.md)
+   Alles nur bis 767 px. script.js setzt Klassen und Buttons (.m-more, .m-acc-btn);
+   ohne JavaScript und ab 768 px bleibt die Seite unverändert.
+   ================================================================= */
+.m-more, .m-only { display: none; }
+@media (max-width: 767px) {
+  .m-only { display: inline-block; }
+  .m-fold-body.is-hidden { display: none !important; }
+
+  /* Aufklapp-Button: ruhige Textzeile mit Plus/Minus, mindestens 48 px hoch */
+  .m-more {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%;
+    min-height: 48px; padding: 12px 0; background: none; border: 0; cursor: pointer;
+    font: 600 1rem/1.35 var(--sans); color: var(--ink); text-align: left;
+  }
+  .m-more::after, .m-acc-btn::after {
+    content: ""; flex: none; width: 14px; height: 14px;
+    background:
+      linear-gradient(var(--ink), var(--ink)) center / 14px 1.5px no-repeat,
+      linear-gradient(var(--ink), var(--ink)) center / 1.5px 14px no-repeat;
+    transition: background-size var(--dur) var(--ease-out);
+  }
+  .m-more[aria-expanded="true"]::after, .m-acc-btn[aria-expanded="true"]::after { background-size: 14px 1.5px, 1.5px 0; }
+
+  /* Grundrhythmus: mehr Luft zwischen den Blöcken, ruhigere Fließtexte */
+  .sec { padding-block: 72px; }
+  .hero + .sec { padding-top: 64px; }
+  .sec h2 { font-size: 1.875rem; line-height: 1.15; }
+  .lead { font-size: 1.0625rem; line-height: 1.65; }
+
+  /* ---------- Startseite: Hero ---------- */
+  .hero { padding-bottom: 56px; }
+  .hero-grid { gap: 40px; }
+  .hero-value { font-size: 1.1875rem; }
+  .deadline { margin-top: 28px; }
+
+  /* Steckbrief: eine kompakte Karte (Foto, Name, Satz), Rest aufklappbar */
+  .certificate { display: flex; flex-direction: column; padding: 20px; }
+  .certificate::before { content: none; }
+  .cert-person { order: 1; margin-top: 0; padding-top: 0; border-top: 0; }
+  .cert-person img { width: 64px; height: 64px; }
+  .cert-areas { order: 2; margin-top: 16px; font-size: 1.0625rem; }
+  .m-more-cert { order: 3; margin-top: 16px; padding: 12px 0 0; min-height: 48px; border-top: 1px solid var(--rule); font-size: .9375rem; }
+  .cert-lines { order: 4; }
+  .cert-head { order: 5; }
+
+  /* ---------- Rechtsgebiete: zwei ruhige Zeilen statt zwei langer Listen ---------- */
+  .pillars { border-top: 0; margin-top: 40px; }
+  .pillar { padding: 32px 0; }
+  .pillar:first-child { padding-top: 0; }
+  .pillar + .pillar { border-top: 1px solid var(--rule); }
+  .pillar-h { font-size: 1.75rem; }
+  .pillar-intro { margin-top: 12px; }
+  .pillar .m-more { margin-top: 16px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .pillar-list { margin-top: 0; }
+  .pillar-list li { font-size: 1rem; }
+  .pillar-list li:first-child { border-top: 0; }
+  .pillar-links { padding-top: 12px; flex-direction: column; }
+
+  /* ---------- Situationen: vier sichtbar, Rest aufklappbar ---------- */
+  .sec .cases { margin-top: 36px; border-top: 0; }
+  .sec .case { padding: 18px 0; }
+  .sec .case:first-child { padding-top: 0; }
+  .case-tag { font-size: .6875rem; }
+  .case h3 { font-size: 1.1875rem; }
+  .case details > p { font-size: 1rem; }
+  .m-more-cases { margin-top: 8px; }
+  .cases.is-folded > .case:nth-child(4) { border-bottom: 1px solid var(--rule); }
+
+  /* ---------- Über mich: Brief ohne Doppelrahmen ---------- */
+  .letter { background: none; border: 0; }
+  .letter::before { content: none; }
+  .letter-head { margin: 0; padding: 0 0 14px; border-bottom: 1px solid var(--rule); }
+  .letter-body { padding: 28px 0 0; gap: 28px; }
+  .letter-text .letter-open { font-size: 1.125rem; }
+  .letter-text p { font-size: 1.0625rem; }
+  .about-photo { padding: 0; border: 0; }
+  .signature { margin-top: 28px; }
+
+  /* ---------- Warum: vier Aussagen als ruhige Zeilen ---------- */
+  .reasons { margin-top: 32px; }
+  .reasons li { padding: 16px 0; }
+  .reasons h3 { font-size: 1.3125rem; }
+
+  /* ---------- Ablauf & Kosten: Schritte als leichte Zeitleiste, Preis sichtbar ---------- */
+  .steps { margin-top: 36px; border-left: 1px solid var(--rule); margin-left: 4px; }
+  .steps li, .steps li:first-child { position: relative; border-top: 0; padding: 0 0 26px 24px; }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::before { content: ""; position: absolute; left: -5px; top: .35em; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1.5px solid var(--ui); }
+  .steps h3 { margin-top: 4px; font-size: 1.1875rem; }
+  .steps p:last-child { font-size: 1rem; }
+  .fees { margin-top: 48px; }
+  .fee-main { border-bottom: 0; }
+  .m-more-fee { width: auto; margin: 0 24px; border-top: 1px solid var(--rule); }
+  .fee-info { padding-top: 4px; }
+  .fee-info p, .fee-sub { font-size: 1rem; }
+
+  /* ---------- Unterseiten: Kopfbereich ---------- */
+  .area-hero { padding-bottom: 48px; }
+  .area-hero .hero-lead.is-folded {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
+  }
+  .m-more-read { width: auto; min-height: 44px; padding: 8px 0 0; gap: 10px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--field); }
+  .m-more-read::after { content: none; }
+  .m-more-read[aria-expanded="true"] { display: none; }
+  .m-more-glance { border-top: 1px solid var(--rule); border-bottom: 0; }
+  .hero-grid:has(.m-more-glance) { gap: 32px; }
+  .glance { border-top: 0; margin-top: -32px; }
+
+  /* ---------- Unterseiten und Artikel: Abschnitte als Zeilen (Überschrift + zwei Zeilen Vorschau) ---------- */
+  .m-acc-on .area-aside { display: none; }
+  .m-acc-on .area-main { padding-top: 24px; }
+  .area-main > section.m-acc { padding-top: 0; }
+  .area-main > section.m-acc h2 { max-width: none; font-size: 1.5rem; line-height: 1.2; }
+  .m-acc-btn {
+    display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%;
+    min-height: 56px; padding: 14px 0; background: none; border: 0; cursor: pointer; text-align: left;
+    font: inherit; letter-spacing: inherit; color: inherit; text-wrap: balance;
+  }
+  .m-acc.is-folded .m-teaser {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+    color: var(--muted); font-size: 1rem;
+  }
+  .m-acc .prose:has(.m-teaser) { margin-top: -4px; }
+  /* Zeilen ohne Trennlinien: Abstand statt Linie */
+  .m-acc.is-folded { padding-bottom: 28px; }
+  .m-acc:not(.is-folded) { padding-bottom: 48px; }
+  .m-acc.is-folded:not(:has(.m-teaser)):not(:has(> .fees)) { padding-bottom: 16px; }
+  .m-acc.is-folded > .fees { margin-top: 20px; }
+  .area-main .faq { border-top: 0; margin-top: 16px; }
+  .area-main .faq details { border-bottom: 0; }
+  .area-main .faq summary { min-height: 56px; padding: 12px 0; }
+  .area-main .faq-a { padding-bottom: 20px; }
+  .area-main > section.m-acc + section:not(.m-acc) { padding-top: 56px; }
+  @media (hover: hover) { .m-acc-btn:hover { color: var(--accent-dk); } }
+
+  /* Inhalte der Abschnitte: weniger Linien, Text 16–17 px */
+  .services-plain { border-top: 0; margin-top: 20px; }
+  .services-plain li { padding: 10px 0 10px 18px; border-bottom: 0; position: relative; }
+  .services-plain li::before { content: ""; position: absolute; left: 0; top: 1.25em; width: 7px; height: 1.5px; background: var(--ui); }
+  .area-main .cases { border-top: 0; }
+  .area-main .case { padding: 14px 0; }
+  .area-main .case-line { font-size: 1.0625rem; }
+  .area-main .steps { margin-top: 28px; }
+  .area-main .fees { margin-top: 32px; }
+  .article .keypoints { margin-bottom: 8px; }
+  .article-intro { margin-bottom: 32px; }
+
+  /* ---------- Fußzeile: kompakter, zwei Spalten für kurze Gruppen ---------- */
+  .foot { padding-top: 56px; }
+  .foot-grid { grid-template-columns: 1fr 1fr; gap: 36px 20px; }
+  .foot-brand { grid-column: 1 / -1; }
+  .foot-col:nth-child(2) { grid-column: 1 / -1; }
+  .foot-col:nth-child(3) { grid-column: 1 / -1; }
+  .foot-col:nth-child(4) { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+  .foot-col:nth-child(4) > :nth-child(1) { grid-area: 1 / 1; }
+  .foot-col:nth-child(4) > :nth-child(2) { grid-area: 2 / 1; }
+  .foot-col:nth-child(4) > :nth-child(3) { grid-area: 1 / 2; margin-top: 0; }
+  .foot-col:nth-child(4) > :nth-child(4) { grid-area: 2 / 2; }
+  .foot-col:nth-child(4) > .lang { grid-area: 3 / 1 / 4 / 3; margin-top: 12px; }
+  .foot-col a { padding: 10px 0; }
+  .area-main h2 { font-size: 1.5rem; line-height: 1.2; }
+}
