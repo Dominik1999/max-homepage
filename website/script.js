@@ -227,11 +227,8 @@
   //      Das Script setzt nur Klassen und Buttons; versteckt wird ausschließlich per CSS in
   //      @media (max-width: 767px). Ab 768px (und ohne JavaScript) sieht alles aus wie bisher.
   var EN = /^en/i.test(document.documentElement.lang || '');
-  var T = EN
-    ? { firm: 'Languages, admission, address', covers: 'What this covers', more: 'more situations', bill: 'How I bill after that',
-        read: 'Read more', glance: 'At a glance' }
-    : { firm: 'Sprachen, Zulassung, Adresse', covers: 'Was dazu gehört', more: 'weitere Situationen', bill: 'Wie ich danach abrechne',
-        read: 'Weiterlesen', glance: 'Auf einen Blick' };
+  var T = EN ? { firm: 'Languages, admission, address', glance: 'At a glance' }
+             : { firm: 'Sprachen, Zulassung, Adresse', glance: 'Auf einen Blick' };
   var small = window.matchMedia ? window.matchMedia('(max-width: 767px)') : null;
   var uid = 0;
   var idOf = function (el) { if (!el.id) el.id = 'mf-' + (++uid); return el.id; };
@@ -276,65 +273,54 @@
     fold(cert, [cert.querySelector('.cert-lines'), cert.querySelector('.cert-head')],
       T.firm, function (b) { b.classList.add('m-more-cert'); person.after(b); });
   }
-  // Startseite: Rechtsgebiete mit Einleitung und Links; die Liste der Leistungen aufklappbar
-  document.querySelectorAll('.pillar').forEach(function (p) {
-    var list = p.querySelector('.pillar-list');
-    if (list) fold(p, [list], T.covers, function (b) { list.before(b); });
-  });
-  // Startseite: die ersten vier Situationen, die übrigen aufklappbar
-  var caseList = document.querySelector('.sec .cases');
-  if (caseList) {
-    var rest = Array.prototype.slice.call(caseList.children, 4);
-    if (rest.length) fold(caseList, rest, rest.length + ' ' + T.more, function (b) { b.classList.add('m-more-cases'); caseList.after(b); });
-  }
-  // Startseite: Kostenkasten mit Preis; Abrechnung danach aufklappbar
-  var feeInfo = document.querySelector('.sec .fees .fee-info');
-  if (feeInfo) fold(feeInfo.parentNode, [feeInfo], T.bill, function (b) { b.classList.add('m-more-fee'); feeInfo.before(b); });
-
-  // Unterseiten: lange Einleitung im Kopf auf vier Zeilen, "Auf einen Blick" aufklappbar
-  var lead = document.querySelector('.area-hero:not(.article-hero) .hero-lead');
-  if (lead && lead.textContent.length > 260) {
-    var lg = new Group(lead, [], null);
-    var lb = moreBtn(T.read, [lead]);
-    lb.classList.add('m-more-read');
-    lead.after(lb);
-    lg.btn = lb;
-    lb.addEventListener('click', function () {
-      lg.set(!lg.open);
-      lead.setAttribute('tabindex', '-1');
-      try { lead.focus({ preventScroll: true }); } catch (e) { lead.focus(); }
-    });
-  }
+  // Unterseiten: "Auf einen Blick" im Kopf aufklappbar
   var glance = document.querySelector('.area-hero .glance');
   if (glance) fold(glance.parentNode, [glance], T.glance, function (b) { b.classList.add('m-more-glance'); glance.before(b); });
 
-  // Unterseiten und Artikel: jeder Abschnitt als Zeile mit Überschrift (Button) und zwei Zeilen Vorschau
+  // ---- Mobil: alle Abschnitte nach dem Kopfbereich als Akkordeon, immer nur einer offen.
+  //      Startseite und Ratgeber-Übersicht: section.sec (ohne Kontakt), Kopfzeile = Abschnittsetikett, Vorschau = H2.
+  //      Unterseiten, Kosten, Artikel: .area-main > section, Kopfzeile = H2.
+  //      Ohne JavaScript und ab 768px: alles offen wie bisher.
   var accs = [];
-  document.querySelectorAll('.area-main > section').forEach(function (sec) {
-    var h = sec.querySelector(':scope > h2');
-    if (!h || sec.id === 'fragen' || sec.id === 'faq' || sec.querySelector(':scope > .faq')) return;
-    var bodies = [], teaser = null;
-    Array.prototype.forEach.call(sec.children, function (c, i) {
-      if (c === h) return;
-      if (!teaser && !bodies.length && c.classList.contains('prose') && c.firstElementChild && c.firstElementChild.tagName === 'P') {
-        teaser = c.firstElementChild;
-        teaser.classList.add('m-teaser');
-        Array.prototype.slice.call(c.children, 1).forEach(function (x) { bodies.push(x); });
-      } else if (c.classList.contains('fees')) {
-        // Preis und Anfrage-Link bleiben sichtbar; nur die Erläuterung daneben ist aufklappbar
-        var fi = c.querySelector('.fee-info');
-        if (fi) fold(c, [fi], T.bill, function (b) { b.classList.add('m-more-fee'); fi.before(b); });
-      } else bodies.push(c);
+  function collect(node, keep, out) {
+    Array.prototype.forEach.call(node.children, function (c) {
+      if (keep.indexOf(c) >= 0) return;
+      if (keep.some(function (k) { return c.contains(k); })) collect(c, keep, out);
+      else out.push(c);
     });
-    if (!bodies.length && !teaser) return;
+  }
+  function addAcc(sec, head, teaser) {
+    if (!head) return;
+    var keep = [head]; if (teaser) keep.push(teaser);
+    var bodies = []; collect(sec, keep, bodies);
+    if (!bodies.length) return;
     var g = new Group(sec, bodies, null);
-    g.head = h; g.teaser = teaser;
+    g.head = head; g.teaser = teaser;
     sec.classList.add('m-acc');
-    if (sec.hasAttribute('data-mobile-open')) g.set(true);
+    head.classList.add('m-acc-head');
+    if (teaser) teaser.classList.add('m-teaser');
     accs.push(g);
+  }
+  document.querySelectorAll('main section.sec:not(.contact)').forEach(function (sec) {
+    var label = sec.querySelector('.sec-label');
+    var h2 = sec.querySelector('h2');
+    if (label && label !== h2) addAcc(sec, label, h2);
+    else addAcc(sec, h2, sec.querySelector('.lead'));
+  });
+  document.querySelectorAll('.area-main > section').forEach(function (sec) {
+    addAcc(sec, sec.querySelector(':scope > h2'), null);
   });
   if (accs.length) document.documentElement.classList.add('m-acc-on');
-  // Überschrift nur mobil in einen Button verpacken (Desktop: normale Überschrift)
+
+  // Öffnen schließt die anderen; danach Kopfzeile unter die feste Kopfleiste scrollen
+  var openAcc = function (g, scroll) {
+    accs.forEach(function (o) { if (o !== g && o.open) o.set(false); });
+    g.set(true);
+    if (scroll && small && small.matches) {
+      g.head.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' });
+    }
+  };
+  // Kopfzeile nur mobil in einen Button verpacken (Desktop: normale Überschrift bzw. Etikett)
   var syncAcc = function () {
     var on = !!(small && small.matches);
     accs.forEach(function (g) {
@@ -342,14 +328,17 @@
       if (on && !btn) {
         btn = document.createElement('button');
         btn.type = 'button'; btn.className = 'm-acc-btn';
-        while (g.head.firstChild) btn.appendChild(g.head.firstChild);
+        var txt = document.createElement('span'); txt.className = 'm-acc-txt';
+        while (g.head.firstChild) txt.appendChild(g.head.firstChild);
+        btn.appendChild(txt);
         g.head.appendChild(btn);
-        btn.setAttribute('aria-controls', (g.teaser ? [g.teaser] : []).concat(g.bodies).map(idOf).join(' '));
-        btn.addEventListener('click', function () { g.set(!g.open); });
+        btn.setAttribute('aria-controls', g.bodies.map(idOf).join(' '));
+        btn.addEventListener('click', function () { if (g.open) g.set(false); else openAcc(g, true); });
         g.btn = btn;
         btn.setAttribute('aria-expanded', String(g.open));
       } else if (!on && btn) {
-        while (btn.firstChild) g.head.insertBefore(btn.firstChild, btn);
+        var t = btn.querySelector('.m-acc-txt') || btn;
+        while (t.firstChild) g.head.insertBefore(t.firstChild, btn);
         btn.remove();
         g.btn = null;
       }
@@ -357,20 +346,31 @@
   };
   syncAcc();
   if (small && small.addEventListener) small.addEventListener('change', syncAcc);
+  // Vorschau (zugeklappt) ist ebenfalls antippbar; für Tastatur und Screenreader genügt der Button
+  accs.forEach(function (g) {
+    if (g.teaser) g.teaser.addEventListener('click', function () {
+      if (!g.open && small && small.matches) openAcc(g, true);
+    });
+  });
 
-  // Sprungziele (Links mit #…, Adresse mit #…) in zugeklappten Bereichen vorher aufklappen
+  // Sprungziele (Menü, #kontakt, #faustregeln, Adresse mit #…): Bereich öffnen, andere schließen
   var openFor = function (el) {
     for (var n = el; n && n !== document.body; n = n.parentElement) {
-      if (n.mfGroup && !n.mfGroup.open && (n.classList.contains('m-fold-body') || n.classList.contains('m-acc'))) n.mfGroup.set(true);
+      if (n.mfGroup && !n.mfGroup.open) {
+        if (accs.indexOf(n.mfGroup) >= 0) openAcc(n.mfGroup, false);
+        else if (n.classList.contains('m-fold-body')) n.mfGroup.set(true);
+      }
     }
   };
-  var openHash = function () {
+  var openHash = function (jump) {
     var id = decodeURIComponent((location.hash || '').slice(1));
     var el = id && document.getElementById(id);
-    if (el) openFor(el);
+    if (!el) return;
+    openFor(el);
+    if (jump && small && small.matches) el.scrollIntoView({ block: 'start' });
   };
-  openHash();
-  window.addEventListener('hashchange', openHash);
+  openHash(true);
+  window.addEventListener('hashchange', function () { openHash(false); });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="#"]');
     if (!a || a.pathname !== location.pathname) return;

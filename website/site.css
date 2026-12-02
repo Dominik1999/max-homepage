@@ -1244,44 +1244,51 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .fee-info { padding-top: 4px; }
   .fee-info p, .fee-sub { font-size: 1rem; }
 
-  /* ---------- Unterseiten: Kopfbereich ---------- */
-  .area-hero { padding-bottom: 48px; }
-  .area-hero .hero-lead.is-folded {
-    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
-  }
-  .m-more-read { width: auto; min-height: 44px; padding: 8px 0 0; gap: 10px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--field); }
-  .m-more-read::after { content: none; }
-  .m-more-read[aria-expanded="true"] { display: none; }
+  /* ---------- Unterseiten: Kopfbereich (bleibt offen) ---------- */
+  .area-hero { padding-bottom: 40px; }
   .m-more-glance { border-top: 1px solid var(--rule); border-bottom: 0; }
   .hero-grid:has(.m-more-glance) { gap: 32px; }
   .glance { border-top: 0; margin-top: -32px; }
 
-  /* ---------- Unterseiten und Artikel: Abschnitte als Zeilen (Überschrift + zwei Zeilen Vorschau) ---------- */
-  .m-acc-on .area-aside { display: none; }
-  .m-acc-on .area-main { padding-top: 24px; }
-  .area-main > section.m-acc { padding-top: 0; }
-  .area-main > section.m-acc h2 { max-width: none; font-size: 1.5rem; line-height: 1.2; }
+  /* ---------- Akkordeon: alle Abschnitte nach dem Kopf, immer nur einer offen ---------- */
   .m-acc-btn {
-    display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%;
-    min-height: 56px; padding: 14px 0; background: none; border: 0; cursor: pointer; text-align: left;
-    font: inherit; letter-spacing: inherit; color: inherit; text-wrap: balance;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; min-width: 0;
+    min-height: 56px; padding: 8px 0; background: none; border: 0; cursor: pointer; text-align: left;
+    font: inherit; letter-spacing: inherit; color: inherit; text-transform: inherit;
   }
-  .m-acc.is-folded .m-teaser {
-    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
-    color: var(--muted); font-size: 1rem;
+  .m-acc-txt { min-width: 0; text-wrap: balance; }
+  @media (hover: hover) { .m-acc-btn:hover { color: var(--accent-dk); } }
+
+  /* Startseite und Ratgeber-Übersicht: Etikett als Zeilentitel, H2 als einzeilige Vorschau */
+  .sec.m-acc.is-folded { background: var(--bg); padding-block: 12px; }
+  .sec.m-acc:not(.is-folded) { padding-block: 12px 64px; }
+  .hero + .sec.m-acc { padding-top: 20px; }
+  .sec.m-acc .sec-grid { gap: 0; }
+  .sec.m-acc .m-acc-head { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em; text-transform: none; color: var(--ink); max-width: none; }
+  .sec.m-acc .m-acc-head.sec-label { gap: 14px; }
+  .sec.m-acc .m-acc-head.sec-label::before { align-self: center; }
+  .sec.m-acc.is-folded .m-teaser {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden;
+    margin: -6px 0 6px 25px; max-width: none; cursor: pointer;
+    font-family: var(--sans); font-weight: 400; font-size: 1rem; line-height: 1.5; letter-spacing: 0; color: var(--muted);
   }
-  .m-acc .prose:has(.m-teaser) { margin-top: -4px; }
-  /* Zeilen ohne Trennlinien: Abstand statt Linie */
-  .m-acc.is-folded { padding-bottom: 28px; }
-  .m-acc:not(.is-folded) { padding-bottom: 48px; }
-  .m-acc.is-folded:not(:has(.m-teaser)):not(:has(> .fees)) { padding-bottom: 16px; }
-  .m-acc.is-folded > .fees { margin-top: 20px; }
-  .area-main .faq { border-top: 0; margin-top: 16px; }
+  .sec.m-acc.is-folded .m-teaser .acc, .sec.m-acc.is-folded .m-teaser .hl { color: inherit; }
+  .sec.m-acc:not(.is-folded) .sec-body { margin-top: 20px; }
+  .sec.m-acc.is-folded .letter-body { padding: 0; }
+  .sec.m-acc.is-folded .sec-body, .sec.m-acc.is-folded .letter, .sec.m-acc.is-folded .letter-text { margin: 0; }
+
+  /* Unterseiten, Kosten, Artikel: H2 als Zeilentitel */
+  .m-acc-on .area-aside { display: none; }
+  .m-acc-on .area-main { padding-top: 24px; padding-bottom: 56px; }
+  .area-main > section.m-acc { padding-top: 0; }
+  .area-main > section.m-acc + section.m-acc { margin-top: 8px; }
+  .area-main > section.m-acc h2 { max-width: none; font-size: 1.375rem; line-height: 1.25; }
+  .area-main > section.m-acc:not(.is-folded) { padding-bottom: 40px; }
+  .area-main > section.m-acc:not(.is-folded) > h2 { margin-bottom: 4px; }
+  .area-main .faq { border-top: 0; margin-top: 8px; }
   .area-main .faq details { border-bottom: 0; }
   .area-main .faq summary { min-height: 56px; padding: 12px 0; }
   .area-main .faq-a { padding-bottom: 20px; }
-  .area-main > section.m-acc + section:not(.m-acc) { padding-top: 56px; }
-  @media (hover: hover) { .m-acc-btn:hover { color: var(--accent-dk); } }
 
   /* Inhalte der Abschnitte: weniger Linien, Text 16–17 px */
   .services-plain { border-top: 0; margin-top: 20px; }
