@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Ratgeber Arbeitsrecht und Vertragsrecht | 925law">
@@ -81,6 +83,7 @@
               <li><a href="/de/#rechtsgebiete">Rechtsgebiete</a></li>
               <li><a href="/de/#situationen">Typische Situationen</a></li>
               <li><a href="/de/#ueber-mich">Über mich</a></li>
+              <li><a href="/de/#warum">Warum 925law</a></li>
               <li><a href="/de/#kosten">Ablauf &amp; Kosten</a></li>
               <li><a href="/de/ratgeber/" class="is-current" aria-current="page">Ratgeber</a></li>
             </ul>
@@ -114,7 +117,7 @@
     </div>
   </section>
 
-  <section class="sec" id="leitfaeden" aria-labelledby="lf-h">
+  <section class="sec" id="leitfaeden" data-m-teaser="Kündigung, Aufhebungsvertrag, Freelancer, offene Rechnung" aria-labelledby="lf-h">
     <div class="wrap sec-grid">
       <h2 class="sec-label" id="lf-h">Leitfäden</h2>
       <div class="sec-body">
@@ -138,7 +141,7 @@
     </div>
   </section>
 
-  <section class="sec rat-rules" id="faustregeln" aria-labelledby="fr-h">
+  <section class="sec rat-rules" id="faustregeln" data-m-teaser="14 kurze Antworten aus Arbeit und Geschäft" aria-labelledby="fr-h">
     <div class="wrap sec-grid">
       <h2 class="sec-label" id="fr-h">Faustregeln</h2>
       <div class="sec-body">
@@ -176,7 +179,7 @@
               </li>
               <li class="rule">
                 <details class="rule-d">
-                  <summary><h4>Ist eine Kündigung per E-Mail oder WhatsApp wirksam?</h4></summary>
+                  <summary><h4>Ist eine Kündigung per <span class="m-nobr">E-Mail</span> oder WhatsApp wirksam?</h4></summary>
                   <p>Nein. Die Kündigung eines Arbeitsverhältnisses braucht ebenso wie ein Aufhebungsvertrag ein Schriftstück mit eigenhändiger Unterschrift; E-Mail, Messenger, Fax, Scan und sogar die qualifizierte elektronische Signatur genügen nicht. Das gilt für Arbeitgeber und Arbeitnehmer gleichermaßen, und wirksam wird die Kündigung erst, wenn das unterschriebene Original beim Empfänger ankommt.</p>
                   <p class="rule-norm">§§&nbsp;623, 126 Abs.&nbsp;1, 130 Abs.&nbsp;1 BGB</p>
                 </details>
@@ -191,14 +194,16 @@
               <li class="rule">
                 <details class="rule-d">
                   <summary><h4>Krank: Wie lange zahlt der Arbeitgeber weiter?</h4></summary>
-                  <p>Bis zu sechs Wochen, wenn Sie ohne eigenes Verschulden arbeitsunfähig sind, allerdings erst, nachdem das Arbeitsverhältnis vier Wochen ununterbrochen bestanden hat. Erkranken Sie erneut an derselben Krankheit, werden die Zeiten zusammengerechnet, es sei denn, Sie waren dazwischen mindestens sechs Monate deswegen nicht arbeitsunfähig oder seit Beginn der ersten Erkrankung sind zwölf Monate vergangen. Die Krankmeldung gehört unverzüglich an den Arbeitgeber. Dauert die Arbeitsunfähigkeit länger als drei Kalendertage, müssen Sie sie spätestens am folgenden Arbeitstag ärztlich feststellen lassen, auf Verlangen des Arbeitgebers auch früher; bei gesetzlich Versicherten stellt die Krankenkasse dem Arbeitgeber die Daten dann in der Regel elektronisch zum Abruf bereit.</p>
+                  <p>Bis zu sechs Wochen, wenn Sie ohne eigenes Verschulden arbeitsunfähig sind, allerdings erst, nachdem das Arbeitsverhältnis vier Wochen ununterbrochen bestanden hat. Erkranken Sie erneut an derselben Krankheit, werden die Zeiten zusammengerechnet, es sei denn, Sie waren dazwischen mindestens sechs Monate deswegen nicht arbeitsunfähig oder seit Beginn der ersten Erkrankung sind zwölf Monate vergangen.</p>
+                  <p>Die Krankmeldung gehört unverzüglich an den Arbeitgeber. Dauert die Arbeitsunfähigkeit länger als drei Kalendertage, müssen Sie sie spätestens am folgenden Arbeitstag ärztlich feststellen lassen, auf Verlangen des Arbeitgebers auch früher; bei gesetzlich Versicherten stellt die Krankenkasse dem Arbeitgeber die Daten dann in der Regel elektronisch zum Abruf bereit.</p>
                   <p class="rule-norm">§§&nbsp;3 Abs.&nbsp;1 und 3, 5 Abs.&nbsp;1 und 1a EFZG; §&nbsp;109 Abs.&nbsp;1 SGB IV</p>
                 </details>
               </li>
               <li class="rule">
                 <details class="rule-d">
                   <summary><h4>Schwanger oder in Elternzeit: Darf der Arbeitgeber kündigen?</h4></summary>
-                  <p>Grundsätzlich nicht. Während der Schwangerschaft und mindestens bis vier Monate nach der Entbindung ist eine Kündigung unzulässig. Dasselbe gilt bis vier Monate nach einer Fehlgeburt nach der zwölften Schwangerschaftswoche. Voraussetzung: Der Arbeitgeber weiß davon, oder Sie teilen es ihm innerhalb von zwei Wochen nach Zugang der Kündigung mit. Versäumen Sie diese Frist unverschuldet, genügt es, die Mitteilung unverzüglich nachzuholen. Bei Elternzeit beginnt der Schutz mit dem Verlangen, für die Zeit bis zum dritten Geburtstag des Kindes aber frühestens acht Wochen vor ihrem Beginn, und dauert bis zu ihrem Ende. Elternzeit bis zum dritten Geburtstag verlangen Sie spätestens sieben Wochen vorher in Textform, eine E-Mail genügt. In beiden Fällen darf der Arbeitgeber nur kündigen, wenn die zuständige Landesbehörde die Kündigung vorher ausnahmsweise für zulässig erklärt hat.</p>
+                  <p>Grundsätzlich nicht. Während der Schwangerschaft und mindestens bis vier Monate nach der Entbindung ist eine Kündigung unzulässig. Dasselbe gilt bis vier Monate nach einer Fehlgeburt nach der zwölften Schwangerschaftswoche. Voraussetzung: Der Arbeitgeber weiß davon, oder Sie teilen es ihm innerhalb von zwei Wochen nach Zugang der Kündigung mit. Versäumen Sie diese Frist unverschuldet, genügt es, die Mitteilung unverzüglich nachzuholen.</p>
+                  <p>Bei Elternzeit beginnt der Schutz mit dem Verlangen, für die Zeit bis zum dritten Geburtstag des Kindes aber frühestens acht Wochen vor ihrem Beginn, und dauert bis zu ihrem Ende. Elternzeit bis zum dritten Geburtstag verlangen Sie spätestens sieben Wochen vorher in Textform, eine E-Mail genügt. In beiden Fällen darf der Arbeitgeber nur kündigen, wenn die zuständige Landesbehörde die Kündigung vorher ausnahmsweise für zulässig erklärt hat.</p>
                   <p class="rule-norm">§&nbsp;17 MuSchG; §§&nbsp;16 Abs.&nbsp;1, 18 Abs.&nbsp;1 BEEG</p>
                 </details>
               </li>

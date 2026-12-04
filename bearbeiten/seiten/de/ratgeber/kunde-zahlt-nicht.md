@@ -12,7 +12,8 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 > **Das Wichtigste in Kürze**
 > - Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist ein Unternehmer als Kunde automatisch in Verzug. Mit einer Mahnung geht es schneller.
-> - Ab Verzug schulden Unternehmer **9 Prozentpunkte über dem Basiszinssatz** und eine **Pauschale von 40 €**. Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben; der Verzugszins im Geschäftsverkehr beträgt für diesen Zeitraum also 10,52 % pro Jahr.
+> - Ab Verzug schulden Unternehmer **9 Prozentpunkte über dem Basiszinssatz** und eine **Pauschale von 40 €**.
+> - Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben; der Verzugszins im Geschäftsverkehr beträgt für diesen Zeitraum also 10,52 % pro Jahr.
 > - Der gerichtliche Mahnbescheid ist ein günstiger Weg zum Vollstreckungstitel, wenn der Kunde nicht widerspricht.
 > - Die meisten Forderungen verjähren in drei Jahren ab Jahresende. **Am 31. Dezember jedes Jahres verjähren in der Regel die Forderungen, die drei Jahre zuvor entstanden sind.**
 
@@ -75,7 +76,7 @@ Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird s
 9. Verjährung prüfen, besonders zum Jahresende.
 10. Unterlagen sammeln: Vertrag, Leistungsnachweis, Rechnung, Mahnung, E-Mails.
 
-## Wann Sie anwaltliche Hilfe holen sollten
+## Wann anwaltliche Hilfe sinnvoll ist
 
 Wenn der Kunde Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist der Schuldner schon in Verzug, kann er verpflichtet sein, die Kosten eines anwaltlichen Schreibens als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG.
 

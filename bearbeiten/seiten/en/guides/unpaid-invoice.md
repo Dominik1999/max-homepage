@@ -12,7 +12,8 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 
 > **Key points**
 > - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder makes it happen sooner.
-> - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**. Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%, so default interest between businesses for that period is 10.52% a year.
+> - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**.
+> - Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%, so default interest between businesses for that period is 10.52% a year.
 > - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable court order if the client doesn't object.
 > - Most claims become time-barred three years after the end of the year in which they arose. **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
 

@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Arbeitsrecht für Arbeitgeber in Berlin | 925law">
@@ -44,7 +46,7 @@
     },
     {
       "@type": "Question",
-      "name": "Darf ich per E-Mail oder mit elektronischer Signatur kündigen?",
+      "name": "Darf ich per E-Mail",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nein. Kündigung und Aufhebungsvertrag brauchen die Schriftform mit eigenhändiger Unterschrift; die elektronische Form ist ausdrücklich ausgeschlossen (§ 623 BGB). Eine Kündigung per E-Mail, WhatsApp oder DocuSign ist unwirksam. Wichtig ist außerdem, dass Sie den Zugang des Originals beweisen können."
@@ -137,6 +139,7 @@
               <li><a href="/de/#rechtsgebiete" class="is-current" aria-current="page">Rechtsgebiete</a></li>
               <li><a href="/de/#situationen">Typische Situationen</a></li>
               <li><a href="/de/#ueber-mich">Über mich</a></li>
+              <li><a href="/de/#warum">Warum 925law</a></li>
               <li><a href="/de/#kosten">Ablauf &amp; Kosten</a></li>
               <li><a href="/de/ratgeber/">Ratgeber</a></li>
             </ul>
@@ -200,7 +203,7 @@
 
     <div class="area-main">
 
-      <section id="leistungen" aria-labelledby="leistungen-h">
+      <section id="leistungen" data-m-teaser="Arbeitsverträge, Abmahnung, Kündigung, Arbeitsgericht" aria-labelledby="leistungen-h">
         <h2 id="leistungen-h">Was ich für Sie übernehme</h2>
         <div class="prose">
           <p>Ich kenne beide Seiten des Arbeitsverhältnisses: Ich war selbst angestellt und habe Arbeitgeber beraten. Deshalb weiß ich, wie ein Mitarbeiter und seine Anwältin eine Kündigung prüfen. Ihre Schritte plane ich von Anfang an so, dass sie dieser Prüfung standhalten.</p>
@@ -245,7 +248,7 @@
         </div>
       </section>
 
-      <section id="kuendigung" aria-labelledby="kuendigung-h">
+      <section id="kuendigung" data-m-teaser="Kündigungsschutz, Sozialauswahl, Betriebsrat, Form und Frist" aria-labelledby="kuendigung-h">
         <h2 id="kuendigung-h">Worauf es bei einer Kündigung ankommt</h2>
         <div class="prose">
           <p>Ob eine Kündigung vor Gericht hält, entscheidet sich oft schon bei der Vorbereitung. Deshalb gehe ich vorher mit Ihnen durch, was ein Arbeitsgericht prüfen wird:</p>
@@ -277,7 +280,7 @@
         </div>
       </section>
 
-      <section id="situationen" aria-labelledby="situationen-h">
+      <section id="situationen" data-m-teaser="Beispiele vom ersten Arbeitsvertrag bis zur Kündigung" aria-labelledby="situationen-h">
         <h2 id="situationen-h">Typische Situationen</h2>
         <ol class="cases">
           <li class="case"><p class="case-line">Sie stellen die ersten Mitarbeiter ein und arbeiten bisher mit einem Vertragsmuster aus dem Internet, auf Englisch, ohne zu wissen, ob es deutschem Recht standhält.</p></li>
@@ -288,7 +291,7 @@
         </ol>
       </section>
 
-      <section id="ablauf" aria-labelledby="ablauf-h">
+      <section id="ablauf" data-m-teaser="Anfrage, Erstgespräch, Kosten vorab, Umsetzung" aria-labelledby="ablauf-h">
         <h2 id="ablauf-h">So läuft es ab</h2>
         <ol class="steps steps-5">
           <li>
@@ -319,10 +322,12 @@
         </ol>
       </section>
 
-      <section id="kosten" aria-labelledby="kosten-h">
+      <section id="kosten" data-m-teaser="Erstgespräch 225&nbsp;€ inkl.&nbsp;USt., in derselben Sache voll angerechnet" aria-labelledby="kosten-h">
         <h2 id="kosten-h">Kosten</h2>
         <div class="prose">
-          <p>Bei Streitigkeiten richten sich meine Gebühren nach dem Rechtsanwaltsvergütungsgesetz (RVG), für laufende Beratung vereinbaren wir einen Stundensatz. Außergerichtlich ist auf Wunsch ein Kostendeckel oder eine Pauschale (Retainer) möglich; vor Gericht fallen mindestens die gesetzlichen Gebühren an. In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten selbst, auch wenn sie gewinnt (§&nbsp;12a ArbGG). Das gilt für Sie als Arbeitgeber genauso wie für den Mitarbeiter. Bevor ich weiterarbeite, sage ich Ihnen, womit Sie bei den Kosten rechnen müssen. Haben Sie eine Rechtsschutzversicherung, besprechen wir zu Beginn, was das für die Kosten bedeutet. Die Versicherung zahlt die gesetzlichen Gebühren, soweit Ihr Vertrag den Fall abdeckt.</p>
+          <p>Bei Streitigkeiten richten sich meine Gebühren nach dem Rechtsanwaltsvergütungsgesetz (RVG), für laufende Beratung vereinbaren wir einen Stundensatz. Außergerichtlich ist auf Wunsch ein Kostendeckel oder eine Pauschale (Retainer) möglich; vor Gericht fallen mindestens die gesetzlichen Gebühren an.</p>
+          <p>In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten selbst, auch wenn sie gewinnt (§&nbsp;12a ArbGG). Das gilt für Sie als Arbeitgeber genauso wie für den Mitarbeiter.</p>
+          <p>Bevor ich weiterarbeite, sage ich Ihnen, womit Sie bei den Kosten rechnen müssen. Haben Sie eine Rechtsschutzversicherung, besprechen wir zu Beginn, was das für die Kosten bedeutet. Die Versicherung zahlt die gesetzlichen Gebühren, soweit Ihr Vertrag den Fall abdeckt.</p>
         </div>
         <div class="fees">
           <div class="fee-main">
@@ -338,7 +343,7 @@
         </div>
       </section>
 
-      <section id="fragen" aria-labelledby="fragen-h">
+      <section id="fragen" data-m-teaser="Kündigungsschutz, Form, Befristung, Abmahnung, Abfindung" aria-labelledby="fragen-h">
         <h2 id="fragen-h">Häufige Fragen</h2>
         <div class="faq">
           <details>
@@ -346,12 +351,12 @@
             <div class="faq-a"><p>Der allgemeine Kündigungsschutz gilt in Betrieben mit in der Regel mehr als zehn Arbeitnehmern; Auszubildende zählen nicht mit, Teilzeitkräfte anteilig (bis 20 Wochenstunden mit 0,5, bis 30 mit 0,75). Zusätzlich muss das Arbeitsverhältnis länger als sechs Monate bestehen. Für Arbeitsverhältnisse, die vor 2004 begonnen haben, gilt eine niedrigere Schwelle. Auch in kleineren Betrieben braucht eine Kündigung die Schriftform und darf nicht gegen besondere Schutzvorschriften verstoßen.</p></div>
           </details>
           <details>
-            <summary><span class="faq-q">Darf ich per E-Mail oder mit elektronischer Signatur kündigen?</span></summary>
+            <summary><span class="faq-q">Darf ich per <span class="m-nobr">E-Mail</span> oder mit elektronischer Signatur kündigen?</span></summary>
             <div class="faq-a"><p>Nein. Kündigung und Aufhebungsvertrag brauchen die Schriftform mit eigenhändiger Unterschrift; die elektronische Form ist ausdrücklich ausgeschlossen (§&nbsp;623 BGB). Eine Kündigung per E-Mail, WhatsApp oder DocuSign ist unwirksam. Wichtig ist außerdem, dass Sie den Zugang des Originals beweisen können.</p></div>
           </details>
           <details>
             <summary><span class="faq-q">Wie lange darf ich ohne Sachgrund befristen?</span></summary>
-            <div class="faq-a"><p>Nach geltendem Recht bis zu zwei Jahre, innerhalb dieser Zeit mit bis zu drei Verlängerungen, und nur, wenn der Mitarbeiter vorher noch nicht bei Ihnen beschäftigt war. In den ersten vier Jahren nach der Gründung eines Unternehmens sind bis zu vier Jahre möglich. Die Befristung muss schriftlich vereinbart sein; fehlt die Form, gilt der Vertrag als unbefristet. Die Bundesregierung hat am 18. November 2026 einen Gesetzentwurf beschlossen. Er soll die sachgrundlose Befristung für Arbeitsverhältnisse, die bis Ende 2030 neu begründet werden, erweitern und für Befristungen die Textform genügen lassen. Das ist bisher nur ein Entwurf: Bundestag und Bundesrat haben noch nicht entschieden, und bis zur Verkündung gilt die oben beschriebene Rechtslage.</p></div>
+            <div class="faq-a"><p>Nach geltendem Recht bis zu zwei Jahre, innerhalb dieser Zeit mit bis zu drei Verlängerungen, und nur, wenn der Mitarbeiter vorher noch nicht bei Ihnen beschäftigt war. In den ersten vier Jahren nach der Gründung eines Unternehmens sind bis zu vier Jahre möglich. Die Befristung muss schriftlich vereinbart sein; fehlt die Form, gilt der Vertrag als unbefristet.</p><p>Die Bundesregierung hat am 18. November 2026 einen Gesetzentwurf beschlossen. Er soll die sachgrundlose Befristung für Arbeitsverhältnisse, die bis Ende 2030 neu begründet werden, erweitern und für Befristungen die Textform genügen lassen. Das ist bisher nur ein Entwurf: Bundestag und Bundesrat haben noch nicht entschieden, und bis zur Verkündung gilt die oben beschriebene Rechtslage.</p></div>
           </details>
           <details>
             <summary><span class="faq-q">Muss ich vor einer Kündigung abmahnen?</span></summary>

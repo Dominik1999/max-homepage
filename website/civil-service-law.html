@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Disciplinary proceedings and civil service law | 925law">
@@ -137,6 +139,7 @@
               <li><a href="/#practice-areas" class="is-current" aria-current="page">Practice areas</a></li>
               <li><a href="/#situations">Typical situations</a></li>
               <li><a href="/#about">About</a></li>
+              <li><a href="/#why">Why 925law</a></li>
               <li><a href="/#costs">Process &amp; costs</a></li>
               <li><a href="/guides/">Guides</a></li>
             </ul>
@@ -200,9 +203,9 @@
       </details>
     </aside>
 
-    <div class="area-main">
+    <div class="area-main" data-m-order="#rechte, #fruehe-beratung, #leistungen, #ablauf, #kosten, #situationen, #recht, #fragen">
 
-      <section id="recht" aria-labelledby="recht-h">
+      <section id="recht" data-m-teaser="Federal or Berlin civil servant: which law applies" aria-labelledby="recht-h">
         <h2 id="recht-h">Which rules apply</h2>
         <ul class="services">
           <li>
@@ -219,7 +222,7 @@
         </div>
       </section>
 
-      <section id="rechte" aria-labelledby="rechte-h">
+      <section id="rechte" data-m-teaser="No duty to comment; deadline in Berlin: one month" aria-labelledby="rechte-h">
         <h2 id="rechte-h">Your rights in the proceedings</h2>
         <ul class="services services-plain">
           <li><p><strong>You do not have to say anything about the allegations.</strong> The authority must inform you of this at the outset. If it fails to do so, or does so incorrectly, your statement may not be used against you.</p></li>
@@ -232,14 +235,14 @@
         </ul>
       </section>
 
-      <section id="fruehe-beratung" aria-labelledby="fruehe-beratung-h">
+      <section id="fruehe-beratung" data-m-teaser="A spontaneous statement is hard to take back" aria-labelledby="fruehe-beratung-h">
         <h2 id="fruehe-beratung-h">Why early advice matters</h2>
         <div class="prose">
           <p>In disciplinary proceedings, a lot is decided early on. A spontaneous statement is hard to take back. If criminal proceedings are running in parallel, the findings of a final criminal judgment will later also bind the disciplinary proceedings; what you say in the criminal case therefore carries over. That is why I first check the file and the deadlines and then discuss with you whether and how you respond. If the authority is considering a provisional suspension from duty, in which part of your pay can also be withheld, I deal with that as a priority.</p>
         </div>
       </section>
 
-      <section id="leistungen" aria-labelledby="leistungen-h">
+      <section id="leistungen" data-m-teaser="File access, your statement, representation in court" aria-labelledby="leistungen-h">
         <h2 id="leistungen-h">What I take on for you</h2>
         <div class="prose">
           <p>I have worked in the public sector myself and know how things run in a public authority. That helps me read the file properly and judge how your employer (<i lang="de">Dienstherr</i>) is likely to see the case.</p>
@@ -255,7 +258,7 @@
         </ul>
       </section>
 
-      <section id="situationen" aria-labelledby="situationen-h">
+      <section id="situationen" data-m-teaser="Complaints, parallel criminal cases, secondary employment" aria-labelledby="situationen-h">
         <h2 id="situationen-h">Typical situations</h2>
         <ol class="cases">
           <li class="case"><p class="case-line">After a complaint from among your colleagues, you receive notice that disciplinary proceedings have been opened.</p></li>
@@ -265,7 +268,7 @@
         </ol>
       </section>
 
-      <section id="ablauf" aria-labelledby="ablauf-h">
+      <section id="ablauf" data-m-teaser="Enquiry, consultation, file access, investigation, decision" aria-labelledby="ablauf-h">
         <h2 id="ablauf-h">How it works</h2>
         <ol class="steps steps-5">
           <li>
@@ -296,7 +299,7 @@
         </ol>
       </section>
 
-      <section id="kosten" aria-labelledby="kosten-h">
+      <section id="kosten" data-m-teaser="First consultation €225 incl. VAT, credited in the same matter" aria-labelledby="kosten-h">
         <h2 id="kosten-h">Costs</h2>
         <div class="prose">
           <p>After the first consultation, further representation is charged at the statutory fees under the RVG or, out of court, under a fee agreement, which can also include a cost cap. Before I do any further work, I tell you what costs to expect.</p>
@@ -315,7 +318,7 @@
         </div>
       </section>
 
-      <section id="fragen" aria-labelledby="fragen-h">
+      <section id="fragen" data-m-teaser="Your statement, file access, duration, criminal cases" aria-labelledby="fragen-h">
         <h2 id="fragen-h">Frequently asked questions</h2>
         <div class="faq">
           <details>

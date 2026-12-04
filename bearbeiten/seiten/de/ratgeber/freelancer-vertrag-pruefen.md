@@ -19,7 +19,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 Freelancer-Verträge werden oft schnell unterschrieben, weil das Projekt drängt. Gestritten wird später oft über dieselben wenigen Klauseln. Dieser Beitrag geht sie der Reihe nach durch. Er richtet sich an Freelancer und an Unternehmen, die Freelancer beauftragen; die Interessen sind oft spiegelbildlich.
 
-## Haftung und Haftungsbegrenzung
+## Haftung und ihre Begrenzung
 
 Steht nichts im Vertrag, haftet der Freelancer für Vorsatz und jede Fahrlässigkeit (§ 276 Abs. 1 BGB) auf vollen Schadensersatz (§ 280 Abs. 1 BGB). Bei Beratungs-, IT- oder Kreativleistungen können Folgeschäden des Kunden die Vergütung um ein Vielfaches übersteigen.
 
@@ -43,9 +43,13 @@ Bei Texten, Designs, Fotos oder Software entstehen in aller Regel Urheberrechte 
 
 Für Auftraggeber heißt das: Wer das Ergebnis später auch für andere Zwecke, in anderen Ländern oder nach einer Bearbeitung nutzen will, muss das ausdrücklich vereinbaren. Für Freelancer heißt das: Sie können den Umfang (einfach oder ausschließlich, Zeit, Gebiet, Medien) gezielt begrenzen und für weitergehende Rechte mehr verlangen. Häufig wird vereinbart, dass die Rechte erst mit vollständiger Zahlung übergehen. Ist die vereinbarte Vergütung nicht angemessen, kann der Urheber verlangen, dass der Vertrag entsprechend angepasst wird; davon kann der Vertrag nicht zu seinem Nachteil abweichen (§ 32 Abs. 1 Satz 3, Abs. 3 UrhG).
 
-## Kündigung
+## Kündigung des Auftrags
 
-Ist der Vertrag ein Dienstvertrag (geschuldet ist Tätigkeit) und unbefristet, richten sich die gesetzlichen Fristen danach, wie die Vergütung bemessen ist, und reichen bis zu sechs Wochen zum Quartalsende (§§ 620 Abs. 2, 621 BGB). Ist er befristet, endet er mit Ablauf der Zeit; ordentlich kündigen kann dann nur, wer das vereinbart hat (§ 620 Abs. 1 BGB). Bei Diensten höherer Art, die auf besonderem Vertrauen beruhen, ist eine Kündigung jederzeit möglich, wenn kein dauerndes Dienstverhältnis mit festen Bezügen besteht (§ 627 BGB). Ist ein Werkvertrag vereinbart (geschuldet ist ein Ergebnis), kann der Auftraggeber bis zur Fertigstellung jederzeit kündigen; der Freelancer behält dann die Vergütung abzüglich ersparter Aufwendungen und anderweitigen Erwerbs (§ 648 BGB). Die Kündigung aus wichtigem Grund bleibt immer möglich (§§ 314, 626, 648a BGB).
+Ist der Vertrag ein Dienstvertrag (geschuldet ist Tätigkeit) und unbefristet, richten sich die gesetzlichen Fristen danach, wie die Vergütung bemessen ist, und reichen bis zu sechs Wochen zum Quartalsende (§§ 620 Abs. 2, 621 BGB). Ist er befristet, endet er mit Ablauf der Zeit; ordentlich kündigen kann dann nur, wer das vereinbart hat (§ 620 Abs. 1 BGB). Bei Diensten höherer Art, die auf besonderem Vertrauen beruhen, ist eine Kündigung jederzeit möglich, wenn kein dauerndes Dienstverhältnis mit festen Bezügen besteht (§ 627 BGB).
+
+Ist ein Werkvertrag vereinbart (geschuldet ist ein Ergebnis), kann der Auftraggeber bis zur Fertigstellung jederzeit kündigen; der Freelancer behält dann die Vergütung abzüglich ersparter Aufwendungen und anderweitigen Erwerbs (§ 648 BGB).
+
+Die Kündigung aus wichtigem Grund bleibt immer möglich (§§ 314, 626, 648a BGB).
 
 Regeln Sie im Vertrag ausdrücklich Fristen, was mit bereits erbrachten Teilleistungen geschieht und wie sie abgerechnet werden.
 
@@ -55,7 +59,11 @@ Vertragsstrafen sichern meist Geheimhaltung, Abwerbeverbote oder Termine. Prüfe
 
 ## Wettbewerbsverbot und Kundenschutz
 
-Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein. Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind. Auch eine Kundenschutzklausel, die Ihnen nur verbietet, für bestimmte Kunden des Auftraggebers zu arbeiten, ist ein Wettbewerbsverbot. Eine Kundenschutzklausel greift weniger stark ein als ein allgemeines Verbot. Bei wirtschaftlich abhängigen Freelancern braucht aber auch sie eine Entschädigung. Genau darum ging es im Fall des Bundesgerichtshofs: Die Klausel war ohne Entschädigung unverbindlich.
+Während der Laufzeit ist ein Wettbewerbsverbot in engen Grenzen üblich. Nach Vertragsende schränkt es Ihre Erwerbsmöglichkeiten erheblich ein.
+
+Für kaufmännische Angestellte verlangt das Gesetz dafür unter anderem eine Entschädigung von mindestens der Hälfte der zuletzt bezogenen Leistungen und eine Höchstdauer von zwei Jahren (§§ 74, 74a HGB). Der Bundesgerichtshof hat diese Regeln auf wirtschaftlich abhängige freie Mitarbeiter angewendet, weil sie ähnlich schutzbedürftig sind (BGH, Urteil vom 10. April 2003, III ZR 196/02). Ob das im Einzelfall gilt, hängt davon ab, wie abhängig Sie vom Auftraggeber tatsächlich sind.
+
+Auch eine Kundenschutzklausel, die Ihnen nur verbietet, für bestimmte Kunden des Auftraggebers zu arbeiten, ist ein Wettbewerbsverbot. Eine Kundenschutzklausel greift weniger stark ein als ein allgemeines Verbot. Bei wirtschaftlich abhängigen Freelancern braucht aber auch sie eine Entschädigung. Genau darum ging es im Fall des Bundesgerichtshofs: Die Klausel war ohne Entschädigung unverbindlich.
 
 ## Scheinselbstständigkeit
 
@@ -86,7 +94,7 @@ Typische Warnsignale:
 9. Status: Arbeitsweise, Weisungen, Eingliederung im Alltag wirklich frei? Statusfeststellung erwägen.
 10. Geheimhaltung und Datenschutz geregelt?
 
-## Wann Sie anwaltliche Hilfe holen sollten
+## Wann anwaltliche Hilfe sinnvoll ist
 
 Wenn der Vertrag vom Kunden kommt und Haftung oder Rechte weit über das Projekt hinausgehen, wenn ein Wettbewerbsverbot oder eine Vertragsstrafe enthalten ist oder wenn Sie als Unternehmen mehrere Freelancer dauerhaft einsetzen. Eine Prüfung vor der Unterschrift kostet in der Regel weniger als ein Streit danach.
 

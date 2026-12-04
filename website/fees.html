@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Legal fees and costs in Berlin | 925law">
@@ -81,6 +83,7 @@
               <li><a href="/#practice-areas">Practice areas</a></li>
               <li><a href="/#situations">Typical situations</a></li>
               <li><a href="/#about">About</a></li>
+              <li><a href="/#why">Why 925law</a></li>
               <li><a href="/#costs" class="is-current" aria-current="page">Process &amp; costs</a></li>
               <li><a href="/guides/">Guides</a></li>
             </ul>
@@ -114,7 +117,7 @@
           <a class="btn btn-primary" href="#kontakt">Request a consultation</a>
         </div>
       </div>
-      <dl class="glance">
+      <dl class="glance" data-m-label="First consultation, billing, cost estimate">
         <div><dt>First consultation</dt><dd>€225 incl. VAT, credited in full if you instruct me in the same matter</dd></div>
         <div><dt>Billing</dt><dd>by the hour or under the statutory fee scale (<i lang="de">RVG</i>)</dd></div>
         <div><dt>Up front</dt><dd>a cost estimate before I do any further work</dd></div>
@@ -131,7 +134,7 @@
           <li><a href="#first-consultation">The first consultation</a></li>
           <li><a href="#insurance">Legal expenses insurance</a></li>
           <li><a href="#statutory-fees">The statutory fees</a></li>
-          <li><a href="#values">Typical values</a></li>
+          <li><a href="#values">Typical values of the matter</a></li>
           <li><a href="#who-pays">Who pays in the end?</a></li>
           <li><a href="#examples">Worked examples</a></li>
           <li><a href="#kontakt">Contact</a></li>
@@ -141,7 +144,7 @@
 
     <div class="area-main">
 
-      <section id="billing" aria-labelledby="billing-h">
+      <section id="billing" data-m-teaser="By the hour or under the statutory fee scale (RVG)" aria-labelledby="billing-h">
         <h2 id="billing-h">How I bill</h2>
         <div class="prose">
           <p>There are two ways I can bill:</p>
@@ -152,25 +155,26 @@
         </ul>
         <div class="prose cost-more">
           <p>We discuss at the start which option is cheaper and easier to plan for you. You know in advance roughly what to expect. If a step would cost more than it can gain you, I will say so.</p>
-          <p><strong>For businesses:</strong> For contracts and out-of-court work I can agree a fixed price for a defined task, a cost cap, or a flat fee for ongoing work. We put this in a separate fee agreement, in writing or by email (section 3a RVG). Out of court, the agreed fee may also be lower than the statutory fees, provided it is reasonable in relation to the work, the responsibility and the liability risk (section 4(1) RVG). In court proceedings such an agreement is only possible if it does not fall below the statutory fees; the professional rules for lawyers require that (section 49b(1) BRAO).</p>
+          <p><strong>For businesses:</strong> For contracts and out-of-court work I can agree a fixed price for a defined task, a cost cap, or a flat fee for ongoing work. We put this in a separate fee agreement, in writing or by email (section&nbsp;3a RVG).</p>
+          <p>Out of court, the agreed fee may also be lower than the statutory fees, provided it is reasonable in relation to the work, the responsibility and the liability risk (section&nbsp;4(1) RVG). In court proceedings such an agreement is only possible if it does not fall below the statutory fees; the professional rules for lawyers require that (section&nbsp;49b(1) BRAO).</p>
         </div>
       </section>
 
-      <section id="first-consultation" aria-labelledby="first-consultation-h">
+      <section id="first-consultation" data-m-teaser="€225 incl. VAT, credited in the same matter" aria-labelledby="first-consultation-h">
         <h2 id="first-consultation-h">The first consultation</h2>
         <div class="prose">
           <p>The first consultation costs <strong>€225 incl. VAT</strong>. We go through your documents, and you find out what your case turns on and which routes are open. If you then instruct me in the same matter, I credit the amount in full.</p>
         </div>
       </section>
 
-      <section id="insurance" aria-labelledby="insurance-h">
+      <section id="insurance" data-m-teaser="The insurer pays statutory fees if your policy covers it" aria-labelledby="insurance-h">
         <h2 id="insurance-h">If you have legal expenses insurance</h2>
         <div class="prose">
           <p>Legal expenses insurance covers the statutory fees under the RVG, provided your policy covers the case. Anything above that, for example if we agree an hourly rate, you pay yourself. Your insurer can tell you whether it will pay and whether there is an excess. We discuss at the start which way of billing then makes sense.</p>
         </div>
       </section>
 
-      <section id="statutory-fees" aria-labelledby="statutory-fees-h">
+      <section id="statutory-fees" data-m-teaser="In three steps, starting from the value of the matter" aria-labelledby="statutory-fees-h">
         <h2 id="statutory-fees-h">How the statutory fees are calculated</h2>
         <div class="prose">
           <p>The calculation has three steps.</p>
@@ -202,7 +206,7 @@
         </div>
         <div class="fee-table-wrap">
           <table class="fee-table">
-            <caption>Extract from the fee table (full fee, Annex 2 to section 13 RVG)</caption>
+            <caption>Extract from the fee table (full fee, Annex 2 to section&nbsp;13 RVG)</caption>
             <thead>
               <tr><th scope="col">Value up to</th><th scope="col" class="num">Full fee</th></tr>
             </thead>
@@ -224,14 +228,14 @@
           </table>
         </div>
         <div class="prose cost-more">
-          <p><strong>Exception, disciplinary proceedings:</strong> there is no value of the matter here. The statute sets fee ranges with fixed minimum and maximum amounts (Part 6, Section 2 VV RVG). I tell you what that means for your case after the first consultation.</p>
+          <p><strong>Exception, disciplinary proceedings:</strong> there is no value of the matter here. The statute sets fee ranges with fixed minimum and maximum amounts (Part 6, Section&nbsp;2 VV RVG). I tell you what that means for your case after the first consultation.</p>
         </div>
       </section>
 
-      <section id="values" aria-labelledby="values-h">
-        <h2 id="values-h">Typical values</h2>
+      <section id="values" data-m-teaser="Unfair dismissal claim, warning, reference and more" aria-labelledby="values-h">
+        <h2 id="values-h">Typical values of the matter</h2>
         <ul class="services services-plain">
-          <li><p><strong>Unfair dismissal claim:</strong> at most three months’ gross salary (section 42(2) GKG). Any severance payment is not added.</p></li>
+          <li><p><strong>Unfair dismissal claim:</strong> at most three months’ gross salary (section&nbsp;42(2) GKG). Any severance payment is not added.</p></li>
           <li><p><strong>Written warning:</strong> usually one month’s gross salary; for several warnings in the same proceedings, at most three months’ salary in total.</p></li>
           <li><p><strong>Employment reference</strong> (issuing or correcting a full reference, including an interim reference): usually one month’s gross salary.</p></li>
           <li><p><strong>Unpaid invoice or other money claim:</strong> the amount claimed.</p></li>
@@ -241,15 +245,15 @@
         </div>
       </section>
 
-      <section id="who-pays" aria-labelledby="who-pays-h">
+      <section id="who-pays" data-m-teaser="Labour court, first instance: each side bears its own lawyer’s fees" aria-labelledby="who-pays-h">
         <h2 id="who-pays-h">Who pays in the end?</h2>
         <ul class="services services-plain">
-          <li><p><strong>Labour court, first instance:</strong> each side bears its own lawyer’s fees, even the side that wins (section 12a ArbGG). This applies to employers and employees alike.</p></li>
-          <li><p><strong>Civil court, for example over an unpaid invoice:</strong> the losing side usually pays the court fees and the other side’s statutory lawyer’s fees (section 91 ZPO). Higher agreed fees are not reimbursed.</p></li>
+          <li><p><strong>Labour court, first instance:</strong> each side bears its own lawyer’s fees, even the side that wins (section&nbsp;12a ArbGG). This applies to employers and employees alike.</p></li>
+          <li><p><strong>Civil court, for example over an unpaid invoice:</strong> the losing side usually pays the court fees and the other side’s statutory lawyer’s fees (section&nbsp;91 ZPO). Higher agreed fees are not reimbursed.</p></li>
         </ul>
       </section>
 
-      <section id="examples" aria-labelledby="examples-h">
+      <section id="examples" data-m-teaser="Such as a dismissal on a €4,000 monthly salary" aria-labelledby="examples-h">
         <h2 id="examples-h">Worked examples</h2>
         <div class="prose">
           <p class="fee-stand">As of 1 December 2026. Amounts net plus 19% VAT, excluding court fees. Calculated at the standard rates; in an individual case the rate may be higher or lower.</p>
@@ -306,7 +310,7 @@
                   </tbody>
                 </table>
               </div>
-              <p>At first instance before the labour court you bear these costs yourself, even if you win (section 12a ArbGG).</p>
+              <p>At first instance before the labour court you bear these costs yourself, even if you win (section&nbsp;12a ArbGG).</p>
             </div>
           </details>
           <details>

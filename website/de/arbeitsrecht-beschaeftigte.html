@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Kündigung, Abfindung, Aufhebungsvertrag in Berlin | 925law">
@@ -137,6 +139,7 @@
               <li><a href="/de/#rechtsgebiete" class="is-current" aria-current="page">Rechtsgebiete</a></li>
               <li><a href="/de/#situationen">Typische Situationen</a></li>
               <li><a href="/de/#ueber-mich">Über mich</a></li>
+              <li><a href="/de/#warum">Warum 925law</a></li>
               <li><a href="/de/#kosten">Ablauf &amp; Kosten</a></li>
               <li><a href="/de/ratgeber/">Ratgeber</a></li>
             </ul>
@@ -166,7 +169,7 @@
       <div class="hero-copy">
         <p class="kicker area-for">Kündigung · Abfindung · Aufhebungsvertrag</p>
         <h1 id="area-h">Arbeitsrecht für Beschäftigte und Führungskräfte</h1>
-        <p class="hero-lead">Die Kündigung oder der Aufhebungsvertrag liegt auf dem Tisch, die Personalabteilung wartet auf eine Antwort, und Sie wissen nicht, was Sie unterschreiben sollen. Ich vertrete Angestellte und Führungskräfte gegenüber ihrem Arbeitgeber und kümmere mich als Erstes um die Frist: Für die Kündigungsschutzklage bleiben drei Wochen ab Zugang. Dann prüfe ich, was der Arbeitgeber vor Gericht belegen müsste. Sie erfahren offen, wie ich Ihre Lage einschätze, und ich verhandle für Sie.</p>
+        <p class="hero-lead">Die Kündigung oder der Aufhebungsvertrag liegt auf dem Tisch, die Personalabteilung wartet auf eine Antwort, und Sie wissen nicht, was Sie unterschreiben sollen. Ich vertrete Angestellte und Führungskräfte gegenüber ihrem Arbeitgeber und kümmere mich als Erstes um die Frist: <strong class="m-strong">Für die Kündigungsschutzklage bleiben drei Wochen ab Zugang.</strong> Dann prüfe ich, was der Arbeitgeber vor Gericht belegen müsste. Sie erfahren offen, wie ich Ihre Lage einschätze, und ich verhandle für Sie.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#kontakt">Erstgespräch anfragen</a>
           <a class="btn btn-outline" href="tel:+493075003173"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8 9.4 6.6 7.7 9.1a14 14 0 0 0 7.2 7.2l2.5-1.7 3.8 2.8-1.4 3.4c-.3.7-1 1.1-1.8 1A18.5 18.5 0 0 1 2.2 6c-.1-.8.3-1.5 1-1.8Z"/></svg>030&nbsp;75003173 anrufen</a>
@@ -201,9 +204,9 @@
       </details>
     </aside>
 
-    <div class="area-main">
+    <div class="area-main" data-m-order="#erste-schritte, #leistungen">
 
-      <section id="leistungen" aria-labelledby="leistungen-h">
+      <section id="leistungen" data-m-teaser="Kündigung, Abfindung, Aufhebungsvertrag, Zeugnis" aria-labelledby="leistungen-h">
         <h2 id="leistungen-h">Was ich für Sie übernehme</h2>
         <div class="prose">
           <p>Ich habe selbst in einem Fintech-Unternehmen gearbeitet und kenne die Arbeitgeberseite aus der Beratung. Deshalb weiß ich, welche Risiken ein Arbeitgeber in einer Abfindungsverhandlung einpreist. Dazu gehört die Nachzahlung des Gehalts für die Zeit nach Ablauf der Kündigungsfrist, wenn die Kündigung vor Gericht scheitert (§&nbsp;615 BGB). Genau dort setze ich an.</p>
@@ -219,7 +222,7 @@
         </ul>
       </section>
 
-      <section id="erste-schritte" aria-labelledby="erste-schritte-h">
+      <section id="erste-schritte" data-m-teaser="Drei Wochen ab Zugang für die Klage; arbeitsuchend melden" aria-labelledby="erste-schritte-h">
         <h2 id="erste-schritte-h">Die ersten Schritte nach einer Kündigung</h2>
         <ol class="numbered">
           <li><strong>Notieren Sie, wann Sie die Kündigung erhalten haben.</strong> Ab diesem Tag laufen drei Wochen. Bis dahin muss die Kündigungsschutzklage beim Arbeitsgericht eingegangen sein (§&nbsp;4 KSchG). Verpassen Sie die Frist, gilt die Kündigung in aller Regel als wirksam, auch wenn sie es eigentlich nicht war.</li>
@@ -229,21 +232,21 @@
         </ol>
       </section>
 
-      <section id="abfindung" aria-labelledby="abfindung-h">
+      <section id="abfindung" data-m-teaser="Kein allgemeiner Anspruch; meist entsteht sie in einer Verhandlung" aria-labelledby="abfindung-h">
         <h2 id="abfindung-h">Abfindung: was Sie erwarten können</h2>
         <div class="prose">
           <p>Einen allgemeinen gesetzlichen Anspruch auf Abfindung gibt es nicht. Ein Anspruch kann sich aus einem Sozialplan, einem Tarifvertrag oder Ihrem Vertrag ergeben. Außerdem gibt es §&nbsp;1a KSchG: Kündigt der Arbeitgeber betriebsbedingt und weist er im Kündigungsschreiben darauf hin, dass Sie eine Abfindung erhalten, wenn Sie nicht klagen, beträgt sie einen halben Monatsverdienst je Beschäftigungsjahr. In den meisten Fällen entsteht eine Abfindung aber in einer Verhandlung. Wie hoch sie ausfällt, hängt davon ab, wie angreifbar die Kündigung ist und welches Prozessrisiko der Arbeitgeber trägt.</p>
         </div>
       </section>
 
-      <section id="aufhebungsvertrag" aria-labelledby="aufhebungsvertrag-h">
+      <section id="aufhebungsvertrag" data-m-teaser="Ohne wichtigen Grund in der Regel zwölf Wochen Sperrzeit" aria-labelledby="aufhebungsvertrag-h">
         <h2 id="aufhebungsvertrag-h">Aufhebungsvertrag und Arbeitslosengeld</h2>
         <div class="prose">
           <p>Wer einen Aufhebungsvertrag unterschreibt, löst das Beschäftigungsverhältnis selbst. Ohne wichtigen Grund verhängt die Agentur für Arbeit dann in der Regel eine Sperrzeit von zwölf Wochen (§&nbsp;159 SGB III). In dieser Zeit ruht das Arbeitslosengeld, und die Bezugsdauer verkürzt sich bei zwölf Wochen Sperrzeit um mindestens ein Viertel. Endet das Arbeitsverhältnis außerdem früher, als es bei einer ordentlichen Kündigung durch den Arbeitgeber geendet hätte, kann der Anspruch zusätzlich ruhen, wenn eine Abfindung gezahlt wird (§&nbsp;158 SGB III). Ob in Ihrem Fall ein wichtiger Grund vorliegt, hängt von den Umständen ab. Ich prüfe das vor der Unterschrift und achte auf Laufzeit und Formulierungen.</p>
         </div>
       </section>
 
-      <section id="fuehrungskraefte" aria-labelledby="fuehrungskraefte-h">
+      <section id="fuehrungskraefte" data-m-teaser="Geschäftsführer, leitende Angestellte, Abfindung" aria-labelledby="fuehrungskraefte-h">
         <h2 id="fuehrungskraefte-h">Für Führungskräfte</h2>
         <div class="prose">
           <p>Je höher die Position, desto wichtiger ist die Frage, für wen das Kündigungsschutzgesetz überhaupt gilt.</p>
@@ -251,11 +254,11 @@
         <ul class="services services-plain">
           <li><p><strong>Geschäftsführer und Vorstände</strong> als Organmitglieder sind vom allgemeinen Kündigungsschutz ausgenommen (§&nbsp;14 Abs.&nbsp;1 KSchG). Für sie zählt vor allem, was im Dienstvertrag steht.</p></li>
           <li><p><strong>Leitende Angestellte</strong> im Sinne von §&nbsp;14 Abs.&nbsp;2 KSchG sind nur Geschäftsführer, Betriebsleiter und ähnliche leitende Angestellte, die selbstständig einstellen oder entlassen dürfen. Für sie gilt der Kündigungsschutz grundsätzlich, der Arbeitgeber kann aber im Prozess beantragen, das Arbeitsverhältnis gegen Abfindung aufzulösen, ohne das begründen zu müssen. Das Gericht setzt dann eine Abfindung von bis zu zwölf Monatsverdiensten fest, bei älteren Beschäftigten mit langer Betriebszugehörigkeit bis zu fünfzehn oder achtzehn. Ein Titel wie „Head of“ oder „Director“ allein macht Sie noch nicht zum leitenden Angestellten in diesem Sinn.</p></li>
-          <li><p><strong>Geplante Änderung für hohe Einkommen (Entwurf, kein geltendes Recht):</strong> Die Bundesregierung hat am 18. November 2026 einen Gesetzentwurf beschlossen. Danach soll diese erleichterte Auflösung gegen Abfindung auch für Beschäftigte gelten, deren fest vereinbarte Jahresvergütung (ohne leistungsabhängige Boni) das 1,75-Fache der Beitragsbemessungsgrenze der Rentenversicherung übersteigt, unabhängig von Personalverantwortung. Der Entwurf muss noch das Gesetzgebungsverfahren in Bundestag und Bundesrat durchlaufen und kann sich dabei ändern. Nach dem Entwurf soll die Regel erst für Kündigungen gelten, die mit deutlichem zeitlichem Abstand nach dem Inkrafttreten zugehen. Wenn Sie in diese Gehaltsklasse fallen, besprechen wir, was das für Ihre Verhandlung bedeutet.</p></li>
+          <li><p><strong>Geplante Änderung für hohe Einkommen (Entwurf, kein geltendes Recht):</strong> Die Bundesregierung hat am 18. November 2026 einen Gesetzentwurf beschlossen. Danach soll diese erleichterte Auflösung gegen Abfindung auch für Beschäftigte gelten, deren fest vereinbarte Jahresvergütung (ohne leistungsabhängige Boni) das 1,75-Fache der Beitragsbemessungsgrenze der Rentenversicherung übersteigt, unabhängig von Personalverantwortung.</p><p>Der Entwurf muss noch das Gesetzgebungsverfahren in Bundestag und Bundesrat durchlaufen und kann sich dabei ändern. Nach dem Entwurf soll die Regel erst für Kündigungen gelten, die mit deutlichem zeitlichem Abstand nach dem Inkrafttreten zugehen. Wenn Sie in diese Gehaltsklasse fallen, besprechen wir, was das für Ihre Verhandlung bedeutet.</p></li>
         </ul>
       </section>
 
-      <section id="situationen" aria-labelledby="situationen-h">
+      <section id="situationen" data-m-teaser="Aufhebungsvertrag mit Frist, Kündigung, Zeugnis, Boni" aria-labelledby="situationen-h">
         <h2 id="situationen-h">Typische Situationen</h2>
         <ol class="cases">
           <li class="case"><p class="case-line">Sie werden zu einem Gespräch gebeten, und am Ende liegt ein Aufhebungsvertrag mit einer Frist bis morgen auf dem Tisch.</p></li>
@@ -266,7 +269,7 @@
         </ol>
       </section>
 
-      <section id="ablauf" aria-labelledby="ablauf-h">
+      <section id="ablauf" data-m-teaser="Anfrage, Erstgespräch, Einschätzung, Klage, Abschluss" aria-labelledby="ablauf-h">
         <h2 id="ablauf-h">So läuft es ab</h2>
         <ol class="steps steps-5">
           <li>
@@ -297,7 +300,7 @@
         </ol>
       </section>
 
-      <section id="kosten" aria-labelledby="kosten-h">
+      <section id="kosten" data-m-teaser="Erstgespräch 225&nbsp;€ inkl.&nbsp;USt., in derselben Sache voll angerechnet" aria-labelledby="kosten-h">
         <h2 id="kosten-h">Kosten</h2>
         <div class="prose">
           <p>Für die Vertretung im Streit gelten die Gebühren nach dem RVG; außergerichtlich können wir auch einen Kostendeckel vereinbaren. In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre eigenen Anwaltskosten, unabhängig vom Ausgang (§&nbsp;12a ArbGG). Sie zahlen also bei einer Niederlage nicht die Anwältin des Arbeitgebers, bekommen meine Kosten aber auch bei einem Erfolg nicht erstattet. Bevor ich weiterarbeite, sage ich Ihnen, womit Sie rechnen müssen. Haben Sie eine Rechtsschutzversicherung, besprechen wir zu Beginn, was das für die Kosten bedeutet. Die Versicherung zahlt die gesetzlichen Gebühren, soweit Ihr Vertrag den Fall abdeckt.</p>
@@ -316,7 +319,7 @@
         </div>
       </section>
 
-      <section id="fragen" aria-labelledby="fragen-h">
+      <section id="fragen" data-m-teaser="Klagefrist, Abfindung, Sperrzeit, Probezeit, Führungskräfte" aria-labelledby="fragen-h">
         <h2 id="fragen-h">Häufige Fragen</h2>
         <div class="faq">
           <details>

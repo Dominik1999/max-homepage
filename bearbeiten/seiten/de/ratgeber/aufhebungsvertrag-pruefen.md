@@ -29,7 +29,7 @@ Daneben bleibt die Anfechtung, wenn Sie durch arglistige Täuschung oder widerre
 
 Beides sind Notlösungen. Praktisch heißt das: Unterschreiben Sie nicht im ersten Gespräch. Bitten Sie um den Entwurf, nehmen Sie ihn mit und lassen Sie ihn prüfen. Ein seriöses Angebot hält das aus.
 
-## Die Form
+## Die Form des Vertrags
 
 Ein Aufhebungsvertrag bedarf der Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Beide Seiten müssen dieselbe Urkunde eigenhändig unterschreiben, oder jede Seite unterschreibt das für die andere bestimmte gleichlautende Exemplar (§ 126 Abs. 2 BGB). Eine Einigung per E-Mail beendet das Arbeitsverhältnis nicht.
 
@@ -81,7 +81,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 11. Innerhalb von drei Tagen arbeitsuchend melden, wenn das Ende näher als drei Monate liegt.
 12. Steuerfragen mit der Steuerberatung klären.
 
-## Wann Sie anwaltliche Hilfe holen sollten
+## Wann anwaltliche Hilfe sinnvoll ist
 
 Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über das Gebot fairen Verhandelns oder die Anfechtung, und beide sind schwer zu beweisen. Vor der Unterschrift ist dagegen noch alles verhandelbar.
 

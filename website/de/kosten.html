@@ -14,9 +14,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css?v=c074624e13">
-<link rel="stylesheet" href="/site.css?v=6ff0311a93">
-<script src="/script.js?v=b5648e3040" defer></script>
+<link rel="stylesheet" href="/site.css?v=7bdcdc27b7">
+<script src="/script.js?v=abd1429fbf" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="925law">
 <meta property="og:title" content="Anwaltskosten und Gebühren in Berlin | 925law">
@@ -81,6 +83,7 @@
               <li><a href="/de/#rechtsgebiete">Rechtsgebiete</a></li>
               <li><a href="/de/#situationen">Typische Situationen</a></li>
               <li><a href="/de/#ueber-mich">Über mich</a></li>
+              <li><a href="/de/#warum">Warum 925law</a></li>
               <li><a href="/de/#kosten" class="is-current" aria-current="page">Ablauf &amp; Kosten</a></li>
               <li><a href="/de/ratgeber/">Ratgeber</a></li>
             </ul>
@@ -114,7 +117,7 @@
           <a class="btn btn-primary" href="#kontakt">Erstgespräch anfragen</a>
         </div>
       </div>
-      <dl class="glance">
+      <dl class="glance" data-m-label="Erstgespräch, Abrechnung, Kosteneinschätzung">
         <div><dt>Erstgespräch</dt><dd>225&nbsp;€ inkl.&nbsp;USt., bei Beauftragung in derselben Sache voll angerechnet</dd></div>
         <div><dt>Abrechnung</dt><dd>nach Stundensatz oder nach den gesetzlichen Gebühren (RVG)</dd></div>
         <div><dt>Vorab</dt><dd>Kosteneinschätzung, bevor ich weiterarbeite</dd></div>
@@ -131,7 +134,7 @@
           <li><a href="#erstgespraech">Das Erstgespräch</a></li>
           <li><a href="#rechtsschutz">Mit Rechtsschutzversicherung</a></li>
           <li><a href="#gebuehren">Die gesetzlichen Gebühren</a></li>
-          <li><a href="#werte">Typische Werte</a></li>
+          <li><a href="#werte">Typische Gegenstandswerte</a></li>
           <li><a href="#wer-zahlt">Wer zahlt am Ende?</a></li>
           <li><a href="#beispiele">Beispielrechnungen</a></li>
           <li><a href="#kontakt">Kontakt</a></li>
@@ -141,7 +144,7 @@
 
     <div class="area-main">
 
-      <section id="abrechnung" aria-labelledby="abrechnung-h">
+      <section id="abrechnung" data-m-teaser="Nach Stundensatz oder nach den gesetzlichen Gebühren (RVG)" aria-labelledby="abrechnung-h">
         <h2 id="abrechnung-h">Wie ich abrechne</h2>
         <div class="prose">
           <p>Es gibt zwei Wege, meine Arbeit abzurechnen:</p>
@@ -152,25 +155,26 @@
         </ul>
         <div class="prose cost-more">
           <p>Welcher Weg für Sie günstiger und planbarer ist, besprechen wir am Anfang. Sie erfahren vorab, womit Sie voraussichtlich rechnen müssen. Kostet ein Schritt mehr, als er Ihnen bringen kann, sage ich Ihnen das.</p>
-          <p><strong>Für Unternehmen:</strong> Für Verträge und außergerichtliche Vertretung vereinbare ich auf Wunsch einen Festpreis, einen Kostendeckel oder eine Pauschale (Retainer). Das halten wir in einer eigenen Vergütungsvereinbarung fest, schriftlich oder per E-Mail (§&nbsp;3a RVG). Außergerichtlich darf die vereinbarte Vergütung auch unter den gesetzlichen Gebühren liegen, wenn sie in einem angemessenen Verhältnis zu Leistung, Verantwortung und Haftungsrisiko steht (§&nbsp;4 Abs.&nbsp;1 RVG). Vor Gericht ist eine solche Vereinbarung nur möglich, wenn sie die gesetzlichen Gebühren nicht unterschreitet; das schreibt das anwaltliche Berufsrecht vor (§&nbsp;49b Abs.&nbsp;1 BRAO).</p>
+          <p><strong>Für Unternehmen:</strong> Für Verträge und außergerichtliche Vertretung vereinbare ich auf Wunsch einen Festpreis, einen Kostendeckel oder eine Pauschale (Retainer). Das halten wir in einer eigenen Vergütungsvereinbarung fest, schriftlich oder per E-Mail (§&nbsp;3a RVG).</p>
+          <p>Außergerichtlich darf die vereinbarte Vergütung auch unter den gesetzlichen Gebühren liegen, wenn sie in einem angemessenen Verhältnis zu Leistung, Verantwortung und Haftungsrisiko steht (§&nbsp;4 Abs.&nbsp;1 RVG). Vor Gericht ist eine solche Vereinbarung nur möglich, wenn sie die gesetzlichen Gebühren nicht unterschreitet; das schreibt das anwaltliche Berufsrecht vor (§&nbsp;49b Abs.&nbsp;1 BRAO).</p>
         </div>
       </section>
 
-      <section id="erstgespraech" aria-labelledby="erstgespraech-h">
+      <section id="erstgespraech" data-m-teaser="225&nbsp;€ inkl.&nbsp;USt., in derselben Sache voll angerechnet" aria-labelledby="erstgespraech-h">
         <h2 id="erstgespraech-h">Das Erstgespräch</h2>
         <div class="prose">
           <p>Das Erstgespräch kostet <strong>225&nbsp;€ inkl. USt</strong>. Wir gehen Ihre Unterlagen durch, und Sie erfahren, worauf es ankommt und welche Wege es gibt. Beauftragen Sie mich danach in derselben Sache, rechne ich den Betrag voll an.</p>
         </div>
       </section>
 
-      <section id="rechtsschutz" aria-labelledby="rechtsschutz-h">
+      <section id="rechtsschutz" data-m-teaser="Versicherung zahlt die gesetzlichen Gebühren, soweit gedeckt" aria-labelledby="rechtsschutz-h">
         <h2 id="rechtsschutz-h">Mit Rechtsschutzversicherung</h2>
         <div class="prose">
           <p>Eine Rechtsschutzversicherung übernimmt die gesetzlichen Gebühren nach dem RVG, soweit Ihr Vertrag den Fall abdeckt. Was darüber hinausgeht, etwa bei einer Abrechnung nach Stundensatz, zahlen Sie selbst. Ob Ihre Versicherung zahlt und ob eine Selbstbeteiligung gilt, erfahren Sie bei Ihrer Versicherung. Welche Abrechnung dann sinnvoll ist, besprechen wir zu Beginn.</p>
         </div>
       </section>
 
-      <section id="gebuehren" aria-labelledby="gebuehren-h">
+      <section id="gebuehren" data-m-teaser="In drei Schritten, ausgehend vom Wert der Sache" aria-labelledby="gebuehren-h">
         <h2 id="gebuehren-h">So werden die gesetzlichen Gebühren berechnet</h2>
         <div class="prose">
           <p>Die Berechnung hat drei Schritte.</p>
@@ -197,7 +201,7 @@
         </div>
         <div class="prose cost-more">
           <p>Außergerichtlich ist 1,3 der Regelsatz; mehr ist nur bei umfangreichen oder schwierigen Sachen möglich.</p>
-          <p>Dazu kommen eine Pauschale für Post und Telefon (20 % der Gebühren, höchstens 20&nbsp;€ je Angelegenheit, Nr.&nbsp;7002 VV RVG) und die Umsatzsteuer von 19 % (Nr.&nbsp;7008 VV RVG).</p>
+          <p>Dazu kommen eine Pauschale für Post und Telefon (20&nbsp;% der Gebühren, höchstens 20&nbsp;€ je Angelegenheit, Nr.&nbsp;7002 VV RVG) und die Umsatzsteuer von 19&nbsp;% (Nr.&nbsp;7008 VV RVG).</p>
           <p>Habe ich Sie zuerst außergerichtlich vertreten und kommt es danach doch zur Klage, zahlen Sie die außergerichtliche Gebühr nicht doppelt: Die Hälfte davon, höchstens ein Satz von 0,75, wird auf die gerichtliche Verfahrensgebühr angerechnet (Vorbemerkung 3 Abs.&nbsp;4 VV RVG).</p>
         </div>
         <div class="fee-table-wrap">
@@ -228,10 +232,10 @@
         </div>
       </section>
 
-      <section id="werte" aria-labelledby="werte-h">
-        <h2 id="werte-h">Typische Werte</h2>
+      <section id="werte" data-m-teaser="Kündigungsschutzklage, Abmahnung, Zeugnis und mehr" aria-labelledby="werte-h">
+        <h2 id="werte-h">Typische Gegenstandswerte</h2>
         <ul class="services services-plain">
-          <li><p><strong>Kündigungsschutzklage:</strong> höchstens das Bruttogehalt für drei Monate (§&nbsp;42 Abs.&nbsp;2 GKG). Eine Abfindung wird nicht hinzugerechnet.</p></li>
+          <li><p><strong>Kündigungsschutzklage:</strong> höchstens das Bruttogehalt für drei Monate (§&nbsp;42 Abs.&nbsp;2&nbsp;GKG). Eine Abfindung wird nicht hinzugerechnet.</p></li>
           <li><p><strong>Abmahnung:</strong> in der Regel ein Bruttomonatsgehalt, bei mehreren Abmahnungen im selben Verfahren höchstens drei.</p></li>
           <li><p><strong>Arbeitszeugnis</strong> (qualifiziertes Zeugnis erteilen oder berichtigen, auch Zwischenzeugnis): in der Regel ein Bruttomonatsgehalt.</p></li>
           <li><p><strong>Offene Rechnung oder andere Geldforderung:</strong> der geforderte Betrag.</p></li>
@@ -241,7 +245,7 @@
         </div>
       </section>
 
-      <section id="wer-zahlt" aria-labelledby="wer-zahlt-h">
+      <section id="wer-zahlt" data-m-teaser="Arbeitsgericht, 1. Instanz: Jede Seite zahlt ihren Anwalt" aria-labelledby="wer-zahlt-h">
         <h2 id="wer-zahlt-h">Wer zahlt am Ende?</h2>
         <ul class="services services-plain">
           <li><p><strong>Arbeitsgericht, erste Instanz:</strong> Jede Seite trägt ihre Anwaltskosten selbst, auch wer gewinnt (§&nbsp;12a ArbGG). Das gilt für Arbeitgeber und Beschäftigte gleichermaßen.</p></li>
@@ -249,10 +253,10 @@
         </ul>
       </section>
 
-      <section id="beispiele" aria-labelledby="beispiele-h">
+      <section id="beispiele" data-m-teaser="Etwa eine Kündigung bei 4.000&nbsp;€ Monatsgehalt" aria-labelledby="beispiele-h">
         <h2 id="beispiele-h">Beispielrechnungen</h2>
         <div class="prose">
-          <p class="fee-stand">Stand 01.12.2026. Beträge netto zzgl. 19 % USt, ohne Gerichtskosten. Gerechnet mit den Regelsätzen; im Einzelfall kann der Satz höher oder niedriger sein.</p>
+          <p class="fee-stand">Stand 01.12.2026. Beträge netto zzgl. 19&nbsp;% USt, ohne Gerichtskosten. Gerechnet mit den Regelsätzen; im Einzelfall kann der Satz höher oder niedriger sein.</p>
         </div>
         <div class="faq fee-examples">
           <details>
@@ -268,7 +272,7 @@
                     <tr><th scope="row">Einigungsgebühr 1,5 × 707,00&nbsp;€</th><td class="num">1.060,50&nbsp;€</td></tr>
                     <tr><th scope="row">Pauschale Post und Telefon</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto</th><td class="num">1.999,60&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">379,92&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">379,92&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Summe brutto</th><td class="num">2.379,52&nbsp;€</td></tr>
                   </tbody>
                 </table>
@@ -283,7 +287,7 @@
                     <tr><th scope="row">Einigungsgebühr 1,0 × 707,00&nbsp;€</th><td class="num">707,00&nbsp;€</td></tr>
                     <tr><th scope="row">Pauschale Post und Telefon</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto</th><td class="num">2.494,50&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">473,96&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">473,96&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Summe brutto</th><td class="num">2.968,46&nbsp;€</td></tr>
                   </tbody>
                 </table>
@@ -301,7 +305,7 @@
                     <tr><th scope="row">Gericht: Einigungsgebühr 1,0</th><td class="num">707,00&nbsp;€</td></tr>
                     <tr><th scope="row">Gericht: Pauschale</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto</th><td class="num">2.974,05&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">565,07&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">565,07&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Summe brutto</th><td class="num">3.539,12&nbsp;€</td></tr>
                   </tbody>
                 </table>
@@ -321,7 +325,7 @@
                     <tr><th scope="row">Geschäftsgebühr 1,3 × 354,50&nbsp;€</th><td class="num">460,85&nbsp;€</td></tr>
                     <tr><th scope="row">Pauschale Post und Telefon</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto</th><td class="num">480,85&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">91,36&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">91,36&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Summe brutto</th><td class="num">572,21&nbsp;€</td></tr>
                   </tbody>
                 </table>
@@ -337,7 +341,7 @@
                     <tr><th scope="row">Pauschale Post und Telefon</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto (Gerichtsverfahren)</th><td class="num">675,82&nbsp;€</td></tr>
                     <tr><th scope="row">Gesamt mit a) netto</th><td class="num">1.156,67&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">219,77&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">219,77&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Gesamt brutto</th><td class="num">1.376,44&nbsp;€</td></tr>
                   </tbody>
                 </table>
@@ -356,7 +360,7 @@
                     <tr><th scope="row">Geschäftsgebühr 1,3 × 295,00&nbsp;€</th><td class="num">383,50&nbsp;€</td></tr>
                     <tr><th scope="row">Pauschale Post und Telefon</th><td class="num">20,00&nbsp;€</td></tr>
                     <tr><th scope="row">Summe netto</th><td class="num">403,50&nbsp;€</td></tr>
-                    <tr><th scope="row">zzgl. 19 % USt</th><td class="num">76,67&nbsp;€</td></tr>
+                    <tr><th scope="row">zzgl. 19&nbsp;% USt</th><td class="num">76,67&nbsp;€</td></tr>
                     <tr class="sum"><th scope="row">Summe brutto</th><td class="num">480,17&nbsp;€</td></tr>
                   </tbody>
                 </table>

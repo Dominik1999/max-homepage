@@ -77,10 +77,13 @@ def fail(msg):
 
 
 def nb(text):
-    """Geschützte Leerzeichen nach §/§§, Abs., Art., S., Nr. und vor € – nur im Text, nie in Tags."""
+    """Geschützte Leerzeichen nach §/§§, Abs., Art., S., Nr., lit., englisch „section“ vor der Zahl,
+    vor € und zwischen Zahl und % – nur im Text, nie in Tags."""
     def fix(t):
         t = re.sub(r"(§§?) ", r"\1&nbsp;", t)
-        t = re.sub(r"\b(Abs\.|Art\.|S\.|Nr\.) ", r"\1&nbsp;", t)
+        t = re.sub(r"\b(Abs\.|Art\.|S\.|Nr\.|lit\.) ", r"\1&nbsp;", t)
+        t = re.sub(r"\b([Ss]ections?) (?=\d)", r"\1&nbsp;", t)
+        t = re.sub(r"(\d) %", r"\1&nbsp;%", t)
         return t.replace(" €", "&nbsp;€")
     parts = re.split(r"(<[^>]+>)", text)
     return "".join(p if p.startswith("<") else fix(p) for p in parts)
@@ -89,7 +92,7 @@ def nb(text):
 def plain(fragment):
     """HTML-Fragment -> reiner Text (für strukturierte Daten und Prüfungen)."""
     t = re.sub(r"<[^>]+>", " ", fragment)
-    t = html.unescape(t).replace(" ", " ")
+    t = html.unescape(t).replace(" ", " ").replace("\u00ad", "")
     t = " ".join(t.split())
     return re.sub(r" ([.,;:!?)])", r"\1", t).replace("( ", "(")
 
@@ -234,14 +237,20 @@ def render_article(meta, text, lang, url):
 
     ids, toc, secs = set(), "", ""
     for title, items in sections:
+        # „## Titel {m: Vorschau}“: Vorschauzeile für die mobile Akkordeonzeile (data-m-teaser)
+        teaser = ""
+        tm = re.fullmatch(r"(.*?)\s*\{m:\s*(.+?)\}\s*", title)
+        if tm:
+            title = tm.group(1)
+            teaser = ' data-m-teaser="%s"' % html.escape(tm.group(2).replace(" €", "\u00a0€"), quote=True)
         sid = slugify(re.sub(r"^\d+\.\s*", "", title)) or "abschnitt"
         while sid in ids:
             sid += "-2"
         ids.add(sid)
         toc += '          <li><a href="#%s">%s</a></li>\n' % (sid, md_inline(re.sub(r"^\d+\.\s*", "", title)))
-        secs += ('      <section id="%s" aria-labelledby="%s-h">\n        <h2 id="%s-h">%s</h2>\n'
+        secs += ('      <section id="%s" aria-labelledby="%s-h"%s>\n        <h2 id="%s-h">%s</h2>\n'
                  '        <div class="prose">\n%s        </div>\n      </section>\n\n'
-                 % (sid, sid, sid, md_inline(title), body(items)))
+                 % (sid, sid, teaser, sid, md_inline(title), body(items)))
     toc += '          <li><a href="#kontakt">%s</a></li>\n' % R["toc_contact"]
     guides = home_of(lang) + ("ratgeber/" if lang == "de" else "guides/")
     kicker = R["guides_kicker"] + (" · " + meta["rubrik"] if meta.get("rubrik") else "")
@@ -564,6 +573,8 @@ def head(page, ld):
 {alt}<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/ibmplexsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/site.css">
 <script src="/script.js" defer></script>
@@ -659,6 +670,8 @@ def render(page):
         body = page["source"].rstrip("\n") + "\n"
     if page["kind"] != "legal":
         body = nb(toc_details(body))
+    else:
+        body = nb(body)
     if page["is_home"]:
         ld.append(jsonld_attorney(page))
     faq = jsonld_faq(body)

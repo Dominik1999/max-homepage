@@ -29,11 +29,11 @@ Separately, you can rescind the agreement if you were induced to sign it by frau
 
 Both are emergency exits. In practice this means: don't sign at the first meeting. Ask for the draft, take it away and have it checked. A serious offer can withstand that.
 
-## Form
+## Form of the agreement
 
 A termination agreement requires written form; electronic form is excluded (section 623 BGB). Both sides must sign the same document by hand, or each side signs the identical copy intended for the other (section 126(2) BGB). An agreement by email does not end the employment.
 
-## Suspension and unemployment benefit
+## Benefit suspension (_Sperrzeit_)
 
 If you end your employment yourself, for example through a termination agreement, and become unemployed as a result, you will as a rule be given a twelve-week suspension period (_Sperrzeit_) unless you have good cause (section 159(1) sentence 2 no. 1 and (3) SGB III). During that time no unemployment benefit is paid. In addition, your entitlement period is shortened, by at least a quarter in the case of a twelve-week suspension (section 148(1) no. 4 SGB III).
 

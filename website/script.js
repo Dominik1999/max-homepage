@@ -8,6 +8,14 @@
   // Bewegung reduzieren: dann Endzustände sofort setzen
   var still = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   var calm = function () { return !!(still && still.matches); };
+  // Mobil-Darstellung (Akkordeon): schmale Bildschirme und Telefone im Querformat.
+  // Dieselbe Bedingung steht in site.css (@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px)).
+  var small = window.matchMedia ? window.matchMedia('(max-width: 767px), (pointer: coarse) and (max-height: 500px)') : null;
+  var isSmall = function () { return !!(small && small.matches); };
+  var onSmall = function (fn) {
+    if (!small) return;
+    if (small.addEventListener) small.addEventListener('change', fn); else if (small.addListener) small.addListener(fn);
+  };
   // Element kurz in den Startzustand setzen und dann per Übergang einblenden (nur Klassen, CSP-tauglich)
   function reveal(el) {
     if (!el || calm()) return;
@@ -22,7 +30,12 @@
   var menu = document.querySelector('.menu');
   if (menu) {
     menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
-    document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    // Klick in die abgedunkelte Fläche schließt nur das Menü (löst darunter nichts aus)
+    document.addEventListener('click', function (e) {
+      if (!menu.open || menu.contains(e.target)) return;
+      menu.open = false;
+      if (!e.target.closest('.masthead')) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
     });
@@ -54,12 +67,22 @@
 
   // Rücksprung ohne JavaScript-Versand: kontakt.php leitet auf ?sent=1 bzw. ?error=… weiter
   try {
+    // Fokus und Position erst nach dem Laden setzen (der Browser setzt sonst den Fokus des Sprungziels darüber)
+    var focusLater = function (el, block) {
+      el.setAttribute('tabindex', '-1');
+      window.addEventListener('load', function () {
+        try { el.focus({ preventScroll: true }); } catch (e) { el.focus(); }
+        el.scrollIntoView({ block: block, behavior: 'instant' });
+      }, { once: true });
+    };
     if (/[?&]sent=1/.test(location.search)) {
       showThanks();
       history.replaceState(null, '', location.pathname + '#kontakt');
+      if (thanks) focusLater(thanks, 'nearest');
     } else if (/[?&]error=/.test(location.search)) {
       showError();
-      history.replaceState(null, '', location.pathname + '#kontakt');
+      history.replaceState(null, '', location.pathname + '#form-status');
+      if (status) focusLater(status, 'center');
     }
   } catch (e) { /* ältere Browser: Seite bleibt, wie sie ist */ }
 
@@ -167,19 +190,18 @@
     Object.keys(byId).forEach(function (id) { var sec = document.getElementById(id); if (sec) nio.observe(sec); });
   }
 
-  // ---- Aufklappbare Blöcke (.m-collapse): mobil zu, ab 768px offen und nicht zuklappbar.
+  // ---- Aufklappbare Blöcke (.m-collapse): in der Mobil-Darstellung zu, sonst offen und nicht zuklappbar.
   //      data-mobile-open: auch mobil offen (z. B. die Kündigungsfrist).
-  var wide = window.matchMedia ? window.matchMedia('(min-width: 768px)') : null;
   var mcs = document.querySelectorAll('details.m-collapse');
   var syncMc = function () {
     mcs.forEach(function (d) {
       var sum = d.querySelector('summary');
-      if (wide && wide.matches) { d.open = true; sum.setAttribute('tabindex', '-1'); }
+      if (!isSmall()) { d.open = true; sum.setAttribute('tabindex', '-1'); }
       else { d.open = d.hasAttribute('data-mobile-open'); sum.removeAttribute('tabindex'); }
     });
   };
   mcs.forEach(function (d) {
-    d.querySelector('summary').addEventListener('click', function (e) { if (wide && wide.matches) e.preventDefault(); });
+    d.querySelector('summary').addEventListener('click', function (e) { if (!isSmall()) e.preventDefault(); });
   });
 
   // ---- Inhaltsverzeichnis der Unterseiten (details.toc-box): mobil zu und aufklappbar,
@@ -200,13 +222,13 @@
   syncToc();
   if (tocWide && tocWide.addEventListener) tocWide.addEventListener('change', syncToc);
 
-  // ---- Typische Situationen: Überschriften je Zeile (2 Spalten) auf gleiche Höhe bringen
-  // (gilt auch für die zwei Spalten in "Warum 925law")
-  var headGroups = [document.querySelectorAll('.reasons h3')];  // Situationen: Höhe je Karte (keine Leerzeile unter einzeiligen Titeln)
+  // ---- Warum 925law: Überschriften je Zeile (2 Spalten) auf gleiche Höhe bringen
+  var cols = window.matchMedia ? window.matchMedia('(min-width: 768px)') : null;
+  var headGroups = [document.querySelectorAll('.reasons h3')];
   var equalise = function () {
     headGroups.forEach(function (heads) {
       heads.forEach(function (h) { h.style.minHeight = ''; });
-      if (!(wide && wide.matches)) return;
+      if (!(cols && cols.matches) || isSmall()) return;
       for (var i = 0; i < heads.length; i += 2) {
         var a = heads[i], b = heads[i + 1];
         if (!b) break;
@@ -215,28 +237,47 @@
       }
     });
   };
-
-  var onChange = function () { syncMc(); equalise(); };
-  onChange();
-  if (wide && wide.addEventListener) wide.addEventListener('change', onChange);
   var rt;
   window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(equalise, 120); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalise);
 
-  // ---- Mobil (bis 767px): ruhigere Seiten durch Aufklappen, ohne Inhalt zu entfernen.
-  //      Das Script setzt nur Klassen und Buttons; versteckt wird ausschließlich per CSS in
-  //      @media (max-width: 767px). Ab 768px (und ohne JavaScript) sieht alles aus wie bisher.
+  // ---- Mobil: ruhigere Seiten durch Aufklappen, ohne Inhalt zu entfernen.
+  //      Das Script setzt nur Klassen, Buttons und hidden="until-found"; versteckt wird per CSS
+  //      (Mobil-Block in site.css, nur für den Bildschirm). Ohne JavaScript, am Desktop und im Druck ist alles offen.
   var EN = /^en/i.test(document.documentElement.lang || '');
-  var T = EN ? { firm: 'Languages, admission, address', glance: 'At a glance' }
-             : { firm: 'Sprachen, Zulassung, Adresse', glance: 'Auf einen Blick' };
-  var small = window.matchMedia ? window.matchMedia('(max-width: 767px)') : null;
+  var T = EN ? { firm: 'Languages, admission, address', glance: 'Languages, admission, who it’s for' }
+             : { firm: 'Sprachen, Zulassung, Adresse', glance: 'Sprachen, Zulassung, für wen' };
+  var FIND = 'onbeforematch' in document.documentElement;   // Suche auf der Seite findet zugeklappten Text
   var uid = 0;
   var idOf = function (el) { if (!el.id) el.id = 'mf-' + (++uid); return el.id; };
   var groups = [];
 
+  // Mobile Reihenfolge (data-m-order="#a, #b" am Elternelement): nur in der Mobil-Darstellung,
+  // die Kinder werden wirklich umgehängt (Lese- und Tab-Reihenfolge = sichtbare Reihenfolge).
+  var orders = [];
+  document.querySelectorAll('[data-m-order]').forEach(function (box) {
+    var items = box.getAttribute('data-m-order').split(',').map(function (s) {
+      try { return box.querySelector(':scope > ' + s.trim()); } catch (e) { return null; }
+    }).filter(Boolean);
+    var orig = Array.prototype.slice.call(box.children);
+    var slots = items.map(function (el) { return orig.indexOf(el); }).sort(function (a, b) { return a - b; });
+    var mob = orig.slice();
+    slots.forEach(function (pos, i) { mob[pos] = items[i]; });
+    orders.push({ box: box, orig: orig, mob: mob, on: false });
+  });
+  var syncOrder = function () {
+    var on = isSmall();
+    orders.forEach(function (o) {
+      if (o.on === on) return;
+      o.on = on;
+      (on ? o.mob : o.orig).forEach(function (el) { o.box.appendChild(el); });
+    });
+  };
+  syncOrder();
+
   // Gruppe: root (bekommt is-folded), bodies (bekommen is-hidden), Button (aria-expanded)
   function Group(root, bodies, btn) {
-    this.root = root; this.bodies = bodies; this.btn = btn; this.open = false;
+    this.root = root; this.bodies = bodies; this.btn = btn; this.open = false; this.acc = false;
     root.classList.add('m-fold', 'is-folded');
     bodies.forEach(function (b) { b.classList.add('m-fold-body', 'is-hidden'); b.mfGroup = this; }, this);
     root.mfGroup = this;
@@ -245,7 +286,12 @@
   Group.prototype.set = function (open) {
     this.open = open;
     this.root.classList.toggle('is-folded', !open);
-    this.bodies.forEach(function (b) { b.classList.toggle('is-hidden', !open); });
+    var until = this.acc && !open && FIND && isSmall();
+    this.bodies.forEach(function (b) {
+      b.classList.toggle('is-hidden', !open);
+      if (until) b.setAttribute('hidden', 'until-found');
+      else if (b.getAttribute('hidden') === 'until-found') b.removeAttribute('hidden');
+    });
     if (this.btn) this.btn.setAttribute('aria-expanded', String(open));
   };
   function moreBtn(label, controls) {
@@ -273,14 +319,15 @@
     fold(cert, [cert.querySelector('.cert-lines'), cert.querySelector('.cert-head')],
       T.firm, function (b) { b.classList.add('m-more-cert'); person.after(b); });
   }
-  // Unterseiten: "Auf einen Blick" im Kopf aufklappbar
+  // Unterseiten: Angaben im Kopf aufklappbar (Beschriftung je Seite über data-m-label möglich)
   var glance = document.querySelector('.area-hero .glance');
-  if (glance) fold(glance.parentNode, [glance], T.glance, function (b) { b.classList.add('m-more-glance'); glance.before(b); });
+  if (glance) fold(glance.parentNode, [glance], glance.getAttribute('data-m-label') || T.glance,
+    function (b) { b.classList.add('m-more-glance'); glance.before(b); });
 
   // ---- Mobil: alle Abschnitte nach dem Kopfbereich als Akkordeon, immer nur einer offen.
-  //      Startseite und Ratgeber-Übersicht: section.sec (ohne Kontakt), Kopfzeile = Abschnittsetikett, Vorschau = H2.
+  //      Startseite und Ratgeber-Übersicht: section.sec (ohne Kontakt), Kopfzeile = Abschnittsetikett.
   //      Unterseiten, Kosten, Artikel: .area-main > section, Kopfzeile = H2.
-  //      Ohne JavaScript und ab 768px: alles offen wie bisher.
+  //      Vorschau (zugeklappt): Text aus data-m-teaser am Abschnitt, sonst H2 bzw. Einleitung.
   var accs = [];
   function collect(node, keep, out) {
     Array.prototype.forEach.call(node.children, function (c) {
@@ -289,12 +336,23 @@
       else out.push(c);
     });
   }
+  function teaserFor(sec, after) {
+    var t = sec.getAttribute('data-m-teaser');
+    if (!t || !after) return null;
+    var p = document.createElement('p');
+    p.className = 'm-teaser-x';
+    p.setAttribute('aria-hidden', 'true');   // Screenreader hören die Vorschau über aria-describedby am Button
+    p.textContent = t;
+    after.after(p);
+    return p;
+  }
   function addAcc(sec, head, teaser) {
     if (!head) return;
     var keep = [head]; if (teaser) keep.push(teaser);
     var bodies = []; collect(sec, keep, bodies);
     if (!bodies.length) return;
     var g = new Group(sec, bodies, null);
+    g.acc = true;
     g.head = head; g.teaser = teaser;
     sec.classList.add('m-acc');
     head.classList.add('m-acc-head');
@@ -304,25 +362,40 @@
   document.querySelectorAll('main section.sec:not(.contact)').forEach(function (sec) {
     var label = sec.querySelector('.sec-label');
     var h2 = sec.querySelector('h2');
-    if (label && label !== h2) addAcc(sec, label, h2);
-    else addAcc(sec, h2, sec.querySelector('.lead'));
+    if (label && label !== h2) addAcc(sec, label, teaserFor(sec, label) || h2);
+    else addAcc(sec, h2, teaserFor(sec, h2) || sec.querySelector('.lead'));
   });
   document.querySelectorAll('.area-main > section').forEach(function (sec) {
-    addAcc(sec, sec.querySelector(':scope > h2'), null);
+    var h2 = sec.querySelector(':scope > h2');
+    addAcc(sec, h2, teaserFor(sec, h2));
   });
+  groups.forEach(function (g) { g.set(false); });
   if (accs.length) document.documentElement.classList.add('m-acc-on');
 
-  // Öffnen schließt die anderen; danach Kopfzeile unter die feste Kopfleiste scrollen
+  // Öffnen schließt die anderen. Die angetippte Zeile bleibt zuerst unter dem Finger stehen
+  // (kein Sprung, wenn darüber eine lange Zeile zuklappt), dann kurzer Weg unter die Kopfleiste.
+  // Lag der Fokus in einer Zeile, die dabei zuklappt, geht er auf den Button der neuen Zeile.
   var openAcc = function (g, scroll) {
-    accs.forEach(function (o) { if (o !== g && o.open) o.set(false); });
+    var a = document.activeElement, lost = false;
+    var before = g.head.getBoundingClientRect().top;
+    accs.forEach(function (o) {
+      if (o !== g && o.open) {
+        if (a && o.bodies.some(function (b) { return b.contains(a); })) lost = true;
+        o.set(false);
+      }
+    });
     g.set(true);
-    if (scroll && small && small.matches) {
-      g.head.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' });
+    if (isSmall()) g.bodies.forEach(reveal);
+    if (lost && g.btn) { try { g.btn.focus({ preventScroll: true }); } catch (e) { g.btn.focus(); } }
+    if (scroll && isSmall()) {
+      var shift = g.head.getBoundingClientRect().top - before;
+      if (Math.abs(shift) > 1) window.scrollBy({ top: shift, behavior: 'instant' });
+      g.head.scrollIntoView({ block: 'start', behavior: calm() ? 'instant' : 'smooth' });
     }
   };
   // Kopfzeile nur mobil in einen Button verpacken (Desktop: normale Überschrift bzw. Etikett)
   var syncAcc = function () {
-    var on = !!(small && small.matches);
+    var on = isSmall();
     accs.forEach(function (g) {
       var btn = g.head.querySelector(':scope > .m-acc-btn');
       if (on && !btn) {
@@ -333,6 +406,7 @@
         btn.appendChild(txt);
         g.head.appendChild(btn);
         btn.setAttribute('aria-controls', g.bodies.map(idOf).join(' '));
+        if (g.teaser) btn.setAttribute('aria-describedby', idOf(g.teaser));
         btn.addEventListener('click', function () { if (g.open) g.set(false); else openAcc(g, true); });
         g.btn = btn;
         btn.setAttribute('aria-expanded', String(g.open));
@@ -345,36 +419,72 @@
     });
   };
   syncAcc();
-  if (small && small.addEventListener) small.addEventListener('change', syncAcc);
+  syncMc();
+  equalise();
+  onSmall(function () {
+    syncOrder(); syncAcc(); syncMc(); equalise();
+    groups.forEach(function (g) { g.set(g.open); });   // hidden="until-found" nur in der Mobil-Darstellung
+  });
   // Vorschau (zugeklappt) ist ebenfalls antippbar; für Tastatur und Screenreader genügt der Button
   accs.forEach(function (g) {
     if (g.teaser) g.teaser.addEventListener('click', function () {
-      if (!g.open && small && small.matches) openAcc(g, true);
+      if (!g.open && isSmall()) openAcc(g, true);
     });
   });
 
-  // Sprungziele (Menü, #kontakt, #faustregeln, Adresse mit #…): Bereich öffnen, andere schließen
+  // Sprungziele (Menü, #kontakt, #faustregeln, Adresse mit #…, Suche auf der Seite): Bereich öffnen, andere schließen
   var openFor = function (el) {
+    var changed = false;
     for (var n = el; n && n !== document.body; n = n.parentElement) {
       if (n.mfGroup && !n.mfGroup.open) {
         if (accs.indexOf(n.mfGroup) >= 0) openAcc(n.mfGroup, false);
         else if (n.classList.contains('m-fold-body')) n.mfGroup.set(true);
+        changed = true;
       }
     }
+    return changed;
   };
+  var hashTarget = function () {
+    var id = '';
+    try { id = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { return null; }
+    return id ? document.getElementById(id) : null;
+  };
+  // Ohne Verhalten 'instant' scrollt der Browser wegen scroll-behavior: smooth weich und
+  // konkurriert mit seinem eigenen Sprung zum Anker (Zurück/Vor, Laden mit #…).
   var openHash = function (jump) {
-    var id = decodeURIComponent((location.hash || '').slice(1));
-    var el = id && document.getElementById(id);
+    var el = hashTarget();
     if (!el) return;
-    openFor(el);
-    if (jump && small && small.matches) el.scrollIntoView({ block: 'start' });
+    var changed = openFor(el);
+    if ((jump || changed) && isSmall()) el.scrollIntoView({ block: 'start', behavior: 'instant' });
   };
   openHash(true);
+  // Der Browser springt beim Laden ggf. später selbst zum Anker (vor dem Zuklappen berechnet): einmal nachziehen
+  window.addEventListener('load', function () {
+    var el = hashTarget();
+    if (!el || !isSmall() || el === document.activeElement) return;
+    var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    if (Math.abs(el.getBoundingClientRect().top - pad) > 24) openHash(true);
+  }, { once: true });
   window.addEventListener('hashchange', function () { openHash(false); });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="#"]');
     if (!a || a.pathname !== location.pathname) return;
-    var el = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    var el = null;
+    try { el = document.getElementById(decodeURIComponent(a.hash.slice(1))); } catch (err) { el = null; }
     if (el) openFor(el);
+  });
+  // Suche auf der Seite (Strg+F) hat Text in einer zugeklappten Zeile gefunden: Zeile öffnen
+  document.addEventListener('beforematch', function (e) { openFor(e.target); });
+
+  // ---- Drucken: alles aufklappen, danach den vorherigen Zustand wiederherstellen
+  var printOpened = [];
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details:not([open]):not(.menu)').forEach(function (d) { d.open = true; printOpened.push(d); });
+    document.querySelectorAll('[hidden="until-found"]').forEach(function (b) { b.removeAttribute('hidden'); });
+  });
+  window.addEventListener('afterprint', function () {
+    printOpened.forEach(function (d) { d.open = false; });
+    printOpened = [];
+    groups.forEach(function (g) { g.set(g.open); });
   });
 })();

@@ -53,7 +53,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; padding: 0; }
-[hidden] { display: none !important; }
+/* hidden="until-found" (zugeklappte Mobil-Abschnitte) bleibt für die Suche auf der Seite auffindbar */
+[hidden]:not([hidden="until-found"]) { display: none !important; }
 
 html { scroll-padding-top: calc(var(--head-h) + 16px); -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
@@ -168,13 +169,13 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; letter-spacing: -0.0
   position: absolute; left: 0; right: 0; top: 100%;
   background: var(--bg); border-bottom: 1px solid var(--rule);
   padding: 8px var(--gutter) 28px;
-  max-height: calc(100vh - var(--head-h)); overflow-y: auto;
+  max-height: calc(100vh - var(--head-h)); max-height: calc(100dvh - var(--head-h)); overflow-y: auto; overscroll-behavior: contain;
 }
 .menu-panel li { border-bottom: 1px solid var(--rule); }
 .menu-panel nav a { display: flex; align-items: center; min-height: 52px; font-family: var(--display); font-size: 1.25rem; text-decoration: none; }
 @media (hover: hover) { .menu-panel nav a:hover { color: var(--accent-dk); } }
 .menu-panel .btn { margin-top: 24px; }
-.menu-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+.menu-meta { display: flex; flex-wrap: wrap; gap: 0 16px; justify-content: space-between; align-items: center; margin-top: 12px; }
 .menu-meta > a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
 .menu-meta .lang { display: inline-flex; }
 
@@ -419,7 +420,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; letter-spacing: -0.0
 }
 .m-collapse[open] > summary::after { transform: rotate(45deg); }
 @media (hover: hover) { .m-collapse > summary:hover :is(h3, h4) { color: var(--accent-dk); } }
-@media (min-width: 768px) {
+@media (min-width: 768px) and (pointer: fine), (min-width: 768px) and (pointer: none), (min-width: 768px) and (min-height: 501px) {
   .m-collapse > summary { cursor: default; display: block; min-height: 0; padding: 0; }
   .m-collapse > summary::after { display: none; }
   @media (hover: hover) { .m-collapse > summary:hover :is(h3, h4) { color: inherit; } }
@@ -713,16 +714,16 @@ details { interpolate-size: allow-keywords; }
 }
 .faq details[open]::details-content { block-size: auto; opacity: 1; }
 .faq details:not([open])::details-content { transition-duration: var(--dur-fast), var(--dur-fast), var(--dur-fast); }
-@media (max-width: 767px) {
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
   .m-collapse::details-content {
     block-size: 0; overflow-y: clip; opacity: 0;
     transition: block-size var(--dur-open) var(--ease-out), opacity var(--dur) linear, content-visibility var(--dur-open) allow-discrete;
   }
 }
-@media (max-width: 767px) {
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
   .m-collapse[open]::details-content { block-size: auto; opacity: 1; }
 }
-@media (max-width: 767px) {
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
   .m-collapse:not([open])::details-content { transition-duration: var(--dur-fast), var(--dur-fast), var(--dur-fast); }
 }
 
@@ -1017,8 +1018,9 @@ h2 .acc { color: var(--coral); }
    ================================================================= */
 /* Überschriften: nie mitten im Wort umbrechen, sondern nach Sprache trennen */
 h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
+/* Nur die große H1 trennt automatisch; Zeilentitel, Fragen und Regeln nie (Mobil-Audit 04.12.2026, texte.md Nr. 1) */
 @media (max-width: 479px) {
-  :lang(de) h1, :lang(de) h2, :lang(de) h3 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+  :lang(de) h1 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }
 }
 .area-hero h1 { max-width: 16ch; font-size: clamp(2.125rem, 1.3rem + 3.4vw, 4rem); }
 
@@ -1099,7 +1101,7 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 }
 
 /* Mobiles Menü: Panel mit Kante und Schatten, damit es nicht abgeschnitten wirkt */
-.menu[open] .menu-panel { border-bottom: 1px solid var(--rule); box-shadow: 0 16px 32px -12px rgba(22, 22, 22, .18); }
+.menu[open] .menu-panel { border-bottom: 1px solid var(--rule); box-shadow: 0 16px 32px -12px rgba(22, 22, 22, .18), 0 0 0 100vmax rgba(22, 22, 22, .28); clip-path: inset(0 0 -100vmax 0); }
 
 /* Fristkasten im Hero: auf dem Tablet so breit wie die Buttons und der Steckbrief */
 @media (max-width: 899px) { .deadline { max-width: none; } }
@@ -1148,13 +1150,14 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 
 /* =================================================================
    Mobil ruhiger (02.12.2026, arbeitsstand/mobile/diagnose.md)
-   Alles nur bis 767 px. script.js setzt Klassen und Buttons (.m-more, .m-acc-btn);
-   ohne JavaScript und ab 768 px bleibt die Seite unverändert.
+   Nur am Bildschirm bis 767 px und bei Telefonen im Querformat (Touch, höchstens 500 px hoch).
+   script.js setzt Klassen und Buttons (.m-more, .m-acc-btn) mit derselben Bedingung;
+   ohne JavaScript, ab 768 px am Desktop und im Druck bleibt die Seite unverändert.
    ================================================================= */
-.m-more, .m-only { display: none; }
-@media (max-width: 767px) {
+.m-more, .m-only, .m-teaser-x { display: none; }
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
   .m-only { display: inline-block; }
-  .m-fold-body.is-hidden { display: none !important; }
+  .m-fold-body.is-hidden:not([hidden]) { display: none !important; }
 
   /* Aufklapp-Button: ruhige Textzeile mit Plus/Minus, mindestens 48 px hoch */
   .m-more {
@@ -1267,8 +1270,8 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .sec.m-acc .m-acc-head { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em; text-transform: none; color: var(--ink); max-width: none; }
   .sec.m-acc .m-acc-head.sec-label { gap: 14px; }
   .sec.m-acc .m-acc-head.sec-label::before { align-self: center; }
-  .sec.m-acc.is-folded .m-teaser {
-    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden;
+  .sec.m-acc.is-folded .m-teaser, .area-main > section.m-acc.is-folded > .m-teaser {
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
     margin: -6px 0 6px 25px; max-width: none; cursor: pointer;
     font-family: var(--sans); font-weight: 400; font-size: 1rem; line-height: 1.5; letter-spacing: 0; color: var(--muted);
   }
@@ -1286,7 +1289,7 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .area-main > section.m-acc:not(.is-folded) { padding-bottom: 40px; }
   .area-main > section.m-acc:not(.is-folded) > h2 { margin-bottom: 4px; }
   .area-main .faq { border-top: 0; margin-top: 8px; }
-  .area-main .faq details { border-bottom: 0; }
+  .area-main .faq details { border-bottom: 1px solid var(--rule); }
   .area-main .faq summary { min-height: 56px; padding: 12px 0; }
   .area-main .faq-a { padding-bottom: 20px; }
 
@@ -1316,4 +1319,123 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .foot-col:nth-child(4) > .lang { grid-area: 3 / 1 / 4 / 3; margin-top: 12px; }
   .foot-col a { padding: 10px 0; }
   .area-main h2 { font-size: 1.5rem; line-height: 1.2; }
+}
+
+/* =================================================================
+   Mobil-Audit 04.12.2026 (arbeitsstand/mobile-audit/design.md, technik.md, conversion.md, texte.md)
+   Alles in der Mobil-Bedingung (wie script.js: bis 767 px oder Telefon quer), außer Menü,
+   Druck und der Kopfzeile bei großer Schrift. Desktop bleibt unverändert.
+   ================================================================= */
+.nobr { white-space: nowrap; }
+.m-strong { font-weight: inherit; }
+
+/* Kopfzeile bei großer Schrift (200 %): Kopf-Button weglassen, bevor Menü-Button aus dem Bild rutscht.
+   em im Container-Query = Schriftgröße der Kopfzeile, wächst also mit der Textgröße mit. */
+.masthead { container-type: inline-size; }
+.masthead-row { min-width: 0; }
+.masthead-actions { min-width: 0; flex-shrink: 1; }
+@container (max-width: 11.5em) { .btn-head { display: none; } }
+
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  /* Zugeklappt mit hidden="until-found": nimmt keinen Platz ein (Ränder, Rahmen, Flächen weg) */
+  .m-fold-body[hidden="until-found"] {
+    height: 0; min-height: 0; margin: 0 !important; padding: 0 !important; border: 0 !important;
+    background: none !important; box-shadow: none !important;
+  }
+
+  /* Vorschauzeile aus data-m-teaser (nur zugeklappt) */
+  .m-acc:not(.is-folded) .m-teaser-x { display: none; }
+  .area-main > section.m-acc.is-folded > .m-teaser { margin: -2px 0 6px 25px; }
+
+  /* Einheitliche Zeilen: Ebene 1 immer mit Punkt (wie das Abschnittsetikett der Startseite) */
+  .area-main > section.m-acc > h2 { display: flex; align-items: center; gap: 14px; }
+  .area-main > section.m-acc > h2::before {
+    content: ""; flex: none; width: 11px; height: 11px; border-radius: 50%;
+    border: 1.5px solid #161616; background: var(--stamp-fill-dot, var(--ui));
+  }
+  .area-main > section.m-acc > h2 > .m-acc-btn { flex: 1; }
+
+  /* Geöffnete Startseiten-Zeile: Zeilentitel bleibt die größte Überschrift */
+  .sec.m-acc .sec-body h2 { font-size: 1.25rem; line-height: 1.3; letter-spacing: -0.012em; }
+
+  /* Ende eines offenen Abschnitts: Haarlinie vor der nächsten Zeile */
+  .sec.m-acc { border-top: 0; }
+  .m-acc:not(.is-folded) + .m-acc { border-top: 1px solid var(--rule); }
+  .area-main > section.m-acc:not(.is-folded) + section.m-acc { padding-top: 8px; }
+
+  /* Inhalt blendet beim Öffnen kurz ein (reveal() in script.js) */
+  .m-acc .m-fold-body { transition: opacity var(--dur-open) var(--ease-out), transform var(--dur-open) var(--ease-out); }
+  .m-acc .m-fold-body.is-entering { opacity: 0; transform: translateY(-6px); transition: none; }
+
+  /* Kontakt: Formular rückt näher an die Überschrift */
+  .sec.contact { padding-top: 32px; }
+  .contact-grid { gap: 32px; }
+
+  /* Porträt: höchstens 240 px breit, damit es scharf bleibt */
+  .about-photo { width: min(100%, 240px); }
+  .about-photo img { aspect-ratio: 4 / 5; object-position: 50% 18%; }
+
+  /* Faustregeln: kein Leerraum am Anfang */
+  .sec.m-acc .rules-cols { margin-top: 0; }
+
+  /* Tippziele */
+  .pillar-h a, .pillar-list a { display: inline-block; padding-block: 8px; }
+  .check input { width: 24px; height: 24px; margin-top: 12px; }
+  .check label { padding-block: 10px; }
+  .check .field-err { padding-left: 38px; }
+
+  /* Umbrüche: ausgewogen statt Einzelwort in der letzten Zeile */
+  .hero-value, .hero .kicker { text-wrap: balance; }
+  .faq summary, .faq-q, .rule-title, .rule-d h4 { text-wrap: balance; }
+
+  /* Keine automatische Trennung in Zeilentiteln, Fragen und Regeln; bei sehr großer Schrift
+     dürfen lange Wörter trotzdem umbrechen, statt seitlich überzustehen */
+  .m-acc-head, .m-acc-txt, .faq summary, .faq-q, .rule-title, .rule-d h4 { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: anywhere; }
+  .btn:not(.btn-head) { white-space: normal; text-align: center; padding-block: 8px; }
+  .direct a, .deadline a, .nf-contact a { overflow-wrap: anywhere; }
+  .nf-contact a { white-space: normal; }
+  .m-more, .m-acc-btn { overflow-wrap: anywhere; }
+  main p, main li, main dd, main dt, main summary, .foot p, .foot li, .menu-panel a { overflow-wrap: anywhere; }
+  h1, h2, h3, h4, .pillar-h a, .pillar-for, .pillar-intro, .pillar-list li, .menu-meta > a, .reasons p, .steps p, .case details > p { overflow-wrap: anywhere; }
+  .keypoints li, .prose p, .prose li, .fee-info p, .faq-a p, .letter-text p, .glance dd, .fee-table th, .fee-table td,
+  .services p, .case-line, .lead, .hero-lead, .cert-areas, .cert-lines li { overflow-wrap: anywhere; }
+
+  /* Steckbrief: Angaben ohne Zeilenlinien; keine Linie zwischen Kopf und erster Zeile */
+  .cert-lines { border-top: 0; margin-top: 8px; }
+  .cert-lines > *, .cert-lines li { border: 0; padding-block: 6px; }
+  .cert-lines li:last-child { padding-bottom: 6px; }
+
+  /* Fußzeile: Etiketten so groß wie die übrigen */
+  .foot-h { font-size: .8125rem; }
+  /* große Schrift: zweispaltige Gruppen dürfen schmaler werden statt überzustehen */
+  .foot-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .foot-col:nth-child(4) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .foot-h, .foot-col a, .foot-col p { overflow-wrap: anywhere; }
+
+  /* Steckbrief: kein Einzelwort bzw. kein Umbruch am Bindestrich (nur mobil, Desktop unverändert) */
+  .m-nobr { white-space: nowrap; }
+
+  /* Beschäftigte: Frist im Kopf hervorgehoben (Wortlaut unverändert) */
+  .m-strong { display: block; margin-block: .5em; font-weight: 600; color: var(--ink); }
+}
+
+/* Telefon im Querformat: Kopfleiste scrollt mit, kleinere H1 */
+@media screen and (pointer: coarse) and (max-height: 500px) {
+  html { scroll-padding-top: 16px; }
+  .masthead { position: relative; }
+  .hero h1, .area-hero h1 { font-size: 2.5rem; }
+}
+
+/* Druck: alles offen, ohne Bedienelemente (script.js öffnet zusätzlich alle <details>) */
+@media print {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .masthead { position: static; }
+  .menu, .skip, .m-more, .m-teaser-x, .toc-box > summary { display: none !important; }
+  .m-fold-body[hidden="until-found"] { content-visibility: visible !important; }
+  details::details-content { content-visibility: visible !important; display: block !important; block-size: auto !important; opacity: 1 !important; }
+  .m-acc-btn {
+    display: block; width: auto; min-height: 0; padding: 0; border: 0; background: none;
+    font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; text-align: inherit;
+  }
+  .m-acc-btn::after, .m-collapse > summary::after, .faq summary::after, .rule-d > summary::after { content: none !important; display: none !important; }
 }

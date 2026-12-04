@@ -43,9 +43,13 @@ With texts, designs, photos or software, as a rule, the freelancer owns the copy
 
 For clients, this means: if you want to use the result later for other purposes, in other countries or after editing it, you have to agree this expressly. For freelancers, it means: you can deliberately limit the scope (non-exclusive or exclusive, duration, territory, media) and ask for more for further-reaching rights. It is often agreed that the rights only pass once payment has been made in full. If the agreed fee is not fair, the author can demand that the contract be adjusted accordingly; the contract cannot deviate from this to the author's disadvantage (section 32(1) sentence 3, (3) UrhG).
 
-## Termination
+## Ending the contract
 
-If the contract is a contract for services (_Dienstvertrag_, where activity is owed) and has no fixed term, the statutory notice periods depend on how the pay is calculated and go up to six weeks to the end of a quarter (sections 620(2), 621 BGB). If it has a fixed term, it ends when that term expires; it can only be terminated early with notice if this was agreed (section 620(1) BGB). For higher-level services based on special trust, the contract can be terminated at any time if there is no permanent service relationship with fixed pay (section 627 BGB). If a contract for work (_Werkvertrag_, where a result is owed) has been agreed, the client can terminate at any time until the work is completed; the freelancer then keeps the fee minus expenses saved and other earnings (section 648 BGB). Termination for good cause is always possible (sections 314, 626, 648a BGB).
+If the contract is a contract for services (_Dienstvertrag_, where activity is owed) and has no fixed term, the statutory notice periods depend on how the pay is calculated and go up to six weeks to the end of a quarter (sections 620(2), 621 BGB). If it has a fixed term, it ends when that term expires; it can only be terminated early with notice if this was agreed (section 620(1) BGB). For higher-level services based on special trust, the contract can be terminated at any time if there is no permanent service relationship with fixed pay (section 627 BGB).
+
+If a contract for work (_Werkvertrag_, where a result is owed) has been agreed, the client can terminate at any time until the work is completed; the freelancer then keeps the fee minus expenses saved and other earnings (section 648 BGB).
+
+Termination for good cause is always possible (sections 314, 626, 648a BGB).
 
 Set out expressly in the contract the notice periods, what happens to partial work already delivered and how it is billed.
 
@@ -55,7 +59,11 @@ Contractual penalties usually secure confidentiality, non-solicitation of staff 
 
 ## Non-competes and client protection
 
-During the term of the contract, a non-compete within narrow limits is common. After the contract ends, it considerably restricts your ability to earn a living. For commercial employees, the law requires, among other things, compensation of at least half of the remuneration last received and a maximum duration of two years (sections 74, 74a HGB). The Federal Court of Justice has applied these rules to economically dependent freelancers because they are similarly in need of protection (Federal Court of Justice, judgment of 10 April 2003, III ZR 196/02). Whether that applies in an individual case depends on how dependent on the client you actually are. A client protection clause that only bars you from working for certain of the client's customers is also a non-compete. The Federal Court of Justice case concerned exactly such a clause, and without compensation it was not binding. It restricts you less than a general ban, but for economically dependent freelancers it also needs compensation.
+During the term of the contract, a non-compete within narrow limits is common. After the contract ends, it considerably restricts your ability to earn a living.
+
+For commercial employees, the law requires, among other things, compensation of at least half of the remuneration last received and a maximum duration of two years (sections 74, 74a HGB). The Federal Court of Justice has applied these rules to economically dependent freelancers because they are similarly in need of protection (Federal Court of Justice, judgment of 10 April 2003, III ZR 196/02). Whether that applies in an individual case depends on how dependent on the client you actually are.
+
+A client protection clause that only bars you from working for certain of the client's customers is also a non-compete. The Federal Court of Justice case concerned exactly such a clause, and without compensation it was not binding. It restricts you less than a general ban, but for economically dependent freelancers it also needs compensation.
 
 ## False self-employment
 
