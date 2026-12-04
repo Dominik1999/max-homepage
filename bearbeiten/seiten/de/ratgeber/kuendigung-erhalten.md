@@ -32,21 +32,29 @@ So rechnen Sie: Der Tag des Zugangs zählt nicht mit (§ 187 Abs. 1 BGB). Die Fr
 
 Bewahren Sie den Umschlag auf und notieren Sie, wann und wie Sie das Schreiben erhalten haben.
 
-Wichtig: Die Drei-Wochen-Frist gilt auch in Kleinbetrieben und in den ersten sechs Monaten, also auch dann, wenn das Kündigungsschutzgesetz im Übrigen nicht anwendbar ist (§ 23 Abs. 1 KSchG). Auch andere Mängel, etwa eine fehlende Betriebsratsanhörung, müssen Sie innerhalb dieser Frist geltend machen.
+Wichtig: Die Drei-Wochen-Frist gilt auch in Kleinbetrieben und in den ersten sechs Monaten. Sie gilt also auch dann, wenn das Kündigungsschutzgesetz im Übrigen nicht anwendbar ist (§ 23 Abs. 1 KSchG). Auch andere Mängel, etwa eine fehlende Betriebsratsanhörung, müssen Sie innerhalb dieser Frist geltend machen.
 
-Die Frist beginnt nicht zu laufen, wenn die Kündigung gar nicht schriftlich erklärt wurde. Braucht die Kündigung die Zustimmung einer Behörde, etwa weil der Arbeitgeber von Ihrer Schwangerschaft oder Schwerbehinderung wusste, läuft sie erst ab Bekanntgabe der behördlichen Entscheidung an Sie (§ 4 Satz 4 KSchG). Verlassen Sie sich nicht auf diese Ausnahmen. Rechnen Sie immer mit drei Wochen ab Zugang.
+Die Frist beginnt nicht zu laufen, wenn die Kündigung gar nicht schriftlich erklärt wurde. Braucht die Kündigung die Zustimmung einer Behörde, läuft die Frist erst ab Bekanntgabe der behördlichen Entscheidung an Sie (§ 4 Satz 4 KSchG). Das ist etwa der Fall, wenn der Arbeitgeber von Ihrer Schwangerschaft oder Schwerbehinderung wusste.
+
+Verlassen Sie sich nicht auf diese Ausnahmen. Rechnen Sie immer mit drei Wochen ab Zugang.
 
 ## 2. Bei der Agentur für Arbeit melden
 
 Unabhängig davon, ob Sie gegen die Kündigung vorgehen wollen, müssen Sie sich arbeitsuchend melden. Die Pflicht besteht spätestens drei Monate vor dem Ende des Arbeitsverhältnisses. Liegen zwischen der Kündigung und dem Ende weniger als drei Monate, haben Sie dafür drei Tage ab Kenntnis Zeit (§ 38 Abs. 1 SGB III). Das gilt ausdrücklich auch dann, wenn Sie klagen (§ 38 Abs. 1 Satz 3 SGB III).
 
-Wer sich zu spät meldet, riskiert eine Sperrzeit von einer Woche beim Arbeitslosengeld; um diese Tage verkürzt sich zugleich die Bezugsdauer (§ 159 Abs. 1 Satz 2 Nr. 9, Abs. 6, § 148 Abs. 1 Nr. 3 SGB III). Die Arbeitsuchendmeldung ist nicht dasselbe wie die spätere Arbeitslosmeldung; diese folgt gesondert, persönlich oder online, und zwar spätestens am ersten Tag ohne Beschäftigung, weil es Arbeitslosengeld erst ab der Arbeitslosmeldung gibt (§§ 137 Abs. 1 Nr. 2, 141 SGB III).
+Wer sich zu spät meldet, riskiert eine Sperrzeit von einer Woche beim Arbeitslosengeld. Um diese Tage verkürzt sich zugleich die Bezugsdauer (§ 159 Abs. 1 Satz 2 Nr. 9, Abs. 6, § 148 Abs. 1 Nr. 3 SGB III).
+
+Die Arbeitsuchendmeldung ist nicht dasselbe wie die spätere Arbeitslosmeldung. Diese folgt gesondert, persönlich oder online, und zwar spätestens am ersten Tag ohne Beschäftigung. Denn Arbeitslosengeld gibt es erst ab der Arbeitslosmeldung (§§ 137 Abs. 1 Nr. 2, 141 SGB III).
 
 ## 3. Nichts unterschreiben, was über den Empfang hinausgeht
 
-Manche Arbeitgeber legen mit der Kündigung ein weiteres Papier vor: einen Aufhebungsvertrag, eine „Ausgleichsquittung“, eine Erklärung, keine Klage zu erheben, oder eine Bestätigung, die Kündigung „zur Kenntnis genommen und akzeptiert“ zu haben. Damit können Sie Rechte verlieren, die Sie noch gar nicht kennen. Den Erhalt dürfen Sie bestätigen. Für alles andere nehmen Sie sich Zeit, bis Sie Ihre Lage geprüft haben.
+Manche Arbeitgeber legen mit der Kündigung ein weiteres Papier vor. Das kann ein Aufhebungsvertrag sein, eine „Ausgleichsquittung“, eine Erklärung, keine Klage zu erheben, oder eine Bestätigung, die Kündigung „zur Kenntnis genommen und akzeptiert“ zu haben. Damit können Sie Rechte verlieren, die Sie noch gar nicht kennen.
 
-Steht in der Kündigung, dass sie betriebsbedingt ist und Sie eine Abfindung bekommen, wenn Sie nicht klagen, gilt § 1a KSchG. Die Abfindung beträgt dann einen halben Monatsverdienst pro Beschäftigungsjahr. Sie entsteht nur, wenn Sie nicht klagen, und erst mit Ablauf der Kündigungsfrist. Ein angefangenes Jahr von mehr als sechs Monaten zählt voll. Ob das Angebot gut ist, lässt sich erst nach Prüfung der Kündigung beurteilen.
+Den Erhalt dürfen Sie bestätigen. Für alles andere nehmen Sie sich Zeit, bis Sie Ihre Lage geprüft haben.
+
+Steht in der Kündigung, dass sie betriebsbedingt ist und Sie eine Abfindung bekommen, wenn Sie nicht klagen, gilt § 1a KSchG. Die Abfindung beträgt dann einen halben Monatsverdienst pro Beschäftigungsjahr. Sie entsteht nur, wenn Sie nicht klagen, und erst mit Ablauf der Kündigungsfrist. Ein angefangenes Jahr von mehr als sechs Monaten zählt voll.
+
+Ob das Angebot gut ist, lässt sich erst nach Prüfung der Kündigung beurteilen.
 
 ## 4. Die Form prüfen
 
@@ -56,15 +64,17 @@ Hat ein Bevollmächtigter für den Arbeitgeber unterschrieben und liegt keine Or
 
 ## 5. Betriebsrat und Sonderkündigungsschutz als Prüfpunkte
 
-Gibt es in Ihrem Betrieb einen Betriebsrat, muss er vor jeder Kündigung angehört werden. Eine Kündigung ohne Anhörung ist unwirksam (§ 102 Abs. 1 BetrVG). Ob die Anhörung stattgefunden hat und ordnungsgemäß war, sehen Sie dem Kündigungsschreiben meist nicht an. Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen der Arbeitgeber eine Abschrift der Stellungnahme mit der Kündigung zuleiten (§ 102 Abs. 4 BetrVG).
+Gibt es in Ihrem Betrieb einen Betriebsrat, muss er vor jeder Kündigung angehört werden. Eine Kündigung ohne Anhörung ist unwirksam (§ 102 Abs. 1 BetrVG). Ob die Anhörung stattgefunden hat und ordnungsgemäß war, sehen Sie dem Kündigungsschreiben meist nicht an.
+
+Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen der Arbeitgeber eine Abschrift der Stellungnahme mit der Kündigung zuleiten (§ 102 Abs. 4 BetrVG).
 
 Für einige Gruppen gilt besonderer Schutz.
 
 - Schwangeren darf grundsätzlich nicht gekündigt werden (§ 17 Abs. 1 MuSchG). Wusste Ihr Arbeitgeber nichts von der Schwangerschaft, teilen Sie sie ihm innerhalb von zwei Wochen nach Zugang mit. Haben Sie die Frist unverschuldet versäumt, etwa weil Sie selbst noch nichts wussten, holen Sie die Mitteilung unverzüglich nach.
 - Während der Elternzeit besteht grundsätzlich ein Kündigungsverbot (§ 18 BEEG).
-- Schwerbehinderten und ihnen gleichgestellten Menschen kann nach den ersten sechs Monaten des Arbeitsverhältnisses grundsätzlich nur mit vorheriger Zustimmung des Integrationsamts gekündigt werden; die Schwerbehinderung muss dafür in der Regel bei Zugang der Kündigung nachgewiesen oder beantragt sein (§§ 151 Abs. 3, 168, 173 SGB IX).
+- Schwerbehinderten und ihnen gleichgestellten Menschen kann nach den ersten sechs Monaten des Arbeitsverhältnisses grundsätzlich nur mit vorheriger Zustimmung des Integrationsamts gekündigt werden. Die Schwerbehinderung muss dafür in der Regel bei Zugang der Kündigung nachgewiesen oder beantragt sein (§§ 151 Abs. 3, 168, 173 SGB IX).
 
-Ob das Kündigungsschutzgesetz insgesamt gilt, hängt vor allem von zwei Punkten ab: Ihr Arbeitsverhältnis besteht länger als sechs Monate (§ 1 Abs. 1 KSchG), und im Betrieb arbeiten in der Regel mehr als zehn Arbeitnehmer, wobei Teilzeitkräfte anteilig zählen (§ 23 Abs. 1 KSchG). Dann braucht der Arbeitgeber einen Grund in Ihrer Person, in Ihrem Verhalten oder dringende betriebliche Erfordernisse (§ 1 Abs. 2 KSchG).
+Ob das Kündigungsschutzgesetz insgesamt gilt, hängt vor allem von zwei Punkten ab. Erstens: Ihr Arbeitsverhältnis besteht länger als sechs Monate (§ 1 Abs. 1 KSchG). Zweitens: Im Betrieb arbeiten in der Regel mehr als zehn Arbeitnehmer, wobei Teilzeitkräfte anteilig zählen (§ 23 Abs. 1 KSchG). Dann braucht der Arbeitgeber einen Grund in Ihrer Person, in Ihrem Verhalten oder dringende betriebliche Erfordernisse (§ 1 Abs. 2 KSchG).
 
 ## 6. Unterlagen zusammenstellen
 

@@ -13,7 +13,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > **Das Wichtigste in Kürze**
 > - Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist ein Unternehmer als Kunde automatisch in Verzug. Mit einer Mahnung geht es schneller.
 > - Ab Verzug schulden Unternehmer **9 Prozentpunkte über dem Basiszinssatz** und eine **Pauschale von 40 €**.
-> - Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben; der Verzugszins im Geschäftsverkehr beträgt für diesen Zeitraum also 10,52 % pro Jahr.
+> - Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben. Der Verzugszins im Geschäftsverkehr beträgt für diesen Zeitraum also 10,52 % pro Jahr.
 > - Der gerichtliche Mahnbescheid ist ein günstiger Weg zum Vollstreckungstitel, wenn der Kunde nicht widerspricht.
 > - Die meisten Forderungen verjähren in drei Jahren ab Jahresende. **Am 31. Dezember jedes Jahres verjähren in der Regel die Forderungen, die drei Jahre zuvor entstanden sind.**
 
@@ -31,7 +31,9 @@ Eine Mahnung braucht keine bestimmte Form, sollte aber beweisbar zugehen, etwa p
 
 ## Schritt 2: Zinsen und Pauschale berechnen
 
-Während des Verzugs ist eine Geldschuld zu verzinsen. Der Zinssatz beträgt fünf Prozentpunkte über dem Basiszinssatz (§ 288 Abs. 1 BGB), bei Entgeltforderungen aus Geschäften ohne Beteiligung eines Verbrauchers neun Prozentpunkte (§ 288 Abs. 2 BGB). Der Basiszinssatz wird zum 1. Januar und 1. Juli jedes Jahres angepasst (§ 247 BGB); den jeweils geltenden Wert veröffentlicht die Deutsche Bundesbank. Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben. Daraus ergeben sich für diesen Zeitraum 10,52 % pro Jahr im Geschäftsverkehr und 6,52 % gegenüber Verbrauchern.
+Während des Verzugs ist eine Geldschuld zu verzinsen. Der Zinssatz beträgt fünf Prozentpunkte über dem Basiszinssatz (§ 288 Abs. 1 BGB). Bei Entgeltforderungen aus Geschäften ohne Beteiligung eines Verbrauchers sind es neun Prozentpunkte (§ 288 Abs. 2 BGB).
+
+Der Basiszinssatz wird zum 1. Januar und 1. Juli jedes Jahres angepasst (§ 247 BGB); den jeweils geltenden Wert veröffentlicht die Deutsche Bundesbank. Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben. Daraus ergeben sich für diesen Zeitraum 10,52 % pro Jahr im Geschäftsverkehr und 6,52 % gegenüber Verbrauchern.
 
 Gegenüber Unternehmern können Sie zusätzlich eine Pauschale von 40 € verlangen, auch für Abschlagszahlungen (§ 288 Abs. 5 BGB). Sie wird auf spätere Rechtsverfolgungskosten angerechnet. Eine im Voraus vereinbarte Klausel, die Verzugszinsen ausschließt, ist unwirksam (§ 288 Abs. 6 BGB).
 
@@ -43,25 +45,31 @@ Bevor Sie das Gericht einschalten, lohnt sich oft ein letztes Schreiben mit konk
 
 ## Schritt 4: Gerichtliches Mahnverfahren
 
-Für Geldforderungen in Euro gibt es das gerichtliche Mahnverfahren (§ 688 Abs. 1 ZPO). Der Antrag wird in der Regel über das Portal „Online-Mahnantrag“ gestellt. Wer in Berlin oder Brandenburg wohnt oder seinen Geschäftssitz hat, richtet ihn an das Zentrale Mahngericht beim Amtsgericht Wedding. Das Gericht prüft nicht, ob die Forderung besteht (§ 692 Abs. 1 Nr. 2 ZPO). Das Verfahren ist deshalb meist schneller und günstiger als eine Klage.
+Für Geldforderungen in Euro gibt es das gerichtliche Mahnverfahren (§ 688 Abs. 1 ZPO). Der Antrag wird in der Regel über das Portal „Online-Mahnantrag“ gestellt. Wer in Berlin oder Brandenburg wohnt oder seinen Geschäftssitz hat, richtet ihn an das Zentrale Mahngericht beim Amtsgericht Wedding.
+
+Das Gericht prüft nicht, ob die Forderung besteht (§ 692 Abs. 1 Nr. 2 ZPO). Das Verfahren ist deshalb meist schneller und günstiger als eine Klage.
 
 So läuft es ab:
 
 1. **Mahnbescheid:** Das Gericht stellt ihn dem Schuldner zu. Er hat zwei Wochen Zeit, zu zahlen oder zu widersprechen (§ 692 Abs. 1 Nr. 3 ZPO). Möglich ist ein Widerspruch, solange kein Vollstreckungsbescheid verfügt ist (§ 694 Abs. 1 ZPO).
 2. **Vollstreckungsbescheid:** Widerspricht der Schuldner nicht, beantragen Sie den Vollstreckungsbescheid (§ 699 ZPO), spätestens innerhalb von sechs Monaten ab Zustellung des Mahnbescheids (§ 701 ZPO). Er steht einem vorläufig vollstreckbaren Versäumnisurteil gleich (§ 700 Abs. 1 ZPO) und ist ein Vollstreckungstitel (§ 794 Abs. 1 Nr. 4 ZPO). Gegen ihn ist binnen zwei Wochen Einspruch möglich (§§ 700 Abs. 1, 339 Abs. 1 ZPO).
-3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO), nach einem Einspruch von Amts wegen (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
+3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO). Nach einem Einspruch geschieht das von Amts wegen (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
 
 Das Mahnverfahren findet nicht statt, wenn die Forderung von einer noch nicht erbrachten Gegenleistung abhängt (§ 688 Abs. 2 Nr. 2 ZPO). Rechnen Sie fest mit Einwänden des Kunden, ist oft die direkte Klage der kürzere Weg.
 
 ## Schritt 5: Klage
 
-Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht (§ 71 Abs. 1 GVG), vor dem Anwaltszwang herrscht (§ 78 Abs. 1 ZPO). Wer den Prozess verliert, trägt grundsätzlich die Gerichtskosten und die gesetzlichen Anwaltskosten beider Seiten (§ 91 ZPO). Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Ein Urteil zu Ihren Gunsten ist ein Vollstreckungstitel, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
+Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht (§ 71 Abs. 1 GVG). Vor dem Landgericht herrscht Anwaltszwang (§ 78 Abs. 1 ZPO). Wer den Prozess verliert, trägt grundsätzlich die Gerichtskosten und die gesetzlichen Anwaltskosten beider Seiten (§ 91 ZPO).
+
+Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Ein Urteil zu Ihren Gunsten ist ein Vollstreckungstitel, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
 
 ## Verjährung im Blick behalten
 
 Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB). Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und Sie von den Umständen und dem Schuldner Kenntnis hatten oder ohne grobe Fahrlässigkeit hätten haben müssen (§ 199 Abs. 1 BGB). Beispiel: Eine Forderung, die im März 2026 entstanden ist und deren Schuldner Sie kennen, verjährt danach in der Regel mit Ablauf des 31. Dezember 2029.
 
-Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird sie unter anderem durch Klageerhebung oder die Zustellung eines Mahnbescheids (§ 204 Abs. 1 Nr. 1, 3 BGB). Wird der Mahnbescheid demnächst zugestellt, wirkt die Hemmung schon ab Eingang des Antrags (§ 167 ZPO). Die Hemmung endet sechs Monate, nachdem das Verfahren beendet ist oder, wenn niemand es weiter betreibt, nach der letzten Verfahrenshandlung (§ 204 Abs. 2 BGB). Nach einem Widerspruch sollten Sie das streitige Verfahren deshalb zügig beantragen. Ein Anerkenntnis des Schuldners, etwa eine Abschlagszahlung, lässt die Verjährung neu beginnen (§ 212 Abs. 1 Nr. 1 BGB).
+Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird sie unter anderem durch Klageerhebung oder die Zustellung eines Mahnbescheids (§ 204 Abs. 1 Nr. 1, 3 BGB). Wird der Mahnbescheid demnächst zugestellt, wirkt die Hemmung schon ab Eingang des Antrags (§ 167 ZPO).
+
+Die Hemmung endet sechs Monate, nachdem das Verfahren beendet ist oder, wenn niemand es weiter betreibt, nach der letzten Verfahrenshandlung (§ 204 Abs. 2 BGB). Nach einem Widerspruch sollten Sie das streitige Verfahren deshalb zügig beantragen. Ein Anerkenntnis des Schuldners, etwa eine Abschlagszahlung, lässt die Verjährung neu beginnen (§ 212 Abs. 1 Nr. 1 BGB).
 
 ## Checkliste: offene Rechnung
 
@@ -78,7 +86,7 @@ Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird s
 
 ## Wann anwaltliche Hilfe sinnvoll ist
 
-Wenn der Kunde Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist der Schuldner schon in Verzug, kann er verpflichtet sein, die Kosten eines anwaltlichen Schreibens als Verzugsschaden zu ersetzen, in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG.
+Wenn der Kunde Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist der Schuldner schon in Verzug, kann er verpflichtet sein, die Kosten eines anwaltlichen Schreibens als Verzugsschaden zu ersetzen. Das gilt in der Regel nur bis zur Höhe der gesetzlichen Gebühren nach dem RVG.
 
 Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) setze ich Forderungen außergerichtlich und gerichtlich durch, für Unternehmen, Gründer und Freelancer. Im Erstgespräch prüfe ich Ihre Unterlagen und sage Ihnen, welchen Weg ich empfehle und womit Sie bei den Kosten rechnen müssen. Es kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
 

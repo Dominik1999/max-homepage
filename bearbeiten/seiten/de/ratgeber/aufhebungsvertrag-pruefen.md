@@ -17,15 +17,19 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Prüfen Sie neben der Abfindung vor allem Beendigungsdatum, Freistellung, Zeugnis, Resturlaub und die Ausgleichsklausel.
 > - **Sie sollen bald unterschreiben?** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
-Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Der Arbeitgeber braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht. Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
+Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Der Arbeitgeber braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht.
+
+Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
 
 ## Keine zweite Chance nach der Unterschrift
 
-Das Bundesarbeitsgericht hat entschieden, dass ein arbeitsrechtlicher Aufhebungsvertrag nicht nach den Regeln für Verbraucherverträge widerrufen werden kann, auch nicht, wenn er in der Wohnung des Arbeitnehmers geschlossen wurde (BAG, Urteil vom 7. Februar 2019, 6 AZR 75/18). Ein gesetzliches Widerrufsrecht gibt es also nicht.
+Das Bundesarbeitsgericht hat entschieden, dass ein arbeitsrechtlicher Aufhebungsvertrag nicht nach den Regeln für Verbraucherverträge widerrufen werden kann (BAG, Urteil vom 7. Februar 2019, 6 AZR 75/18). Das gilt auch, wenn er in der Wohnung des Arbeitnehmers geschlossen wurde. Ein gesetzliches Widerrufsrecht gibt es also nicht.
 
-Dasselbe Urteil zieht eine Grenze: Ein Aufhebungsvertrag ist unwirksam, wenn er unter Missachtung des **Gebots fairen Verhandelns** zustande gekommen ist. Das ist der Fall, wenn der Arbeitgeber eine psychische Drucksituation schafft oder ausnutzt, die Ihnen eine freie und überlegte Entscheidung erheblich erschwert, etwa durch Überrumpelung oder das Ausnutzen einer erkennbaren Krankheit oder Schwäche. Allein das Fehlen einer Bedenkzeit oder eine fehlende Ankündigung des Angebots reicht nach dem BAG dafür nicht aus. Wer sich auf einen Verstoß beruft, muss ihn beweisen.
+Dasselbe Urteil zieht eine Grenze: Ein Aufhebungsvertrag ist unwirksam, wenn er unter Missachtung des **Gebots fairen Verhandelns** zustande gekommen ist. Das ist der Fall, wenn der Arbeitgeber eine psychische Drucksituation schafft oder ausnutzt, die Ihnen eine freie und überlegte Entscheidung erheblich erschwert. Beispiele sind eine Überrumpelung oder das Ausnutzen einer erkennbaren Krankheit oder Schwäche.
 
-Daneben bleibt die Anfechtung, wenn Sie durch arglistige Täuschung oder widerrechtliche Drohung zur Unterschrift gebracht wurden (§ 123 BGB), binnen eines Jahres, nachdem Sie die Täuschung entdeckt haben oder die Zwangslage beendet ist (§ 124 BGB).
+Allein das Fehlen einer Bedenkzeit oder eine fehlende Ankündigung des Angebots reicht nach dem BAG dafür nicht aus. Wer sich auf einen Verstoß beruft, muss ihn beweisen.
+
+Daneben bleibt die Anfechtung, wenn Sie durch arglistige Täuschung oder widerrechtliche Drohung zur Unterschrift gebracht wurden (§ 123 BGB). Das ist binnen eines Jahres möglich, nachdem Sie die Täuschung entdeckt haben oder die Zwangslage beendet ist (§ 124 BGB).
 
 Beides sind Notlösungen. Praktisch heißt das: Unterschreiben Sie nicht im ersten Gespräch. Bitten Sie um den Entwurf, nehmen Sie ihn mit und lassen Sie ihn prüfen. Ein seriöses Angebot hält das aus.
 
@@ -35,7 +39,7 @@ Ein Aufhebungsvertrag bedarf der Schriftform; die elektronische Form ist ausgesc
 
 ## Sperrzeit und Arbeitslosengeld
 
-Wer sein Beschäftigungsverhältnis selbst löst, zum Beispiel durch einen Aufhebungsvertrag, und dadurch arbeitslos wird, bekommt ohne wichtigen Grund in der Regel eine Sperrzeit von zwölf Wochen (§ 159 Abs. 1 Satz 2 Nr. 1, Abs. 3 SGB III). In dieser Zeit ruht das Arbeitslosengeld. Zusätzlich verkürzt sich die Anspruchsdauer, bei einer zwölfwöchigen Sperrzeit um mindestens ein Viertel (§ 148 Abs. 1 Nr. 4 SGB III).
+Wer sein Beschäftigungsverhältnis selbst löst und dadurch arbeitslos wird, bekommt ohne wichtigen Grund in der Regel eine Sperrzeit von zwölf Wochen (§ 159 Abs. 1 Satz 2 Nr. 1, Abs. 3 SGB III). Selbst gelöst ist es zum Beispiel, wenn Sie einen Aufhebungsvertrag schließen. In dieser Zeit ruht das Arbeitslosengeld. Zusätzlich verkürzt sich die Anspruchsdauer, bei einer zwölfwöchigen Sperrzeit um mindestens ein Viertel (§ 148 Abs. 1 Nr. 4 SGB III).
 
 Wann die Agentur für Arbeit einen wichtigen Grund anerkennt, regeln ihre Fachlichen Weisungen zu § 159 SGB III (gültig ab 1. Juli 2026). Danach liegt ein wichtiger Grund für einen Aufhebungsvertrag unter anderem vor, wenn
 
@@ -44,9 +48,11 @@ Wann die Agentur für Arbeit einen wichtigen Grund anerkennt, regeln ihre Fachli
 - die Kündigung zum selben oder einem früheren Zeitpunkt wirksam geworden wäre und die Kündigungsfrist eingehalten ist,
 - Sie nicht unkündbar waren,
 
-und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigungsjahr gezahlt wird. In diesem Fall prüft die Agentur nicht, ob die angedrohte Kündigung rechtmäßig gewesen wäre. Bei höheren Abfindungen kann ebenfalls ein wichtiger Grund vorliegen; dann prüft die Agentur aber, ob die drohende Kündigung rechtmäßig, auch sozial gerechtfertigt, gewesen wäre. Die Weisungen sind interne Vorgaben der Agentur für Arbeit.
+und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigungsjahr gezahlt wird. In diesem Fall prüft die Agentur nicht, ob die angedrohte Kündigung rechtmäßig gewesen wäre. Bei höheren Abfindungen kann ebenfalls ein wichtiger Grund vorliegen. Dann prüft die Agentur aber, ob die drohende Kündigung rechtmäßig, auch sozial gerechtfertigt, gewesen wäre.
 
-Endet das Arbeitsverhältnis früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und erhalten Sie eine Abfindung, ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre; gerechnet wird ab dem Tag, an dem Sie den Aufhebungsvertrag schließen (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
+Die Weisungen sind interne Vorgaben der Agentur für Arbeit.
+
+Angenommen, das Arbeitsverhältnis endet früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und Sie erhalten eine Abfindung. Dann ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre. Die Kündigungsfrist wird dabei ab dem Tag gerechnet, an dem Sie den Aufhebungsvertrag schließen (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
 
 Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbeitsuchend zu melden, wenn das Ende weniger als drei Monate entfernt ist (§ 38 Abs. 1 SGB III).
 
@@ -56,7 +62,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest. Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
 
-**Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden, ob die Freistellung unwiderruflich ist, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
+**Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden und ob die Freistellung unwiderruflich ist. Klären Sie auch, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
 
 **Resturlaub.** Urlaub, der wegen der Beendigung nicht mehr genommen werden kann, ist abzugelten (§ 7 Abs. 4 BUrlG). Schreiben Sie fest, wie viele Tage gewährt oder ausgezahlt werden. Auf den gesetzlichen Mindesturlaub können Sie im laufenden Arbeitsverhältnis nicht wirksam verzichten, auch nicht durch eine Klausel, er sei schon gewährt (§ 13 Abs. 1 BUrlG).
 
