@@ -56,7 +56,7 @@ The guidelines are internal instructions of the employment agency.
 
 Suppose the employment ends earlier than it would have with ordinary notice from the employer, and you receive severance. Unemployment benefit is then also suspended until the day on which the notice period would have expired. That notice period is counted from the day you conclude the termination agreement (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
 
-With a termination agreement, too, you must register as looking for work within three days if the end is less than three months away (section 38(1) SGB III).
+With a termination agreement, too, you must register as looking for work within three days if the end is fewer than three months away (section 38(1) SGB III).
 
 ## What the agreement should cover
 
@@ -86,7 +86,7 @@ With a termination agreement, too, you must register as looking for work within 
 8. Reference: agree a grade or the text.
 9. Bonus, company car, company pension, non-compete dealt with?
 10. General settlement clause: expressly exclude outstanding claims.
-11. Register as looking for work within three days if the end is less than three months away.
+11. Register as looking for work within three days if the end is fewer than three months away.
 12. Clarify tax questions with your tax adviser.
 
 ## When to get a lawyer involved

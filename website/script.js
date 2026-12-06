@@ -62,8 +62,17 @@
     try { thanks.focus({ preventScroll: true }); } catch (e) { thanks.focus(); }
     if (animate && thanks.scrollIntoView) thanks.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
   }
-  // Fehlertext steht mit anklickbarer E-Mail-Adresse und Telefonnummer im HTML; hier nur einblenden
-  function showError(animate) { if (status) { status.hidden = false; if (animate) reveal(status); } }
+  // Fehlertext steht mit anklickbarer E-Mail-Adresse und Telefonnummer im HTML; hier nur einblenden.
+  // Ausnahme: zu lange Eingabe (Server meldet „length“) bekommt einen eigenen, verständlichen Text (data-length).
+  var statusHtml = status ? status.innerHTML : '';
+  function showError(animate, code) {
+    if (!status) return;
+    var len = form && form.getAttribute('data-length');
+    if (code === 'length' && len) status.textContent = len;
+    else status.innerHTML = statusHtml;
+    status.hidden = false;
+    if (animate) reveal(status);
+  }
 
   // Rücksprung ohne JavaScript-Versand: kontakt.php leitet auf ?sent=1 bzw. ?error=… weiter
   try {
@@ -80,7 +89,7 @@
       history.replaceState(null, '', location.pathname + '#kontakt');
       if (thanks) focusLater(thanks, 'nearest');
     } else if (/[?&]error=/.test(location.search)) {
-      showError();
+      showError(false, (/[?&]error=([a-z]+)/.exec(location.search) || [])[1]);
       history.replaceState(null, '', location.pathname + '#form-status');
       if (status) focusLater(status, 'center');
     }
@@ -113,6 +122,15 @@
       el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) check(el); });
     });
     if (consent) consent.addEventListener('change', function () { if (consent.getAttribute('aria-invalid')) checkConsent(); });
+    // Nachricht: Hinweis, sobald die Höchstlänge (maxlength, = Grenze in kontakt.php) erreicht ist
+    var msg = form.querySelector('textarea[maxlength]');
+    var msgMax = document.getElementById('f-msg-max');
+    if (msg && msgMax) {
+      msg.addEventListener('input', function () {
+        var full = msg.value.length >= msg.maxLength;
+        if (full !== !!msgMax.textContent) msgMax.textContent = full ? msgMax.getAttribute('data-text') : '';
+      });
+    }
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -149,7 +167,7 @@
         .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
         .then(function (res) {
           if (res && res.ok) { form.removeAttribute('aria-busy'); showThanks(true); }
-          else { restore(); showError(true); }
+          else { restore(); showError(true, res && res.error); }
         })
         .catch(function () { restore(); showError(true); });
     });

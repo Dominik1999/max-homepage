@@ -651,10 +651,10 @@ h4, .pillar-list strong, .faq-q { text-wrap: pretty; }
 /* Warum: Überschriften ohne Zeichenbegrenzung, Zeilen per Skript ausgeglichen */
 @media (min-width: 900px) { .reasons h3 { max-width: none; font-size: clamp(1.375rem, 1.1rem + .8vw, 1.75rem); } }
 
-/* Über mich: Porträt mobil als Querformat über dem Brief */
+/* Über mich: Porträt unter 900 px höchstens 240 px breit im Hochformat (Quelle 440 px, sonst unscharf) */
 @media (max-width: 899px) {
-  .about-photo { width: 100%; }
-  .about-photo img { aspect-ratio: 3 / 2; object-position: 50% 22%; }
+  .about-photo { width: min(100%, 240px); }
+  .about-photo img { aspect-ratio: 4 / 5; object-position: 50% 18%; }
 }
 .signature .sig-role { font-size: 0.9375rem; color: var(--ink-2); margin-top: 0; }
 
@@ -873,6 +873,7 @@ h2 .hl { color: var(--hl-fg); background: var(--hl-bg); padding: 0 .06em; }
 
 /* Hero: Kasten ab 1100px näher an den Text */
 @media (min-width: 1100px) {
+  .hero-grid { align-items: center; }
   .hero-copy { grid-column: 1 / span 7; }
   .certificate { grid-column: 8 / -1; justify-self: stretch; }
 }
@@ -1052,8 +1053,6 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .crumbs li:nth-last-child(2)::after { content: none; }
 }
 
-/* Ablauf mit fünf Schritten: eine Zeile ab 1200 px */
-@media (min-width: 1200px) { .area-main .steps-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 24px; } }
 
 /* 404-Seite */
 .notfound { border-bottom: 0; padding-bottom: clamp(72px, 9vw, 128px); }
@@ -1069,7 +1068,9 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 .fee-info p { color: var(--ink-2); font-size: 0.9375rem; max-width: 34em; }
 .fee-info p + p { margin-top: .9em; }
 .fee-info .more { color: var(--ink); font-weight: 600; }
-@media (min-width: 900px) { .fee-info { padding: 40px; align-self: center; } }
+@media (min-width: 900px) { .fee-info { padding: 40px; align-self: start; } }
+.fee-info p.fee-label { font-size: 0.875rem; color: var(--muted); }
+.fee-info p.fee-label + p { margin-top: 12px; }
 .cost-more { margin-top: 20px; }
 .fee-table-wrap { margin-top: 1.25em; max-width: none; overflow-x: auto; }
 .fee-table-wrap:has(th.num) { max-width: 30rem; }
@@ -1269,7 +1270,7 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .sec.m-acc .sec-grid { gap: 0; }
   .sec.m-acc .m-acc-head { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em; text-transform: none; color: var(--ink); max-width: none; }
   .sec.m-acc .m-acc-head.sec-label { gap: 14px; }
-  .sec.m-acc .m-acc-head.sec-label::before { align-self: center; }
+  .sec.m-acc .m-acc-head.sec-label::before { align-self: flex-start; margin-top: calc(14px + .625em - 5.5px); }
   .sec.m-acc.is-folded .m-teaser, .area-main > section.m-acc.is-folded > .m-teaser {
     display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
     margin: -6px 0 6px 25px; max-width: none; cursor: pointer;
@@ -1419,10 +1420,64 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .m-strong { display: block; margin-block: .5em; font-weight: 600; color: var(--ink); }
 }
 
+/* ---------- Runde „Weg zu 10“ (06.12.2026) ---------- */
+
+/* Kostenkasten: letzte Zeile ohne Einzelwort */
+.fee-sub { text-wrap: pretty; }
+
+/* Startseite: Preis direkt unter der Einleitung, Ablauf darunter */
+.sec-body > .lead + .fees { margin-top: clamp(32px, 4vw, 48px); }
+
+/* Alle Pfeil-Links (→) gleich: fett, ohne Unterstreichung */
+.prose a.more, .sec-body p > a.more, .area-main a.more { text-decoration: none; }
+
+/* Absätze innerhalb eines Listenpunkts: Abstand wie im Fließtext */
+.services-plain li { row-gap: .75em; }
+
+/* Beschäftigte: Frist im Kopf als eigene, fette Zeile (alle Breiten) */
+.area-hero .hero-lead + .hero-lead { margin-top: 12px; }
+.hero-deadline strong { font-weight: 600; color: var(--ink); }
+
+/* Ratgeber: Autorzeile mit kleinem Porträt, Name verlinkt auf „Über mich“ */
+.byline:has(.byline-avatar) { display: flex; align-items: center; gap: 12px; }
+.byline-avatar { flex: none; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.byline a { color: inherit; text-decoration: underline; text-decoration-color: var(--field); text-underline-offset: 3px; }
+@media (hover: hover) { .byline a:hover { color: var(--accent-dk); text-decoration-color: currentColor; } }
+
+/* Formular: Hinweis bei erreichter Höchstlänge */
+.field-hint:empty { display: none; }
+.field-hint { margin-top: 6px; font-size: 0.875rem; line-height: 1.45; color: var(--ink-2); }
+
+/* Fußzeile ab 1024 px: Spalten so breit, dass kein Link umbricht */
+@media (min-width: 1024px) {
+  .foot-grid { grid-template-columns: minmax(0, 4fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 2fr); gap: 32px; }
+  .foot-brand, .foot-col:nth-child(2), .foot-col:nth-child(3), .foot-col:nth-child(4) { grid-column: auto; }
+}
+
+/* Mobil: Punkt und +/– stehen an der ersten Zeile; offene Zeile bleibt beim Scrollen oben stehen */
+@media screen and (max-width: 767px) {
+  .area-hero .hero-lead + .hero-lead { margin-top: 8px; }
+  .hero-copy:has(.hero-deadline) .hero-actions { margin-top: 24px; }
+  .area-main > section.m-acc > h2 { align-items: flex-start; }
+  .area-main > section.m-acc > h2::before { align-self: flex-start; margin-top: calc(14px + .625em - 5.5px); }
+  .sec.m-acc .m-acc-head.sec-label { align-items: flex-start; }
+  .sec.m-acc .m-acc-head > .m-acc-btn, .area-main > section.m-acc > h2 > .m-acc-btn { align-items: flex-start; padding-block: 14px; }
+  .m-acc-head > .m-acc-btn::after, .area-main > section.m-acc > h2 > .m-acc-btn::after { align-self: flex-start; margin-top: calc(.625em - 7px); }
+
+  .sec.m-acc:not(.is-folded) .sec-grid > .m-acc-head,
+  .area-main > section.m-acc:not(.is-folded) > h2 {
+    position: sticky; top: var(--head-h); z-index: 5; background: var(--bg); box-shadow: 0 1px 0 var(--rule);
+  }
+  .sec-tint.m-acc:not(.is-folded) .sec-grid > .m-acc-head { background: var(--tint); }
+  .sec.m-acc:not(.is-folded) .sec-grid > .m-acc-head.sec-label { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+  .area-main > section.m-acc:not(.is-folded) > h2 { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+}
+
 /* Telefon im Querformat: Kopfleiste scrollt mit, kleinere H1 */
 @media screen and (pointer: coarse) and (max-height: 500px) {
   html { scroll-padding-top: 16px; }
   .masthead { position: relative; }
+  .sec.m-acc .sec-grid > .m-acc-head, .area-main > section.m-acc > h2 { position: static; box-shadow: none; }
   .hero h1, .area-hero h1 { font-size: 2.5rem; }
 }
 

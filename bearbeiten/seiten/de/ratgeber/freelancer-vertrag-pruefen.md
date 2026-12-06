@@ -16,6 +16,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Nutzungsrechte reichen ohne genaue Regelung nur so weit, wie es der Vertragszweck erfordert.
 > - Vertragsstrafen und nachvertragliche Wettbewerbsverbote verdienen einen zweiten Blick.
 > - Entscheidend für die Scheinselbstständigkeit ist, wie der Vertrag gelebt wird; die Überschrift „freie Mitarbeit“ allein entscheidet nichts.
+> - **Soll der Vertrag bald unterschrieben werden?** Schicken Sie ihn mir oder rufen Sie an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Freelancer-Verträge werden oft schnell unterschrieben, weil das Projekt drängt. Gestritten wird später oft über dieselben wenigen Klauseln. Dieser Beitrag geht sie der Reihe nach durch. Er richtet sich an Freelancer und an Unternehmen, die Freelancer beauftragen; die Interessen sind oft spiegelbildlich.
 
@@ -27,7 +28,7 @@ Eine Begrenzung ist üblich und sinnvoll, etwa auf die Auftragssumme oder die De
 
 - Die Haftung für Vorsatz kann im Voraus nicht ausgeschlossen werden (§ 276 Abs. 3 BGB).
 - In vorformulierten Bedingungen (AGB) ist ein Ausschluss oder eine Begrenzung für Schäden an Leben, Körper und Gesundheit sowie für grobe Fahrlässigkeit unwirksam (§ 309 Nr. 7 BGB). Gegenüber Unternehmern gilt § 309 nicht unmittelbar. Solche Klauseln können dann aber über § 307 BGB ebenfalls unwirksam sein (§ 310 Abs. 1 Satz 2 BGB).
-- Auch die Haftung für Pflichten, auf deren Erfüllung der Vertragspartner vertrauen darf, weil sonst der Vertragszweck gefährdet ist, kann in AGB nicht beliebig begrenzt werden (§ 307 Abs. 2 Nr. 2 BGB). Eine Obergrenze sollte deshalb die typischerweise vorhersehbaren Schäden abdecken.
+- Manche Pflichten sind so zentral, dass der Vertragspartner auf ihre Erfüllung vertrauen darf, weil sonst der Vertragszweck gefährdet ist. Die Haftung dafür kann in AGB ebenfalls nicht beliebig begrenzt werden (§ 307 Abs. 2 Nr. 2 BGB). Eine Obergrenze sollte deshalb die typischerweise vorhersehbaren Schäden abdecken.
 
 Als Auftraggeber achten Sie umgekehrt darauf, dass die Begrenzung zu dem Risiko passt, das Sie tatsächlich tragen.
 

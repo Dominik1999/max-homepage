@@ -76,6 +76,10 @@ def fail(msg):
     ERRORS.append(msg)
 
 
+LAW_ACTS = ("VV RVG|SGB&nbsp;[IVX]+|SGB|BGB|ZPO|KSchG|ArbGG|RVG|BRAO|BORA|GKG|GVG|BEEG|MuSchG|BetrVG|HGB|BDG|DiszG|"
+            "TzBfG|AGG|EStG|UStG|DSGVO|GDPR|BDSG|GewO|BUrlG|EntgFG|NachwG|ArbZG|BBG|LBG|BeamtStG|VwGO|UrhG|DDG|SGB")
+
+
 def nb(text):
     """Geschützte Leerzeichen nach §/§§, Abs., Art., S., Nr., lit., englisch „section“ vor der Zahl,
     vor € und zwischen Zahl und % – nur im Text, nie in Tags."""
@@ -84,6 +88,9 @@ def nb(text):
         t = re.sub(r"\b(Abs\.|Art\.|S\.|Nr\.|lit\.) ", r"\1&nbsp;", t)
         t = re.sub(r"\b([Ss]ections?) (?=\d)", r"\1&nbsp;", t)
         t = re.sub(r"(\d) %", r"\1&nbsp;%", t)
+        t = re.sub(r"\bSGB ([IVX]+)\b", r"SGB&nbsp;\1", t)
+        t = re.sub(r"(\d[a-z]?\)?) (%s)\b" % LAW_ACTS, r"\1&nbsp;\2", t)   # „§ 4 KSchG“, „(2) KSchG“
+        t = re.sub(r"(\d) Uhr\b", r"\1&nbsp;Uhr", t)
         return t.replace(" €", "&nbsp;€")
     parts = re.split(r"(<[^>]+>)", text)
     return "".join(p if p.startswith("<") else fix(p) for p in parts)
@@ -191,6 +198,20 @@ def smart_quotes(text):
     return "".join(p if p.startswith("](") else fix(p) for p in parts)
 
 
+def byline_html(byline, lang):
+    """Autorzeile der Ratgeber: kleines Porträt, Name verlinkt auf „Über mich“ der Startseite."""
+    if not byline:
+        return ""
+    b = md_inline(byline)
+    if b.startswith("Max Englhard"):
+        about = home_of(lang) + ("#ueber-mich" if lang == "de" else "#about")
+        b += '&nbsp;· <a href="%s">%s</a>' % (about, RAHMEN[lang]["byline_about"])
+        avatar = ('<img class="byline-avatar" src="/portrait-klein.webp" alt="" width="40" height="40" '
+                  'loading="lazy" decoding="async">')
+        return '<p class="byline">%s<span>%s</span></p>' % (avatar, b)
+    return '<p class="byline">%s</p>' % b
+
+
 def render_article(meta, text, lang, url):
     R = RAHMEN[lang]
     if lang == "en":
@@ -268,7 +289,7 @@ def render_article(meta, text, lang, url):
     <div class="wrap">
       <p class="kicker area-for">{kicker}</p>
       <h1 id="area-h">{md_inline(h1)}</h1>
-      {'<p class="byline">%s</p>' % md_inline(byline) if byline else ''}
+      {byline_html(byline, lang)}
     </div>
   </section>
 
@@ -381,23 +402,24 @@ def contact_section(page):
         </div>
 
         <div class="form-wrap">
-          <form class="form" id="contact-form" action="/kontakt.php" method="POST" data-preview="{html.escape(R["f_preview"])}">
+          <form class="form" id="contact-form" action="/kontakt.php" method="POST" data-preview="{html.escape(R["f_preview"])}" data-length="{html.escape(R["f_length"])}">
             <input type="hidden" name="lang" value="{lang}">
             <div class="hp" aria-hidden="true"><label>{R["f_hp"]} <input type="text" name="fax_ref" tabindex="-1" autocomplete="off"></label></div>
             <div class="field">
               <label for="f-name">{R["f_name"]}</label>
-              <input id="f-name" type="text" name="name" autocomplete="name" required>
+              <input id="f-name" type="text" name="name" autocomplete="name" maxlength="100" required>
               <p class="field-err" id="f-name-err" hidden>{R["f_name_err"]}</p>
             </div>
             <div class="field">
               <label for="f-email">{R["f_email"]}</label>
-              <input id="f-email" type="email" name="email" autocomplete="email" required>
+              <input id="f-email" type="email" name="email" autocomplete="email" maxlength="254" required>
               <p class="field-err" id="f-email-err" hidden>{R["f_email_err"]}</p>
             </div>
             <div class="field">
               <label for="f-msg">{R["f_msg"]}</label>
-              <textarea id="f-msg" name="message" rows="6" required></textarea>
+              <textarea id="f-msg" name="message" rows="6" maxlength="5000" required></textarea>
               <p class="field-err" id="f-msg-err" hidden>{R["f_msg_err"]}</p>
+              <p class="field-hint" id="f-msg-max" role="status" data-text="{html.escape(R["f_msg_max"])}"></p>
             </div>
             <div class="check">
               <input id="f-consent" type="checkbox" name="consent" value="1" required>
@@ -475,10 +497,20 @@ def footer(page):
 
 # ------------------------------------------------------------------ Kopf (<head>) und strukturierte Daten
 
+ORG_ID = DOMAIN + "/#kanzlei"      # ein gemeinsamer Knoten für Kanzlei (DE und EN gleich)
+PERSON_ID = DOMAIN + "/#max-englhard"
+
+
+def jsonld_person(lang):
+    return {"@type": "Person", "@id": PERSON_ID, "name": "Max Englhard", "jobTitle": "Rechtsanwalt",
+            "url": DOMAIN + home_of(lang), "worksFor": {"@id": ORG_ID}}
+
+
 def jsonld_attorney(page):
     return {
         "@context": "https://schema.org",
         "@type": "Attorney",
+        "@id": ORG_ID,
         "name": "925law – Max Englhard",
         "url": DOMAIN + page["url"],
         "image": DOMAIN + RAHMEN[page["lang"]]["og_image"],
@@ -490,7 +522,7 @@ def jsonld_attorney(page):
         "knowsAbout": ["Vertragsrecht", "Wirtschaftsrecht", "AGB", "Forderungsdurchsetzung", "Arbeitsrecht",
                        "Kündigungsschutz", "Abfindung", "Aufhebungsvertrag", "Beamtenrecht",
                        "Disziplinarverfahren", "Contract law", "Employment law"],
-        "founder": {"@type": "Person", "name": "Max Englhard", "jobTitle": "Rechtsanwalt"},
+        "founder": jsonld_person(page["lang"]),
         "memberOf": {"@type": "Organization", "name": "Rechtsanwaltskammer Berlin"},
         "address": {"@type": "PostalAddress", "streetAddress": "Kaiserkorso 2", "postalCode": "12101",
                     "addressLocality": "Berlin", "addressCountry": "DE"},
@@ -531,9 +563,9 @@ def jsonld_article(page, h1):
         "@context": "https://schema.org", "@type": "Article", "headline": h1,
         "description": page["meta"]["beschreibung"], "inLanguage": page["lang"],
         "mainEntityOfPage": DOMAIN + page["url"],
-        "author": {"@type": "Person", "name": "Max Englhard", "jobTitle": "Rechtsanwalt",
-                   "url": DOMAIN + home_of(page["lang"])},
-        "publisher": {"@type": "Organization", "name": "925law", "url": DOMAIN + home_of(page["lang"])},
+        "author": jsonld_person(page["lang"]),
+        "publisher": {"@id": ORG_ID, "@type": "Attorney", "name": "925law – Max Englhard",
+                      "url": DOMAIN + home_of(page["lang"])},
         "image": DOMAIN + RAHMEN[page["lang"]]["og_image"],
     }
     published = page["meta"].get("veroeffentlicht") or ARTICLE_PUBLISHED_DEFAULT
@@ -668,6 +700,8 @@ def render(page):
 '''
     else:
         body = page["source"].rstrip("\n") + "\n"
+    body = re.sub(r'(<p class="kicker[^"]*">)(.*?)(</p>)',
+                  lambda m: m.group(1) + m.group(2).replace(" · ", " ·&nbsp;") + m.group(3), body)
     if page["kind"] != "legal":
         body = nb(toc_details(body))
     else:
@@ -685,7 +719,7 @@ def render(page):
     return out
 
 
-VERSIONED = (".css", ".js", ".webp")
+VERSIONED = (".css", ".js", ".webp", ".svg", ".png")
 
 
 def version_assets(out):
@@ -697,7 +731,15 @@ def version_assets(out):
             fail("Datei fehlt in website/: %s" % path)
             return m.group(0)
         return '%s="/%s?v=%s"' % (attr, path, hashlib.sha256(f.read_bytes()).hexdigest()[:10])
-    return re.sub(r'(href|src)="/([\w./-]+(?:%s))"' % "|".join(re.escape(x) for x in VERSIONED), stamp, out)
+    out = re.sub(r'(href|src)="/([\w./-]+(?:%s))"' % "|".join(re.escape(x) for x in VERSIONED), stamp, out)
+    # Vorschaubilder (og:image, JSON-LD „image“) mit voller Adresse
+    def stamp_abs(m):
+        f = OUT / m.group(2)
+        if not f.is_file():
+            fail("Datei fehlt in website/: %s" % m.group(2))
+            return m.group(0)
+        return '%s/%s?v=%s' % (m.group(1), m.group(2), hashlib.sha256(f.read_bytes()).hexdigest()[:10])
+    return re.sub(r'(%s)/(og-[\w-]+\.png)(?![?\w])' % re.escape(DOMAIN), stamp_abs, out)
 
 
 def visible_text(out):

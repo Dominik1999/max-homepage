@@ -16,7 +16,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Unterschreiben Sie in den ersten Tagen nichts außer einer bloßen Empfangsbestätigung.
 > - Prüfen Sie die Form: Eine Kündigung per E-Mail, WhatsApp, Fax oder als Scan ist unwirksam.
 > - Sammeln Sie Ihre Unterlagen und lassen Sie die Kündigung früh prüfen, solange alle Optionen offen sind.
-> - **Die Frist läuft ab Zugang.** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
+> - **Die Frist läuft ab dem Tag, an dem die Kündigung bei Ihnen ankommt.** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Eine Kündigung trifft die meisten Menschen unvorbereitet. Wer das Schreiben erst einmal liegen lässt, verliert Zeit, die das Gesetz knapp bemisst. Dieser Beitrag zeigt, was Sie in der ersten Woche erledigen sollten.
 
@@ -24,7 +24,7 @@ Eine Kündigung trifft die meisten Menschen unvorbereitet. Wer das Schreiben ers
 
 Wer geltend machen will, dass eine Kündigung unwirksam ist, muss innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung Klage beim Arbeitsgericht erheben (§ 4 Satz 1 KSchG). Versäumen Sie die Frist, gilt die Kündigung als von Anfang an wirksam (§ 7 KSchG). Eine verspätete Klage ist nur ausnahmsweise möglich, etwa wenn Sie trotz aller zumutbaren Sorgfalt verhindert waren (§ 5 KSchG).
 
-Zugegangen ist die Kündigung, wenn sie so in Ihren Bereich gelangt ist, dass Sie unter normalen Umständen davon Kenntnis nehmen können (§ 130 Abs. 1 BGB; BAG, Urteil vom 22. August 2019, 2 AZR 111/19). Bei einer persönlichen Übergabe ist das sofort der Fall. Bei einem Einwurf in Ihren Briefkasten zählt der Zeitpunkt, zu dem nach der Verkehrsanschauung mit der nächsten Leerung zu rechnen ist. Ob Sie den Brief sofort öffnen oder gerade verreist sind, spielt grundsätzlich keine Rolle.
+Zugegangen ist die Kündigung, wenn sie so in Ihren Bereich gelangt ist, dass Sie unter normalen Umständen davon Kenntnis nehmen können (§ 130 Abs. 1 BGB; BAG, Urteil vom 22. August 2019, 2 AZR 111/19). Bei einer persönlichen Übergabe ist das sofort der Fall. Bei einem Einwurf in Ihren Briefkasten zählt der Zeitpunkt, zu dem man üblicherweise mit der nächsten Leerung rechnen muss. Ob Sie den Brief sofort öffnen oder gerade verreist sind, spielt grundsätzlich keine Rolle.
 
 Waren Sie wegen einer Abwesenheit trotz aller zumutbaren Sorgfalt an einer rechtzeitigen Klage gehindert, muss das Gericht die Klage auf Antrag nachträglich zulassen. Der Antrag ist nur innerhalb von zwei Wochen nach Wegfall des Hindernisses zulässig (§ 5 Abs. 1 und 3 KSchG).
 
@@ -58,7 +58,7 @@ Ob das Angebot gut ist, lässt sich erst nach Prüfung der Kündigung beurteilen
 
 ## 4. Die Form prüfen
 
-Eine Kündigung des Arbeitsverhältnisses bedarf der Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Sie braucht also ein Papier mit eigenhändiger Unterschrift (§ 126 Abs. 1 BGB). Eine E-Mail, eine Nachricht im Messenger, ein Fax oder eine Kopie reichen nicht.
+Eine Kündigung des Arbeitsverhältnisses braucht die Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Sie braucht also ein Papier mit eigenhändiger Unterschrift (§ 126 Abs. 1 BGB). Eine E-Mail, eine Nachricht im Messenger, ein Fax oder eine Kopie reichen nicht.
 
 Hat ein Bevollmächtigter für den Arbeitgeber unterschrieben und liegt keine Original-Vollmacht bei, können Sie die Kündigung aus diesem Grund zurückweisen. Das muss unverzüglich geschehen, also innerhalb weniger Tage (§ 174 BGB). Die Zurückweisung ist ausgeschlossen, wenn der Arbeitgeber Sie vorher über die Bevollmächtigung informiert hatte (§ 174 Satz 2 BGB). Ob das der Fall war, etwa bei einer Personalleitung, prüfe ich im Einzelfall.
 
@@ -66,7 +66,7 @@ Hat ein Bevollmächtigter für den Arbeitgeber unterschrieben und liegt keine Or
 
 Gibt es in Ihrem Betrieb einen Betriebsrat, muss er vor jeder Kündigung angehört werden. Eine Kündigung ohne Anhörung ist unwirksam (§ 102 Abs. 1 BetrVG). Ob die Anhörung stattgefunden hat und ordnungsgemäß war, sehen Sie dem Kündigungsschreiben meist nicht an.
 
-Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen der Arbeitgeber eine Abschrift der Stellungnahme mit der Kündigung zuleiten (§ 102 Abs. 4 BetrVG).
+Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen der Arbeitgeber eine Abschrift der Stellungnahme zusammen mit der Kündigung geben (§ 102 Abs. 4 BetrVG).
 
 Für einige Gruppen gilt besonderer Schutz.
 
@@ -92,7 +92,7 @@ Für eine belastbare Einschätzung brauche ich in der Regel:
 
 ## 7. Kosten realistisch einplanen {m: Erstgespräch 225 € inkl. USt.; 1. Instanz: jede Seite zahlt selbst}
 
-Im ersten Rechtszug vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten selbst, auch wer gewinnt (§ 12a Abs. 1 ArbGG). Das sollten Sie bei der Entscheidung berücksichtigen. Eine Rechtsschutzversicherung mit Arbeitsrechtsbaustein kann diese Kosten übernehmen; fragen Sie früh nach einer Deckungszusage.
+In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten selbst, auch wer gewinnt (§ 12a Abs. 1 ArbGG). Das sollten Sie bei der Entscheidung berücksichtigen. Eine Rechtsschutzversicherung, die Arbeitsrecht einschließt, kann diese Kosten übernehmen. Fragen Sie früh, ob sie zahlt (Deckungszusage).
 
 ## Checkliste: die erste Woche
 

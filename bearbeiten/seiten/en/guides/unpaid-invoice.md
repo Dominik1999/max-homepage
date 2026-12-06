@@ -16,6 +16,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%. So default interest between businesses for that period is 10.52% a year.
 > - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable court order if the client doesn't object.
 > - Most claims become time-barred three years after the end of the year in which they arose. **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
+> - **Is the claim about to become time-barred at year end?** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If not, the steps towards an enforceable title (a court order you can enforce), such as an enforcement order or a judgment, are clearly laid down.
 
@@ -54,7 +55,7 @@ The court does not check whether the claim exists (section 692(1) no. 2 ZPO). Th
 How it works:
 
 1. **Payment order (_Mahnbescheid_):** the court serves it on the debtor. The debtor has two weeks to pay or object (section 692(1) no. 3 ZPO). An objection (_Widerspruch_) is possible as long as no enforcement order has been issued (section 694(1) ZPO).
-2. **Enforcement order (_Vollstreckungsbescheid_):** if the debtor does not object, you apply for the enforcement order (section 699 ZPO), at the latest within six months of service of the payment order (section 701 ZPO). It has the same effect as a provisionally enforceable default judgment (section 700(1) ZPO) and is an enforceable title (section 794(1) no. 4 ZPO). The debtor can file an objection (_Einspruch_) against it within two weeks (sections 700(1), 339(1) ZPO).
+2. **Enforcement order (_Vollstreckungsbescheid_):** if the debtor does not object, you apply for the enforcement order (section 699 ZPO). You must do so within six months of service of the payment order (section 701 ZPO). It has the same effect as a provisionally enforceable default judgment (section 700(1) ZPO) and is an enforceable title (section 794(1) no. 4 ZPO). The debtor can file an objection (_Einspruch_) against it within two weeks (sections 700(1), 339(1) ZPO).
 3. **Objection to the payment order or the enforcement order:** after an objection to the payment order, the case is transferred to the competent court on the application of either party (section 696(1) ZPO). After an objection to the enforcement order, this happens automatically (section 700(3) ZPO). You then have to substantiate your claim as in a lawsuit.
 
 The court payment order procedure is not available if the claim depends on a counter-performance that has not yet been rendered (section 688(2) no. 2 ZPO). If you fully expect the client to raise objections, filing a lawsuit straight away is often the shorter route.

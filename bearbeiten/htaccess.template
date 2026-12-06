@@ -30,7 +30,7 @@ AddDefaultCharset UTF-8
 <FilesMatch "\.txt$">
   Require all denied
 </FilesMatch>
-<FilesMatch "^(robots\.txt|OFL-[A-Za-z-]+\.txt)$">
+<FilesMatch "^(robots\.txt|security\.txt|OFL-[A-Za-z-]+\.txt)$">
   Require all granted
 </FilesMatch>
 <FilesMatch "^\.(?!well-known)">

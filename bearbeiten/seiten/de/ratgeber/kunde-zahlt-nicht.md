@@ -6,7 +6,7 @@ nav: ratgeber
 rubrik: Geschäftsleben
 stand: 2026-12-01
 ---
-# Kunde zahlt nicht: von der Mahnung zum Titel
+# Kunde zahlt nicht: Ihre Schritte von der Mahnung bis zum Gericht
 
 Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
@@ -16,6 +16,7 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben. Der Verzugszins im Geschäftsverkehr beträgt für diesen Zeitraum also 10,52 % pro Jahr.
 > - Der gerichtliche Mahnbescheid ist ein günstiger Weg zum Vollstreckungstitel, wenn der Kunde nicht widerspricht.
 > - Die meisten Forderungen verjähren in drei Jahren ab Jahresende. **Am 31. Dezember jedes Jahres verjähren in der Regel die Forderungen, die drei Jahre zuvor entstanden sind.**
+> - **Droht die Verjährung zum Jahresende?** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Eine offene Rechnung ist für Selbstständige und kleine Unternehmen schnell ein Liquiditätsproblem. Mit einem klaren Ablauf lässt sich vieles ohne Gericht lösen. Wenn nicht, sind die Schritte bis zum Vollstreckungstitel, etwa einem Vollstreckungsbescheid oder Urteil, klar geregelt.
 
@@ -53,13 +54,13 @@ So läuft es ab:
 
 1. **Mahnbescheid:** Das Gericht stellt ihn dem Schuldner zu. Er hat zwei Wochen Zeit, zu zahlen oder zu widersprechen (§ 692 Abs. 1 Nr. 3 ZPO). Möglich ist ein Widerspruch, solange kein Vollstreckungsbescheid verfügt ist (§ 694 Abs. 1 ZPO).
 2. **Vollstreckungsbescheid:** Widerspricht der Schuldner nicht, beantragen Sie den Vollstreckungsbescheid (§ 699 ZPO), spätestens innerhalb von sechs Monaten ab Zustellung des Mahnbescheids (§ 701 ZPO). Er steht einem vorläufig vollstreckbaren Versäumnisurteil gleich (§ 700 Abs. 1 ZPO) und ist ein Vollstreckungstitel (§ 794 Abs. 1 Nr. 4 ZPO). Gegen ihn ist binnen zwei Wochen Einspruch möglich (§§ 700 Abs. 1, 339 Abs. 1 ZPO).
-3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO). Nach einem Einspruch geschieht das von Amts wegen (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
+3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO). Nach einem Einspruch geschieht das automatisch (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
 
 Das Mahnverfahren findet nicht statt, wenn die Forderung von einer noch nicht erbrachten Gegenleistung abhängt (§ 688 Abs. 2 Nr. 2 ZPO). Rechnen Sie fest mit Einwänden des Kunden, ist oft die direkte Klage der kürzere Weg.
 
 ## Schritt 5: Klage
 
-Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht (§ 71 Abs. 1 GVG). Vor dem Landgericht herrscht Anwaltszwang (§ 78 Abs. 1 ZPO). Wer den Prozess verliert, trägt grundsätzlich die Gerichtskosten und die gesetzlichen Anwaltskosten beider Seiten (§ 91 ZPO).
+Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht (§ 71 Abs. 1 GVG). Vor dem Landgericht müssen Sie sich anwaltlich vertreten lassen (§ 78 Abs. 1 ZPO). Wer den Prozess verliert, trägt grundsätzlich die Gerichtskosten und die gesetzlichen Anwaltskosten beider Seiten (§ 91 ZPO).
 
 Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Ein Urteil zu Ihren Gunsten ist ein Vollstreckungstitel, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
 
@@ -76,7 +77,7 @@ Die Hemmung endet sechs Monate, nachdem das Verfahren beendet ist oder, wenn nie
 1. Fälligkeit und Zugang der Rechnung dokumentieren.
 2. Verzug klären: Mahnung, Kalenderdatum oder 30-Tage-Regel.
 3. Mahnung mit kurzer Frist, beweisbar zustellen.
-4. Zinsen (B2B 9 Prozentpunkte über Basiszins) und 40 € Pauschale berechnen.
+4. Zinsen (unter Unternehmern 9 Prozentpunkte über dem Basiszinssatz) und 40 € Pauschale berechnen.
 5. Einwände des Kunden prüfen: Mängel, Abnahme, Gegenforderungen?
 6. Letzte Zahlungsaufforderung, gegebenenfalls anwaltlich.
 7. Mahnbescheid beantragen oder direkt klagen.

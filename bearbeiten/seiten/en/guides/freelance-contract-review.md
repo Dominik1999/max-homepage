@@ -16,6 +16,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Without precise provisions, rights of use only extend as far as the purpose of the contract requires.
 > - Contractual penalties and post-contractual non-competes deserve a second look.
 > - What decides false self-employment is how the work is actually done in practice; the heading "freelance work" alone decides nothing.
+> - **Due to sign soon?** Send it to me or call: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 Freelance contracts are often signed quickly because the project is pressing. The disputes come later, and they are often about the same few clauses. This guide goes through them one by one. It is aimed at freelancers and at businesses that engage freelancers; their interests are often mirror images of each other.
 
@@ -27,7 +28,7 @@ A limitation is common and sensible, for example to the contract value or to the
 
 - Liability for intent cannot be excluded in advance (section 276(3) BGB).
 - In pre-formulated terms (standard terms and conditions), an exclusion or limitation for injury to life, body or health and for gross negligence is invalid (section 309 no. 7 BGB). Section 309 does not apply directly to contracts with businesses. But such clauses can then also be invalid under section 307 BGB (section 310(1) sentence 2 BGB).
-- Liability for duties the other party must be able to rely on, because otherwise the purpose of the contract is at risk, cannot be limited at will in standard terms either (section 307(2) no. 2 BGB). A cap should therefore cover the typically foreseeable losses.
+- Some duties are so central that the other party must be able to rely on them, or the purpose of the contract is at risk. Liability for these cannot be limited at will in standard terms either (section 307(2) no. 2 BGB). A cap should therefore cover the typically foreseeable losses.
 
 As a client, you should conversely make sure that the limitation matches the risk you actually bear.
 

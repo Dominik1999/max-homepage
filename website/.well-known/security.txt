@@ -1,0 +1,4 @@
+Contact: mailto:kontakt@925law.de
+Expires: 2027-12-06T23:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://925law.de/.well-known/security.txt

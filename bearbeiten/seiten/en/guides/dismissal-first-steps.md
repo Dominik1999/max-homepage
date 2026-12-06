@@ -12,7 +12,7 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 
 > **Key points**
 > - You can only challenge a dismissal by filing a claim with the labour court **within three weeks of receiving it**. After that, it is as a rule treated as valid.
-> - Register as looking for work with the employment agency (_Agentur für Arbeit_) **within three days** if less than three months remain until your employment ends.
+> - Register as looking for work with the employment agency (_Agentur für Arbeit_) **within three days** if fewer than three months remain until your employment ends.
 > - In the first few days, sign nothing except a plain acknowledgement of receipt.
 > - Check the form: a dismissal by email, WhatsApp, fax or as a scan is invalid.
 > - Gather your documents and have the dismissal reviewed early, while all options are still open.
@@ -24,7 +24,7 @@ A dismissal catches most people unprepared. If you leave the letter in a drawer 
 
 If you want to argue that a dismissal is invalid, you must file a claim with the labour court (_Arbeitsgericht_). You must do so within three weeks of receiving the written notice (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is deemed valid from the outset (section 7 KSchG). A late claim is only possible in exceptional cases, for example if you were prevented from filing despite taking all reasonable care (section 5 KSchG).
 
-The dismissal counts as received once it has reached your sphere in such a way that you could, under normal circumstances, take note of it (section 130(1) BGB; Federal Labour Court, judgment of 22 August 2019, 2 AZR 111/19). If it is handed to you in person, that is immediate. If it is put through your letterbox, what counts is when you could normally be expected to check your letterbox next. Whether you open the letter straight away or happen to be away is in principle irrelevant.
+A dismissal counts as received once it has reached you in a way that would normally let you take note of it (section 130(1) BGB; Federal Labour Court, judgment of 22 August 2019, 2 AZR 111/19). If it is handed to you in person, that is immediate. If it is put through your letterbox, what counts is when you could normally be expected to check your letterbox next. Whether you open the letter straight away or happen to be away is in principle irrelevant.
 
 If an absence prevented you from filing in time despite all reasonable care, the court must admit the claim late on application. The application must be made within two weeks of the obstacle ending (section 5(1) and (3) KSchG).
 
@@ -40,7 +40,7 @@ Do not rely on these exceptions. Always count on three weeks from receipt.
 
 ## 2. Register with the employment agency
 
-Whether or not you intend to challenge the dismissal, you must register as looking for work. The obligation applies no later than three months before your employment ends. If there are less than three months between the dismissal and the end of your employment, you have three days from learning of it (section 38(1) SGB III). This expressly also applies if you go to court (section 38(1) sentence 3 SGB III).
+Whether or not you intend to challenge the dismissal, you must register as looking for work. The obligation applies no later than three months before your employment ends. If there are fewer than three months between the dismissal and the end of your employment, you have three days from learning of it (section 38(1) SGB III). This expressly also applies if you go to court (section 38(1) sentence 3 SGB III).
 
 If you register late, you risk a one-week suspension of unemployment benefit. The period for which you receive benefit is also shortened by those days (section 159(1) sentence 2 no. 9 and (6), section 148(1) no. 3 SGB III).
 

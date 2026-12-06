@@ -77,7 +77,7 @@ if (isset($_POST['fill_ms']) && ctype_digit((string)$_POST['fill_ms']) && (int)$
 $str     = function ($k) { return is_string($_POST[$k] ?? null) ? trim($_POST[$k]) : ''; };
 $name    = $str('name');
 $email   = $str('email');
-$message = $str('message');
+$message = str_replace(["\r\n", "\r"], "\n", $str('message'));   // Zeilenumbruch = 1 Zeichen, wie maxlength im Browser
 $consent = !empty($_POST['consent']);
 
 if ($name === '' || $message === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
@@ -180,10 +180,12 @@ $T = [
     'greet0'  => 'Guten Tag,',
     'p1'      => 'vielen Dank für Ihre Nachricht, sie ist bei mir angekommen. Ich melde mich in der Regel innerhalb eines Arbeitstags unter dieser E-Mail-Adresse.',
     'p2'      => 'Läuft eine Frist, rufen Sie mich bitte an: {TEL}.',
+    'p_docs'  => 'Damit ich Ihre Sache schnell einschätzen kann, schicken Sie mir bitte als Antwort auf diese E-Mail die wichtigsten Unterlagen, etwa die Kündigung, den Vertrag, die Rechnung oder das Schreiben der Gegenseite. Nennen Sie mir dabei jede Frist, die Sie kennen.',
+    'p_fee'   => 'Das Erstgespräch kostet 225 € inkl. USt. Beauftragen Sie mich danach in derselben Sache, rechne ich den Betrag voll an.',
     'tel'     => '030 75003173',
     'p3'      => 'Bitte beachten Sie: Diese automatische Bestätigung ist noch keine Rechtsberatung. Eine rechtliche Einschätzung erhalten Sie erst, nachdem ich Ihr Anliegen persönlich geprüft habe.',
     'signoff' => 'Mit freundlichen Grüßen',
-    'auto'    => 'Diese E-Mail wurde automatisch erzeugt. Unterlagen wie Verträge oder Schreiben können Sie mir als Antwort auf diese E-Mail schicken. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.',
+    'auto'    => 'Diese E-Mail wurde automatisch erzeugt. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.',
     'phone'   => 'Telefon',
     'imprint' => 'Impressum',
     'impUrl'  => 'https://925law.de/de/impressum.html',
@@ -192,14 +194,16 @@ $T = [
     'label'   => 'English',
     'below'   => 'English version below.',
     'subject' => 'Your message to 925law',
-    'greet'   => 'Hello {NAME},',
+    'greet'   => 'Dear {NAME},',
     'greet0'  => 'Hello,',
-    'p1'      => 'Thank you for your enquiry. Your message has been received. I will usually get back to you at this email address within one business day.',
+    'p1'      => 'Thank you for your enquiry. It has reached me, and I will usually reply to this email address within one business day.',
     'p2'      => 'If a deadline is running, please call me: {TEL}.',
+    'p_docs'  => 'To help me assess your matter quickly, please reply to this email with the key documents, such as the notice of dismissal, the contract, the invoice or the other side’s letter, and tell me about any deadline you know of.',
+    'p_fee'   => 'The first consultation costs €225 incl. VAT and is credited in full if you then instruct me in the same matter.',
     'tel'     => '+49 30 75003173',
     'p3'      => 'Please note: this automated confirmation is not legal advice. You will only receive a legal assessment once I have personally reviewed your matter.',
     'signoff' => 'Kind regards',
-    'auto'    => 'This is an automated confirmation. You can send me documents such as contracts or letters by replying to this email. If you did not submit a message via 925law.de, please ignore this email.',
+    'auto'    => 'This is an automated confirmation. If you did not submit a message via 925law.de, please ignore this email.',
     'phone'   => 'Phone',
     'imprint' => 'Legal notice (Impressum)',
     'impUrl'  => 'https://925law.de/impressum.html',
@@ -222,6 +226,8 @@ foreach ($order as $i => $l) {
     ($greetName !== '' ? str_replace('{NAME}', $greetName, $t['greet']) : $t['greet0']) . "\n\n" .
     $t['p1'] . "\n\n" .
     str_replace('{TEL}', $t['tel'], $t['p2']) . "\n\n" .
+    $t['p_docs'] . "\n\n" .
+    $t['p_fee'] . "\n\n" .
     $t['p3'] . "\n\n" .
     $t['signoff'] . "\nMax Englhard\nRechtsanwalt\n\n" .
     $t['auto'] . "\n";
@@ -257,6 +263,8 @@ foreach ($order as $i => $l) {
     '<p style="' . $pStyle . '">' . ($greetName !== '' ? str_replace('{NAME}', $nameHtml, htmlspecialchars($t['greet'], ENT_QUOTES, 'UTF-8')) : htmlspecialchars($t['greet0'], ENT_QUOTES, 'UTF-8')) . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p1'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . 'font-weight:bold;">' . str_replace('{TEL}', $tel, htmlspecialchars($t['p2'], ENT_QUOTES, 'UTF-8')) . '</p>' .
+    '<p style="' . $pStyle . '">' . htmlspecialchars($t['p_docs'], ENT_QUOTES, 'UTF-8') . '</p>' .
+    '<p style="' . $pStyle . '">' . htmlspecialchars($t['p_fee'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p3'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['signoff'], ENT_QUOTES, 'UTF-8') . '<br>Max Englhard<br>Rechtsanwalt</p>' .
     '<p style="' . $smallP . 'color:#888888;">' . htmlspecialchars($t['auto'], ENT_QUOTES, 'UTF-8') . '</p>' .

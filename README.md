@@ -28,6 +28,7 @@ Jede Seite außer Impressum, Datenschutz und `/404.html` endet mit dem Kontaktfo
 Kontaktformular: Mit JavaScript sendet `script.js` per `fetch` und zeigt Lade-, Erfolgs- und Fehlerzustand.
 Ohne JavaScript prüft der Browser die Pflichtfelder, `kontakt.php` leitet auf die Seite zurück, von der das Formular
 kam (`?sent=1#form-thanks` bzw. `?error=…#form-status`), und das CSS blendet die Meldung über `:target` ein.
+Längengrenzen: `maxlength` an den Feldern (Name 100, E-Mail 254, Nachricht 5.000 Zeichen) entspricht `$MAX_*` in `kontakt.php`; ist die Nachricht voll, erscheint ein Hinweis, und ein Serverfehler `length` bekommt einen eigenen Text (`f_msg_max`, `f_length` in `rahmen.json`).
 Rate-Limit: `kontakt.php` speichert die gehashte IP in `~/tmp/925law-rl/` (ersatzweise im gesperrten Ordner
 `public_html/.925law-rl/`); der tägliche Cronjob löscht Dateien älter als 24 Stunden. Daraus folgt die Frist
 „spätestens 48 Stunden“ in der Datenschutzerklärung (Ziffer 5): Cronjob deshalb in der konsoleH täglich laufen lassen.
@@ -53,6 +54,7 @@ Aufbau: `multipart/related` mit `multipart/alternative` (Text + HTML, beide Base
 | `website/script.js` | **Einziges Script**: Menü, Kontaktformular (Prüfung, Versand per `fetch`, Lade-/Erfolgs-/Fehlerzustand, `fill_ms`), Inhaltsverzeichnis, aufklappbare Blöcke. Wird direkt bearbeitet. |
 | `website/fonts.css`, `website/fonts/` | Selbst gehostete Schriften (Archivo, IBM Plex Sans). |
 | `website/portrait-sw.webp`, `website/portrait-klein.webp` | Porträt in „Über mich“ und rundes Foto im Steckbrief der Startseite (192 × 192). |
+| `website/.well-known/security.txt` | Kontakt für Sicherheitsmeldungen (RFC 9116). Feld `Expires` (zurzeit 2027-12-06) vor Ablauf um ein Jahr verlängern. `.htaccess` gibt die Datei frei. |
 | `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + zweisprachige Eingangsbestätigung mit Logo. Eigenständig, direkt bearbeiten. |
 | `bearbeiten/fetch_fonts.py` | Lädt die Schriftdateien nach und prüft ihre Prüfsummen. Nur nötig, falls `website/fonts/` je leer ist. |
 | `bearbeiten/build_og.py` | Erzeugt die Vorschaubilder für geteilte Links (`website/og-925law-de.png`, `og-925law-en.png`, 1200 × 630) im Koralle-Design; Texte stehen oben im Skript, Farben kommen aus `site.css`. Braucht pillow, fonttools, brotli, uharfbuzz (Anleitung im Skript). Danach `build_site.py`. |

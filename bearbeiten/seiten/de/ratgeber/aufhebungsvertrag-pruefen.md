@@ -35,7 +35,7 @@ Beides sind Notlösungen. Praktisch heißt das: Unterschreiben Sie nicht im erst
 
 ## Die Form des Vertrags
 
-Ein Aufhebungsvertrag bedarf der Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Beide Seiten müssen dieselbe Urkunde eigenhändig unterschreiben, oder jede Seite unterschreibt das für die andere bestimmte gleichlautende Exemplar (§ 126 Abs. 2 BGB). Eine Einigung per E-Mail beendet das Arbeitsverhältnis nicht.
+Ein Aufhebungsvertrag braucht die Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Beide Seiten unterschreiben eigenhändig dasselbe Dokument. Alternativ gibt es zwei gleichlautende Exemplare, und jede Seite unterschreibt das Exemplar, das die andere Seite bekommt (§ 126 Abs. 2 BGB). Eine Einigung per E-Mail beendet das Arbeitsverhältnis nicht.
 
 ## Sperrzeit und Arbeitslosengeld
 
@@ -60,7 +60,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Beendigungsdatum.** Im Regelfall das Datum, zu dem auch eine ordentliche Kündigung gewirkt hätte (siehe oben).
 
-**Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest. Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
+**Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest (ob die Abfindung auch Ihren Erben zusteht). Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
 
 **Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden und ob die Freistellung unwiderruflich ist. Klären Sie auch, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
 
