@@ -84,7 +84,7 @@ Eine Disziplinarverfügung ist nicht unbedingt das letzte Wort der Behörde. Hö
 
 Im Widerspruchsbescheid darf die Verfügung nicht zu Ihrem Nachteil geändert werden (§ 42 Abs. 2 Satz 1 BDG). Die Befugnis zur Verschärfung nach § 35 Abs. 3 BDG bleibt davon allerdings unberührt.
 
-**Berlin.** Ein Widerspruchsverfahren findet nicht statt (§ 42 DiszG). Für das gerichtliche Verfahren gilt Teil 4 des BDG in einer älteren Fassung, Stand Juni 2020 (§ 41 DiszG). Gegen eine Disziplinarverfügung klagen Sie deshalb direkt beim Verwaltungsgericht, innerhalb eines Monats nach Bekanntgabe (§ 52 Abs. 2 BDG in dieser Fassung, § 74 Abs. 1 Satz 2 VwGO).
+**Berlin.** Ein Widerspruchsverfahren findet nicht statt (§ 42 DiszG). Für das gerichtliche Verfahren gilt Teil 4 des BDG in einer älteren Fassung, Stand Juni 2020 (§ 41 DiszG). Gegen eine Disziplinarverfügung klagen Sie deshalb direkt beim Verwaltungsgericht. Weil es kein Widerspruchsverfahren gibt, läuft die Klagefrist von einem Monat ab Bekanntgabe der Verfügung (§ 74 Abs. 1 Satz 2 VwGO).
 
 Die Fristen beginnen nur mit einer ordnungsgemäßen Rechtsbehelfsbelehrung. Fehlt sie oder ist sie falsch, gilt grundsätzlich eine Jahresfrist (§ 58 VwGO). Verlassen Sie sich nicht darauf und rechnen Sie immer mit einem Monat.
 

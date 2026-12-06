@@ -69,7 +69,7 @@ Bear the costs in mind too: at first instance, each side pays its own lawyer, ev
 
 ## The rule of thumb and its limits {m: Half a month's salary per year as a rough guide}
 
-Half a month's gross salary per year of service is often quoted as a rough guide. The statute uses the same factor, but only for an offer under section 1a KSchG. For negotiated severance it is neither a floor nor a ceiling.
+Half a month's gross salary per year of service is often quoted as a rough guide. The statute uses the same factor, but only for an offer under section 1a KSchG. For negotiated severance it is neither a floor nor a ceiling. You have no right to exactly this amount, and you do not have to settle for it either. Good negotiation can often achieve more.
 
 Depending on the circumstances, the result can be well above or below it. If the dismissal is clearly invalid, you have more room to negotiate. If the Dismissal Protection Act does not apply to you, you usually have little leverage.
 

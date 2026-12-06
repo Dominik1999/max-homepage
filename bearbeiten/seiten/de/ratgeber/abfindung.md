@@ -69,7 +69,7 @@ Beachten Sie auch die Kosten: In der ersten Instanz trägt jede Seite ihre Anwal
 
 ## Die Faustformel und ihre Grenzen {m: Ein halbes Monatsgehalt pro Jahr als grobe Orientierung}
 
-Als grobe Orientierung wird oft ein halbes Bruttomonatsgehalt pro Beschäftigungsjahr genannt. Diesen Faktor nennt auch das Gesetz, allerdings nur für das Angebot nach § 1a KSchG. Für eine verhandelte Abfindung ist er weder Untergrenze noch Obergrenze.
+Als grobe Orientierung wird oft ein halbes Bruttomonatsgehalt pro Beschäftigungsjahr genannt. Diesen Faktor nennt auch das Gesetz, allerdings nur für das Angebot nach § 1a KSchG. Für eine verhandelte Abfindung ist er weder Untergrenze noch Obergrenze. Sie haben weder ein Recht auf genau diesen Betrag, noch müssen Sie sich damit zufriedengeben. Mit guter Verhandlung lässt sich oft mehr erreichen.
 
 Je nach Lage kann das Ergebnis deutlich darüber oder darunter liegen. Ist die Kündigung erkennbar unwirksam, haben Sie mehr Spielraum. Gilt das Kündigungsschutzgesetz für Sie nicht, haben Sie meist wenig in der Hand.
 

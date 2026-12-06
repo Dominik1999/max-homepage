@@ -84,7 +84,7 @@ An action in the administrative court must then be brought within one month of s
 
 The objection decision may not change the order to your disadvantage (section 42(2) sentence 1 BDG). The power to make it harsher under section 35(3) BDG remains unaffected, however.
 
-**Berlin.** There are no objection proceedings (section 42 DiszG). The court proceedings are governed by Part 4 of the BDG in an older version, as it stood in June 2020 (section 41 DiszG). You therefore bring an action against a disciplinary order directly in the administrative court, within one month of notification (section 52(2) BDG in that version, section 74(1) sentence 2 VwGO).
+**Berlin.** There are no objection proceedings (section 42 DiszG). The court proceedings are governed by Part 4 of the BDG in an older version, as it stood in June 2020 (section 41 DiszG). You therefore bring an action against a disciplinary order directly in the administrative court. As there are no objection proceedings, the one-month deadline for the action runs from notification of the order (section 74(1) sentence 2 VwGO).
 
 The deadlines only start to run if you were properly informed of your right to challenge the decision. If that information is missing or wrong, a one-year deadline generally applies (section 58 VwGO). Do not rely on this; always assume one month.
 
