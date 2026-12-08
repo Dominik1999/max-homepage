@@ -701,7 +701,7 @@ def render(page):
     else:
         body = page["source"].rstrip("\n") + "\n"
     body = re.sub(r'(<p class="kicker[^"]*">)(.*?)(</p>)',
-                  lambda m: m.group(1) + m.group(2).replace(" · ", " ·&nbsp;") + m.group(3), body)
+                  lambda m: m.group(1) + m.group(2).replace(" · ", "&nbsp;· ") + m.group(3), body)
     if page["kind"] != "legal":
         body = nb(toc_details(body))
     else:

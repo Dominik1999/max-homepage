@@ -187,7 +187,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; letter-spacing: -0.0
   .masthead-row { gap: 16px; }
   .tel { padding: 0 8px; }
   .tel-num { display: inline; }
-  .btn-head { min-height: 44px; padding: 0 20px; margin-left: 8px; }
+  .btn-head { min-height: 44px; padding: 0 20px; margin-left: 8px; min-width: 13rem; justify-content: center; }
   .btn-head-long { display: inline; }
   .btn-head-short { display: none; }
 }
@@ -1484,6 +1484,109 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .masthead { position: relative; }
   .sec.m-acc .sec-grid > .m-acc-head, .area-main > section.m-acc > h2 { position: static; box-shadow: none; }
   .hero h1, .area-hero h1 { font-size: 2.5rem; }
+}
+
+/* =================================================================
+   Mobil-Ruhe (08.12.2026, arbeitsstand/mobile-ruhe/bericht.md)
+   Weniger Zeichen je Bildschirm: vier Schriftgrößen (14 / 17 / 22 px + H1), keine Versalien,
+   keine Punkte vor den Zeilen, keine Vorschau auf Unter- und Artikelseiten, Hinweise ohne Fläche,
+   Kopfleiste nur Logo, ein Button, Menü. Nur in der Mobil-Bedingung; Desktop und Druck unverändert.
+   ================================================================= */
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  /* Kopfleiste: Telefon steht im Menü und im Hero, nicht zusätzlich als Symbol oben */
+  .masthead .tel { display: none; }
+  .btn-head { font-size: .875rem; }
+
+  /* Etiketten: Satzschreibung, 14 px, ohne Sperrung */
+  .kicker, .hero .kicker, .sec-label, .sec h2.sec-label, .case-tag, .letter-head, .glance dt, .fee-table th,
+  .foot-h, .cert-name, .deadline, .step-k, .path-h, .path-y, .pillar-for, .fee-label, .rules-h, .rule-norm, .crumbs, .byline, .disclaimer {
+    font-size: .875rem; letter-spacing: 0; text-transform: none;
+  }
+  .kicker, .hero .kicker { font-weight: 400; margin-bottom: 16px; }
+  .glance dt, main .fee-table thead th, .case-tag, .letter-head { font-weight: 600; }
+
+  /* Fließtext, Buttons, Links, innere Überschriften: 17 px */
+  .hero-value, .hero-lead, .lead, .prose p, .prose li, .article-intro p, .contact-intro p, .letter-text p, .letter-text .letter-open,
+  .pillar-intro, .pillar-list li, .fee-info p, .fee-sub, .steps p:last-child, .case details > p, .m-collapse p,
+  .faq-a p, .services p, .reasons p, .keypoints li, .btn, .m-more, a.more,
+  .direct a, .direct span, .direct-note, .check label, .numbered li, .bullets li, .rules-cta-line, .glance dd, main .rule-d > p:not(.rule-norm),
+  main .pillar-list strong, main .pillar-list li a {
+    font-size: 1.0625rem;
+  }
+  /* Kleine Angaben (14 px): Lebenslauf, Steckbrief-Angaben, Tabellen, Unterzeilen */
+  main .path .path-y, main .path li, main .path-d, main .path-edu, main .path-now, .sig-role, .cert-caption, .cert-lines li,
+  main .fee-table th, main .fee-table thead th, main .fee-table td, main .fee-rates td:last-child, .fee-table caption, .rule-sub, .menu-txt,
+  main .path .path-d, .signature .sig-role {
+    font-size: .875rem; letter-spacing: 0; text-transform: none;
+  }
+  main .services h3 { font-size: 1.0625rem; line-height: 1.4; }
+  .btn-head { font-size: .875rem; }
+  .m-more { font-weight: 400; }
+  .hero-value { line-height: 1.5; }
+  /* Innere Überschriften: Archivo, Textgröße, das Gewicht trägt die Hierarchie */
+  .case h3, .steps h3, .reasons h3, .case-line, .faq-q, .faq-a h3, .rule-title, .rule-d h4, .keypoints-h,
+  .cert-tagline, .cert-areas, .letter-text .letter-open {
+    font-size: 1.0625rem; line-height: 1.4; letter-spacing: -0.005em;
+  }
+  /* Überschriften: 22 px (Zeilentitel, offene H2, Kontakt, Rechtsgebiete, Telefonnummer) */
+  .sec.m-acc .m-acc-head, .area-main > section.m-acc h2, .sec.m-acc .sec-body h2, .letter-text h2, .sec h2, .area-main h2,
+  .pillar-h, .direct .direct-tel, .foot-word {
+    font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em;
+  }
+  /* H1 und Preis: eine Anzeigegröße */
+  .hero h1, .area-hero h1, .article-hero h1, .rat-hero h1, main h1 { font-size: 2.25rem; line-height: 1.06; }
+  .fee-price { font-size: 2.25rem; }
+  strong, b { font-weight: 600; }
+
+  /* Zeilen: kein Punkt, nur Titel und Plus, Haarlinie dazwischen */
+  .sec.m-acc .m-acc-head.sec-label::before, .area-main > section.m-acc > h2::before, .sec-label::before { content: none; display: none; }
+  .sec.m-acc .m-acc-head.sec-label { gap: 0; }
+  .area-main > section.m-acc > h2 { gap: 0; }
+  .sec.m-acc.is-folded .m-teaser, .area-main > section.m-acc.is-folded > .m-teaser { margin-left: 0; }
+  .sec.m-acc + .sec.m-acc, .area-main > section.m-acc + section.m-acc { border-top: 1px solid var(--rule); }
+  /* offene Zeile ohne Linie darüber: sonst steht sie nach dem Sprung als zweite Linie unter der Kopfleiste */
+  .sec.m-acc + .sec.m-acc:not(.is-folded), .area-main > section.m-acc + section.m-acc:not(.is-folded) { border-top: 0; }
+  .area-main > section.m-acc + section.m-acc { margin-top: 0; }
+  .sec.m-acc.is-folded { padding-block: 8px; }
+  .hero + .sec.m-acc { padding-top: 12px; }
+  .area-main > section.m-acc.is-folded { padding-block: 4px; }
+  /* Vorschau nur dort, wo der Zeilentitel allein nichts sagt (Startseite, Ratgeber-Übersicht) */
+  .area-main > section.m-acc.is-folded > .m-teaser { display: none; }
+  .sec.m-acc.is-folded .m-teaser { font-size: .875rem; line-height: 1.5; margin: -10px 0 12px; }
+
+  /* Startseite: ein Button, Telefon als Textlink, Fristhinweis ohne Fläche */
+  .hero-actions .btn-outline {
+    min-height: 44px; padding: 0; border: 0; background: none; width: auto; justify-content: flex-start;
+    font-weight: 400; text-decoration: underline; text-decoration-color: var(--field); text-underline-offset: 4px;
+  }
+  .hero-actions .btn-outline:active { background: none; border-color: transparent; color: var(--ink); }
+  @media (hover: hover) { .hero-actions .btn-outline:hover { background: none; border-color: transparent; color: var(--accent-dk); } }
+  .hero-actions { gap: 8px; }
+  .deadline { padding: 0 0 0 16px; background: none; border-left-width: 2px; line-height: 1.55; color: var(--ink-2); }
+  .deadline strong { color: var(--ink); }
+
+  /* Steckbrief: ein Rahmen ohne innere Linie; Foto, Name, Satz, für wen; Angaben aufklappbar */
+  .certificate { padding: 20px; }
+  .cert-person img { width: 56px; height: 56px; }
+  .cert-areas { margin-top: 12px; color: var(--ink-2); }
+  .m-more-cert { border-top: 0; margin-top: 4px; padding-top: 0; }
+
+  /* Unterseiten-Kopf: Angaben ohne Linie, gleiche Zeilensprache */
+  .m-more-glance { border-top: 0; }
+  .area-hero { padding-bottom: 24px; }
+
+  /* Artikel: Kurzfassung als Hinweis mit einer Linie statt farbiger Fläche */
+  .keypoints { padding: 0 0 0 18px; background: none; border-left-width: 2px; }
+  .keypoints-h { margin-bottom: 10px; }
+  .keypoints li { color: var(--ink-2); }
+
+  /* Über mich: Briefkopf ohne Linie */
+  .letter-head { border-bottom: 0; padding-bottom: 0; }
+
+  /* Fußzeile: Tippziele bleiben 44 px trotz 14 px Schrift */
+  .foot p, .foot li, .foot-col a, .foot .lang a, .foot-small, .footnote, .form-note { font-size: .875rem; }
+  .foot-col a { padding-block: 12px; }
+  .foot-h { color: var(--foot-soft); font-weight: 600; }
 }
 
 /* Druck: alles offen, ohne Bedienelemente (script.js öffnet zusätzlich alle <details>) */
