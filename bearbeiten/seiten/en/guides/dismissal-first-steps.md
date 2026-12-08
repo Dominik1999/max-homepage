@@ -78,7 +78,21 @@ Special protection applies to certain groups.
 
 Whether the Dismissal Protection Act applies as a whole depends mainly on two points. First: your employment has lasted more than six months (section 1(1) KSchG). Second: the business regularly employs more than ten employees, with part-timers counted pro rata (section 23(1) KSchG). The employer then needs a reason relating to your person or your conduct, or urgent operational requirements (section 1(2) KSchG).
 
-## 6. Gather your documents
+What applies in the first six months is explained in my guide on [dismissal during probation](/guides/probation-dismissal.html).
+
+## 6. If you came to Germany for work {m: German letters in English, contracts in English, residence permit}
+
+The rules in this guide apply to you in the same way as to anyone else working in Germany under a German employment contract. Three points are worth adding.
+
+First, you can bring me the dismissal and any other German letter as it is, also as a photo or scan. I explain in English what it says and work out the deadline with you. You and I correspond in English; letters to your employer's side and court filings are in German.
+
+Second, if your contract is in English or says that another country's law applies, send it to me anyway. If you habitually work in Germany, a choice of another country's law cannot as a rule take away your protection under German rules that cannot be waived by agreement. That follows from Article 8 of the Rome I Regulation. Which rules those are in your case, I check.
+
+**Your residence permit.** If your residence permit is tied to your job, the end of your employment can affect it, and you may have to inform the immigration office (_Ausländerbehörde_) within a short period. I do not advise on residence law. Please get separate advice on this early, ideally before you agree on an end date or sign anything.
+
+German terms you will meet are explained in my guide [German employment law terms, explained in English](/guides/german-employment-law-terms.html).
+
+## 7. Gather your documents
 
 For a reliable assessment I usually need:
 
@@ -92,7 +106,7 @@ For a reliable assessment I usually need:
 - your current holiday balance and any overtime
 - your legal expenses insurance, if you have one
 
-## 7. Plan realistically for costs {m: First consultation €225 incl. VAT; first instance: own costs}
+## 8. Plan realistically for costs {m: First consultation €225 incl. VAT; first instance: own costs}
 
 At first instance in the labour court, each side bears its own lawyer's fees, even the side that wins (section 12a(1) ArbGG). You should take that into account in your decision. Legal expenses insurance that includes employment cover may pay these costs; ask for confirmation of cover early.
 

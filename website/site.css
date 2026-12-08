@@ -878,8 +878,9 @@ h2 .hl { color: var(--hl-fg); background: var(--hl-bg); padding: 0 .06em; }
 
 /* Hero: Kasten ab 1100px näher an den Text */
 @media (min-width: 1100px) {
-  .hero-grid { align-items: center; }
-  .hero-copy { grid-column: 1 / span 7; }
+  /* oben bündig mit festem Abstand: Überschrift steht in DE und EN an derselben Stelle */
+  .hero-grid { align-items: start; }
+  .hero-copy { grid-column: 1 / span 7; padding-top: 80px; }
   .certificate { grid-column: 8 / -1; justify-self: stretch; }
 }
 .fee-price { text-decoration-skip-ink: none; }
@@ -1493,8 +1494,8 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
    Kopfleiste nur Logo, ein Button, Menü. Nur in der Mobil-Bedingung; Desktop und Druck unverändert.
    ================================================================= */
 @media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
-  /* Kopfleiste: Telefon steht im Menü und im Hero, nicht zusätzlich als Symbol oben */
-  .masthead .tel { display: none; }
+  /* Kopfleiste: Telefon als Symbol (Fristen!), ohne Nummer */
+  .masthead .tel { color: var(--ink-2); }
   .btn-head { font-size: .875rem; }
 
   /* Etiketten: Satzschreibung, 14 px, ohne Sperrung */
@@ -1590,6 +1591,25 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 }
 
 /* Druck: alles offen, ohne Bedienelemente (script.js öffnet zusätzlich alle <details>) */
+/* Mobil-Ruhe, Feinschliff nach Kritik (arbeitsstand/mobile-ruhe/kritik.md) */
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  .sec.m-acc .sec-body h2 { max-width: none; }
+  .m-collapse > summary::after, .faq summary::after, .rule-d > summary::after {
+    background:
+      linear-gradient(var(--muted), var(--muted)) center / 11px 1.5px no-repeat,
+      linear-gradient(var(--muted), var(--muted)) center / 1.5px 11px no-repeat;
+  }
+  .rule-d[open] > summary::after, .m-collapse[open] > summary::after, .faq details[open] summary::after { background-size: 11px 1.5px, 1.5px 0; }
+  .cert-areas { font-family: var(--sans); font-weight: 400; }
+  .hero-deadline { padding-left: 16px; border-left: 2px solid var(--ui); }
+  .hero-deadline strong { font-weight: 500; }
+  .rules-h { border-bottom-color: var(--rule); }
+  .faq { border-top-color: var(--rule); }
+  .crumbs a { text-decoration-color: var(--rule); text-underline-offset: 4px; }
+  /* Kosten: Preis schon im zugeklappten Zustand sichtbar */
+  .area-main > section#erstgespraech.m-acc.is-folded > .m-teaser, .area-main > section#first-consultation.m-acc.is-folded > .m-teaser { display: block; margin: -6px 0 12px; font-size: .875rem; line-height: 1.5; color: var(--muted); }
+}
+
 @media print {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .masthead { position: static; }

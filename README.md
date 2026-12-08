@@ -17,6 +17,8 @@ Gestaltung: freigegebener Entwurf A, Farbe Koralle (Stand 30.11.2026).
 | `/de/beamtenrecht.html` | `/civil-service-law.html` |
 | `/de/ratgeber/` (Leitfäden + 14 Faustregeln) | `/guides/` |
 | `/de/ratgeber/kuendigung-erhalten.html` | `/guides/dismissal-first-steps.html` |
+| `/de/ratgeber/kuendigung-probezeit.html` | `/guides/probation-dismissal.html` |
+| (nur Englisch) | `/guides/german-employment-law-terms.html` |
 | `/de/ratgeber/aufhebungsvertrag-pruefen.html` | `/guides/termination-agreement.html` |
 | `/de/ratgeber/freelancer-vertrag-pruefen.html` | `/guides/freelance-contract-review.html` |
 | `/de/ratgeber/kunde-zahlt-nicht.html` | `/guides/unpaid-invoice.html` |
@@ -73,7 +75,8 @@ Kommentar mit Angaben:
 <!--
 titel: Text für <title> und Vorschau (je Seite eindeutig)
 beschreibung: Meta-Description (je Seite eindeutig, möglichst ≤ 155 Zeichen)
-paar: gemeinsamer Name der deutschen und englischen Fassung (ergibt hreflang und Sprachumschalter)
+paar: gemeinsamer Name der deutschen und englischen Fassung (ergibt hreflang und Sprachumschalter);
+      fehlt die Angabe, führt der Umschalter zur Startseite, bei Ratgeber-Artikeln zur Ratgeber-Übersicht
 kontakt_text: Absatz 1 über dem Formular || Absatz 2   (fehlt die Angabe: Standardtext aus rahmen.json)
 kontakt_hinweis: Satz unter den Kontaktdaten          (fehlt die Angabe: Standardtext aus rahmen.json)
 kontakt: ohne-tint      (optional: Kontaktbereich ohne farbigen Grund; „keine“ = ohne Formular)

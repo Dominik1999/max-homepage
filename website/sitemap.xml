@@ -78,6 +78,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/dismissal-first-steps.html"/>
   </url>
   <url>
+    <loc>https://925law.de/de/ratgeber/kuendigung-probezeit.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ratgeber/kuendigung-probezeit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/guides/probation-dismissal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/probation-dismissal.html"/>
+  </url>
+  <url>
     <loc>https://925law.de/de/ratgeber/kunde-zahlt-nicht.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ratgeber/kunde-zahlt-nicht.html"/>
@@ -148,11 +155,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/freelance-contract-review.html"/>
   </url>
   <url>
+    <loc>https://925law.de/guides/german-employment-law-terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://925law.de/guides/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/"/>
+  </url>
+  <url>
+    <loc>https://925law.de/guides/probation-dismissal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ratgeber/kuendigung-probezeit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/guides/probation-dismissal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/probation-dismissal.html"/>
   </url>
   <url>
     <loc>https://925law.de/guides/severance-pay.html</loc>
@@ -177,7 +195,7 @@
   </url>
   <url>
     <loc>https://925law.de/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/"/>

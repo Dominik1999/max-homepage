@@ -76,6 +76,10 @@ Für einige Gruppen gilt besonderer Schutz.
 
 Ob das Kündigungsschutzgesetz insgesamt gilt, hängt vor allem von zwei Punkten ab. Erstens: Ihr Arbeitsverhältnis besteht länger als sechs Monate (§ 1 Abs. 1 KSchG). Zweitens: Im Betrieb arbeiten in der Regel mehr als zehn Arbeitnehmer, wobei Teilzeitkräfte anteilig zählen (§ 23 Abs. 1 KSchG). Dann braucht der Arbeitgeber einen Grund in Ihrer Person, in Ihrem Verhalten oder dringende betriebliche Erfordernisse (§ 1 Abs. 2 KSchG).
 
+Was in den ersten sechs Monaten gilt, erkläre ich im Ratgeber [Kündigung in der Probezeit](/de/ratgeber/kuendigung-probezeit.html).
+
+**Aufenthaltstitel.** Hängt Ihr Aufenthaltstitel an Ihrer Stelle, kann sich das Ende des Arbeitsverhältnisses darauf auswirken, und gegenüber der Ausländerbehörde können kurze Mitteilungsfristen gelten. Zum Aufenthaltsrecht berate ich nicht. Lassen Sie sich dazu bitte gesondert und früh beraten, möglichst bevor Sie ein Enddatum vereinbaren oder etwas unterschreiben.
+
 ## 6. Unterlagen zusammenstellen
 
 Für eine belastbare Einschätzung brauche ich in der Regel:

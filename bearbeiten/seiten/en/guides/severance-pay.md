@@ -107,6 +107,8 @@ If you agree on severance, the agreement should at least cover:
 - garden leave, remaining holiday, bonuses and your reference,
 - the waiver clause: check which claims it is meant to settle.
 
+**Your residence permit.** If your residence permit is tied to your job, the end of your employment can affect it, and you may have to inform the immigration office (_Ausländerbehörde_) within a short period. I do not advise on residence law. Please get separate advice on this early, ideally before you agree on an end date or sign anything.
+
 ## Checklist: severance
 
 1. Read the letter of dismissal: is it based on operational reasons, and does it refer to section 1a KSchG?

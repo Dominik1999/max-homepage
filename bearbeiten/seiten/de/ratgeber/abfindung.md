@@ -107,6 +107,8 @@ Einigen Sie sich auf eine Abfindung, sollte die Vereinbarung mindestens Folgende
 - Freistellung, Resturlaub, Boni und Zeugnis,
 - die Ausgleichsklausel: Prüfen Sie, welche Ansprüche damit erledigt sein sollen.
 
+**Aufenthaltstitel.** Hängt Ihr Aufenthaltstitel an Ihrer Stelle, kann sich das Ende des Arbeitsverhältnisses darauf auswirken, und gegenüber der Ausländerbehörde können kurze Mitteilungsfristen gelten. Zum Aufenthaltsrecht berate ich nicht. Lassen Sie sich dazu bitte gesondert und früh beraten, möglichst bevor Sie ein Enddatum vereinbaren oder etwas unterschreiben.
+
 ## Checkliste: Abfindung
 
 1. Kündigungsschreiben lesen: Ist die Kündigung betriebsbedingt, und enthält sie einen Hinweis nach § 1a KSchG?

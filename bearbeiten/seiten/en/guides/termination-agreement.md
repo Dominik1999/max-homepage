@@ -74,6 +74,8 @@ With a termination agreement, too, you must register as looking for work within 
 
 **General settlement clause.** Many agreements end with a sentence stating that, once the agreement has been performed, all mutual claims are settled. This can also extinguish claims you have not thought of: outstanding bonuses, overtime, commission, expenses. Check what is still outstanding before you sign and include it expressly in the agreement.
 
+**Your residence permit.** If your residence permit is tied to your job, the end of your employment can affect it, and you may have to inform the immigration office (_Ausländerbehörde_) within a short period. I do not advise on residence law. Please get separate advice on this early, ideally before you agree on an end date or sign anything.
+
 ## Checklist before signing
 
 1. Don't sign at the first meeting; take the draft away.

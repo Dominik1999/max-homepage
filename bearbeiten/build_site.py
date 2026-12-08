@@ -316,10 +316,14 @@ def render_article(meta, text, lang, url):
 # ------------------------------------------------------------------ Seitenrahmen
 
 def lang_switch(page, extra_class=""):
-    """DE/EN-Umschalter: verlinkt auf die Sprachfassung derselben Seite (sonst auf die Startseite)."""
+    """DE/EN-Umschalter: verlinkt auf die Sprachfassung derselben Seite (sonst auf die Startseite;
+    Ratgeber-Artikel ohne Gegenstück, z. B. das englische Glossar, auf die Ratgeber-Übersicht der anderen Sprache)."""
     links = []
     for code in LANGS:
-        target = page["alternates"].get(code, home_of(code))
+        fallback = home_of(code)
+        if page.get("kind") == "article":
+            fallback = home_of(code) + ("ratgeber/" if code == "de" else "guides/")
+        target = page["alternates"].get(code, fallback)
         cur = ' aria-current="true"' if code == page["lang"] else ""
         links.append('<a href="%s"%s lang="%s" hreflang="%s">%s</a>' % (target, cur, code, code, code.upper()))
     return '<span class="lang%s">%s</span>' % (extra_class, "".join(links))
@@ -503,7 +507,7 @@ PERSON_ID = DOMAIN + "/#max-englhard"
 
 def jsonld_person(lang):
     return {"@type": "Person", "@id": PERSON_ID, "name": "Max Englhard", "jobTitle": "Rechtsanwalt",
-            "url": DOMAIN + home_of(lang), "worksFor": {"@id": ORG_ID}}
+            "url": DOMAIN + home_of(lang), "worksFor": {"@id": ORG_ID}, "knowsLanguage": ["de", "en"]}
 
 
 def jsonld_attorney(page):
@@ -519,9 +523,11 @@ def jsonld_attorney(page):
         "email": "kontakt@925law.de",
         "areaServed": "Berlin, Germany",
         "availableLanguage": ["de", "en"],
+        "knowsLanguage": ["de", "en"],
         "knowsAbout": ["Vertragsrecht", "Wirtschaftsrecht", "AGB", "Forderungsdurchsetzung", "Arbeitsrecht",
                        "Kündigungsschutz", "Abfindung", "Aufhebungsvertrag", "Beamtenrecht",
-                       "Disziplinarverfahren", "Contract law", "Employment law"],
+                       "Disziplinarverfahren", "Scheinselbstständigkeit", "Arbeitnehmerüberlassung",
+                       "Contract law", "Employment law"],
         "founder": jsonld_person(page["lang"]),
         "memberOf": {"@type": "Organization", "name": "Rechtsanwaltskammer Berlin"},
         "address": {"@type": "PostalAddress", "streetAddress": "Kaiserkorso 2", "postalCode": "12101",

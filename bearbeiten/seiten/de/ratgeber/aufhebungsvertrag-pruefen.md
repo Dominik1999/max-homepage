@@ -72,6 +72,8 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Ausgleichsklausel.** Viele Verträge enthalten am Ende den Satz, dass mit Erfüllung des Vertrags alle gegenseitigen Ansprüche erledigt sind. Damit können auch Ansprüche erlöschen, an die Sie nicht gedacht haben: offene Boni, Überstunden, Provisionen, Spesen. Prüfen Sie vor der Unterschrift, was noch offen ist, und nehmen Sie es ausdrücklich in den Vertrag auf.
 
+**Aufenthaltstitel.** Hängt Ihr Aufenthaltstitel an Ihrer Stelle, kann sich das Ende des Arbeitsverhältnisses darauf auswirken, und gegenüber der Ausländerbehörde können kurze Mitteilungsfristen gelten. Zum Aufenthaltsrecht berate ich nicht. Lassen Sie sich dazu bitte gesondert und früh beraten, möglichst bevor Sie ein Enddatum vereinbaren oder etwas unterschreiben.
+
 ## Checkliste vor der Unterschrift
 
 1. Nicht im ersten Gespräch unterschreiben; Entwurf mitnehmen.
