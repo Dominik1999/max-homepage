@@ -1745,3 +1745,105 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   }
   .m-acc-btn::after, .m-collapse > summary::after, .faq summary::after, .rule-d > summary::after { content: none !important; display: none !important; }
 }
+
+/* =================================================================
+   Ruhige Startseite (12.12.2026, arbeitsstand/landing-neu/bericht.md)
+   Fünf Blöcke, je eine Aussage: Hero (H1 + eine Zeile), Rechtsgebiete als vier Linkzeilen,
+   Über mich kurz (Foto, zwei Sätze, drei Fakten, 925), Ablauf & Kosten in einer Zeile, Kontakt.
+   Kein Akkordeon auf der Startseite (.m-static, script.js); Unterseiten unverändert.
+   Mobil bleibt bei vier Schriftgrößen (14 / 17 / 22 px + H1/Preis 36 px).
+   ================================================================= */
+.sec.m-static { padding-block: clamp(64px, 10vw, 152px); }
+.hero-calm + .sec { padding-top: clamp(56px, 8vw, 128px); }
+
+/* Hero: nur Kicker, H1, Wertzeile; am Desktop rechts der Doppelring ohne Text */
+.hero-calm { padding-block: clamp(48px, 9vw, 152px) clamp(56px, 8vw, 136px); }
+.hero-mark { display: none; }
+@media (min-width: 900px) {
+  .hero-calm .hero-grid { align-items: center; }
+  .hero-calm .hero-copy { grid-column: 1 / span 8; }
+  .hero-mark { display: block; grid-column: 9 / span 4; justify-self: end; width: clamp(200px, 21vw, 288px); height: auto; }
+  .hero-mark .ring-o { stroke-width: 2.5; }
+  .hero-mark .ring-i { stroke-width: 1.5; }
+}
+
+/* Rechtsgebiete: zwei Gruppen, je zwei Linkzeilen (ganze Zeile tippbar) */
+.areas { margin-top: clamp(32px, 4vw, 56px); display: grid; gap: 40px; }
+.area-for { font-size: .875rem; font-weight: 600; line-height: 1.5; color: var(--muted); }
+.area-links { margin-top: 10px; border-top: 1px solid var(--rule); }
+.area-links li { border-bottom: 1px solid var(--rule); }
+.area-links a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; align-items: center;
+  padding: 18px 0; min-height: 44px; color: var(--ink); text-decoration: none;
+}
+.area-t { font-family: var(--display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em; }
+.area-s { grid-column: 1; margin-top: 4px; font-size: 1.0625rem; line-height: 1.45; color: var(--ink-2); }
+.area-links a::after {
+  content: "→"; grid-column: 2; grid-row: 1 / span 2; font-size: 1.375rem; line-height: 1; color: var(--accent-text);
+  transition: transform var(--dur) var(--ease-out);
+}
+@media (hover: hover) {
+  .area-links a:hover .area-t { color: var(--accent-dk); }
+  .area-links a:hover::after { transform: translateX(4px); }
+}
+.area-note { margin-top: 28px; font-size: .875rem; line-height: 1.55; color: var(--muted); }
+@media (min-width: 900px) {
+  .areas { grid-template-columns: 1fr 1fr; column-gap: var(--col-gap, 48px); }
+  .area-links a { padding: 22px 0; }
+}
+
+/* Über mich, kurz: Foto, H2, zwei Sätze, drei Fakten, 925, Link */
+.about-short-photo { margin: 0 0 32px; width: min(232px, 62%); }
+.about-short-photo img { display: block; width: 100%; height: auto; }
+.about-short h2 { max-width: 18ch; }
+.about-short-lead { margin-top: 20px; max-width: 34em; font-size: 1.125rem; line-height: 1.65; color: var(--ink-2); }
+.facts { margin-top: 28px; border-top: 1px solid var(--rule); max-width: 34em; }
+.facts li { padding: 12px 0; border-bottom: 1px solid var(--rule); line-height: 1.5; }
+.signature.sig-925 { margin-top: 28px; gap: 14px; }
+.signature.sig-925 p { display: block; max-width: 30em; font-size: .875rem; line-height: 1.55; color: var(--muted); }
+.about-short-text > p:last-child { margin-top: 16px; }
+@media (min-width: 900px) {
+  .about-short { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); column-gap: clamp(32px, 4vw, 64px); align-items: start; }
+  .about-short-photo { width: 100%; max-width: 340px; margin: 0; }
+}
+
+/* Ablauf & Kosten in einer Zeile: Preis links, drei Schritte rechts */
+.cost-short { margin-top: clamp(32px, 4vw, 56px); display: grid; gap: 32px; }
+.cost-price .fee-price { line-height: 1; }
+.cost-sub { margin-top: 12px; max-width: 30em; color: var(--ink-2); line-height: 1.6; }
+.flow { counter-reset: flow; border-top: 1px solid var(--rule); }
+.flow li { counter-increment: flow; position: relative; padding: 14px 0 14px 44px; border-bottom: 1px solid var(--rule); line-height: 1.5; }
+.flow li::before {
+  content: counter(flow); position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--coral);
+  display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: .875rem; line-height: 1; color: var(--ink);
+}
+.cost-short + p { margin-top: 20px; }
+@media (min-width: 900px) {
+  .cost-short { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--col-gap, 48px); align-items: start; }
+  .flow li { padding-block: 18px; }
+}
+
+/* Seite „Über mich“: H1 im Briefbogen wie die bisherige H2 */
+.about-page .letter-text h1 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3rem); line-height: 1.12; max-width: 20ch; }
+
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  .sec.m-static { padding-block: 64px; }
+  .hero-calm { padding-top: 56px; padding-bottom: 64px; }
+  .hero-calm .kicker { margin-bottom: 20px; }
+  .hero-calm .hero-value { margin-top: 24px; }
+  .hero-calm + .sec { padding-top: 56px; }
+  .about-short-lead, .facts li, .cost-sub, .flow li { font-size: 1.0625rem; }
+  .cost-price .fee-price { font-size: 2.25rem; }
+  .about-page .letter-text h1 { font-size: 2.25rem; line-height: 1.06; }
+}
+
+/* Kritik-Runde 12.12.2026 (arbeitsstand/landing-neu/kritik.md) */
+/* Schlusszeile im Block Über mich: leise, in der Überschriftenschrift, keine große Zitatgeste */
+.about-close { margin-top: 28px; font-family: var(--display); font-weight: 500; font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.01em; color: var(--ink); }
+.about-short-text > .about-close + p { margin-top: 12px; }
+/* Seite „Über mich“: „Was Sie erwarten können“ steht auch mobil offen da (vier kurze Absätze) */
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  .about-close { font-size: 1.0625rem; }
+  .about-page ~ .sec .reasons h3 { font-size: 1.375rem; }
+}

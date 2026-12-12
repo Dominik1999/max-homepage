@@ -12,8 +12,9 @@
         "rechtsgebiete"
       ],
       [
-        "#ueber-mich",
-        "Über mich"
+        "/de/ueber-mich.html",
+        "Über mich",
+        "ueber-mich"
       ],
       [
         "#kosten",
@@ -33,16 +34,9 @@
         "rechtsgebiete"
       ],
       [
-        "#situationen",
-        "Typische Situationen"
-      ],
-      [
-        "#ueber-mich",
-        "Über mich"
-      ],
-      [
-        "#warum",
-        "Warum 925law"
+        "/de/ueber-mich.html",
+        "Über mich",
+        "ueber-mich"
       ],
       [
         "#kosten",
@@ -132,6 +126,10 @@
     "foot_more_h": "Mehr",
     "foot_more": [
       [
+        "/de/ueber-mich.html",
+        "Über mich"
+      ],
+      [
         "/de/ratgeber/",
         "Ratgeber"
       ],
@@ -156,8 +154,9 @@
         "rechtsgebiete"
       ],
       [
-        "#about",
-        "About"
+        "/about.html",
+        "About",
+        "ueber-mich"
       ],
       [
         "#costs",
@@ -177,20 +176,9 @@
         "rechtsgebiete"
       ],
       [
-        "#situations",
-        "Typical situations"
-      ],
-      [
-        "#new-to-germany",
-        "New to Germany"
-      ],
-      [
-        "#about",
-        "About"
-      ],
-      [
-        "#why",
-        "Why 925law"
+        "/about.html",
+        "About",
+        "ueber-mich"
       ],
       [
         "#costs",
@@ -279,6 +267,10 @@
     "og_image_alt": "925law: When something goes wrong between 9 and 5. Max Englhard, Rechtsanwalt, Berlin",
     "foot_more_h": "More",
     "foot_more": [
+      [
+        "/about.html",
+        "About"
+      ],
       [
         "/guides/",
         "Guides"

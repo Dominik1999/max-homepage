@@ -5,6 +5,17 @@
 (function () {
   'use strict';
 
+  // Alte Anker der früheren, langen Startseite (Lesezeichen, geteilte Links): auf die neue Stelle umleiten
+  (function () {
+    var moved = {
+      '/de/': { situationen: '#rechtsgebiete', warum: '/de/ueber-mich.html#warum' },
+      '/': { situations: '#practice-areas', why: '/about.html#why', 'new-to-germany': '/employment-law-employees.html#from-abroad' }
+    };
+    var m = moved[location.pathname.replace(/index\.html$/, '')];
+    var to = m && m[(location.hash || '').slice(1)];
+    if (to) location.replace(to);
+  })();
+
   // Bewegung reduzieren: dann Endzustände sofort setzen
   var still = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   var calm = function () { return !!(still && still.matches); };
@@ -343,7 +354,8 @@
     function (b) { b.classList.add('m-more-glance'); glance.before(b); });
 
   // ---- Mobil: alle Abschnitte nach dem Kopfbereich als Akkordeon, immer nur einer offen.
-  //      Startseite und Ratgeber-Übersicht: section.sec (ohne Kontakt), Kopfzeile = Abschnittsetikett.
+  //      Ratgeber-Übersicht: section.sec (ohne Kontakt und ohne .m-static), Kopfzeile = Abschnittsetikett.
+  //      Startseite und „Über mich“ (.m-static): kurz genug, kein Akkordeon.
   //      Unterseiten, Kosten, Artikel: .area-main > section, Kopfzeile = H2.
   //      Vorschau (zugeklappt): Text aus data-m-teaser am Abschnitt, sonst H2 bzw. Einleitung.
   var accs = [];
@@ -377,7 +389,7 @@
     if (teaser) teaser.classList.add('m-teaser');
     accs.push(g);
   }
-  document.querySelectorAll('main section.sec:not(.contact)').forEach(function (sec) {
+  document.querySelectorAll('main section.sec:not(.contact):not(.m-static)').forEach(function (sec) {
     var label = sec.querySelector('.sec-label');
     var h2 = sec.querySelector('h2');
     if (label && label !== h2) addAcc(sec, label, teaserFor(sec, label) || h2);

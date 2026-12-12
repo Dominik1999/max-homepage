@@ -205,7 +205,7 @@ def byline_html(byline, lang):
         return ""
     b = md_inline(byline)
     if b.startswith("Max Englhard"):
-        about = home_of(lang) + ("#ueber-mich" if lang == "de" else "#about")
+        about = "/de/ueber-mich.html" if lang == "de" else "/about.html"
         b += '&nbsp;· <a href="%s">%s</a>' % (about, RAHMEN[lang]["byline_about"])
         avatar = ('<img class="byline-avatar" src="/portrait-klein.webp" alt="" width="40" height="40" '
                   'loading="lazy" decoding="async">')
@@ -456,7 +456,7 @@ def contact_section(page):
 
 def footer(page):
     R, lang = RAHMEN[page["lang"]], page["lang"]
-    # Auf der Startseite erklärt der Kasten im Hero „925“ bereits; die Fußnote entfällt dort (keine Doppelung).
+    # Auf der Startseite erklärt der Block „Über mich“ „925“ bereits; die Fußnote entfällt dort (keine Doppelung).
     footnote = "" if page.get("is_home") else '      <p class="footnote" id="fussnote">%s</p>' % R["footnote"]
     def links(items):
         return "\n".join('        <li><a href="%s"%s>%s</a></li>'

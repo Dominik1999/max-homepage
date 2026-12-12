@@ -92,11 +92,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/guides/unpaid-invoice.html"/>
   </url>
   <url>
+    <loc>https://925law.de/de/ueber-mich.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/about.html"/>
+  </url>
+  <url>
     <loc>https://925law.de/de/wirtschafts-und-vertragsrecht.html</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/wirtschafts-und-vertragsrecht.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/business-and-contract-law.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/business-and-contract-law.html"/>
+  </url>
+  <url>
+    <loc>https://925law.de/about.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://925law.de/de/ueber-mich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://925law.de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://925law.de/about.html"/>
   </url>
   <url>
     <loc>https://925law.de/business-and-contract-law.html</loc>
