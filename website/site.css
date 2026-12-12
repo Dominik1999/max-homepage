@@ -1729,6 +1729,10 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .m-acc-on .area-main { padding-bottom: 48px; }
 }
 
+/* Mobil: Fuß ohne Kontaktspalte (Kontaktdaten stehen direkt darüber im Kontaktbereich; Max, 12.12.2026) */
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  .foot-grid > .foot-brand + .foot-col { display: none; }
+}
 @media print {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .masthead { position: static; }
