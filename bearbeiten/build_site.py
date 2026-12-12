@@ -371,7 +371,10 @@ def header(page):
         <summary><span class="menu-bars" aria-hidden="true"></span><span class="menu-txt">{R["menu"]}</span></summary>
         <div class="menu-panel">
           <nav aria-label="{R["nav_mobile_label"]}">
-            <ul>
+            <ul class="d-only">
+{nav_items(page, R["nav_menu_desktop"], "              ")}
+            </ul>
+            <ul class="mob-only">
 {nav_items(page, R["nav_mobile"], "              ")}
             </ul>
           </nav>

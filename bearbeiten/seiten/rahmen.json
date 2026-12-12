@@ -12,9 +12,8 @@
         "rechtsgebiete"
       ],
       [
-        "/de/ueber-mich.html",
-        "Über mich",
-        "ueber-mich"
+        "#ueber-mich",
+        "Über mich"
       ],
       [
         "#kosten",
@@ -37,6 +36,35 @@
         "/de/ueber-mich.html",
         "Über mich",
         "ueber-mich"
+      ],
+      [
+        "#kosten",
+        "Ablauf &amp; Kosten",
+        "kosten"
+      ],
+      [
+        "/de/ratgeber/",
+        "Ratgeber",
+        "ratgeber"
+      ]
+    ],
+    "nav_menu_desktop": [
+      [
+        "#rechtsgebiete",
+        "Rechtsgebiete",
+        "rechtsgebiete"
+      ],
+      [
+        "#situationen",
+        "Typische Situationen"
+      ],
+      [
+        "#ueber-mich",
+        "Über mich"
+      ],
+      [
+        "/de/ueber-mich.html#warum",
+        "Warum 925law"
       ],
       [
         "#kosten",
@@ -154,9 +182,8 @@
         "rechtsgebiete"
       ],
       [
-        "/about.html",
-        "About",
-        "ueber-mich"
+        "#about",
+        "About"
       ],
       [
         "#costs",
@@ -179,6 +206,39 @@
         "/about.html",
         "About",
         "ueber-mich"
+      ],
+      [
+        "#costs",
+        "Process &amp; costs",
+        "kosten"
+      ],
+      [
+        "/guides/",
+        "Guides",
+        "ratgeber"
+      ]
+    ],
+    "nav_menu_desktop": [
+      [
+        "#practice-areas",
+        "Practice areas",
+        "rechtsgebiete"
+      ],
+      [
+        "#situations",
+        "Typical situations"
+      ],
+      [
+        "/employment-law-employees.html#from-abroad",
+        "New to Germany"
+      ],
+      [
+        "#about",
+        "About"
+      ],
+      [
+        "/about.html#why",
+        "Why 925law"
       ],
       [
         "#costs",

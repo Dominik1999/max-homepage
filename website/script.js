@@ -5,11 +5,14 @@
 (function () {
   'use strict';
 
-  // Alte Anker der früheren, langen Startseite (Lesezeichen, geteilte Links): auf die neue Stelle umleiten
+  // Alte Anker der früheren, langen Startseite (Lesezeichen, geteilte Links): auf die neue Stelle umleiten.
+  // „Typische Situationen“ gibt es am Desktop weiter auf der Startseite; umgeleitet wird sie nur in der Mobil-Darstellung.
   (function () {
+    var mq = window.matchMedia ? window.matchMedia('screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px)') : null;
+    var small = !!(mq && mq.matches);
     var moved = {
-      '/de/': { situationen: '#rechtsgebiete', warum: '/de/ueber-mich.html#warum' },
-      '/': { situations: '#practice-areas', why: '/about.html#why', 'new-to-germany': '/employment-law-employees.html#from-abroad' }
+      '/de/': { situationen: small && '#rechtsgebiete', warum: '/de/ueber-mich.html#warum' },
+      '/': { situations: small && '#practice-areas', why: '/about.html#why', 'new-to-germany': '/employment-law-employees.html#from-abroad' }
     };
     var m = moved[location.pathname.replace(/index\.html$/, '')];
     var to = m && m[(location.hash || '').slice(1)];
