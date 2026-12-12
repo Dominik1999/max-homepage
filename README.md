@@ -55,7 +55,7 @@ Aufbau: `multipart/related` mit `multipart/alternative` (Text + HTML, beide Base
 | `website/site.css` | **Einzige Quelle für die Gestaltung** aller Seiten. Wird direkt bearbeitet. |
 | `website/script.js` | **Einziges Script**: Menü, Kontaktformular (Prüfung, Versand per `fetch`, Lade-/Erfolgs-/Fehlerzustand, `fill_ms`), Inhaltsverzeichnis, aufklappbare Blöcke. Wird direkt bearbeitet. |
 | `website/fonts.css`, `website/fonts/` | Selbst gehostete Schriften (Archivo, IBM Plex Sans). |
-| `website/portrait-sw.webp`, `website/portrait-klein.webp` | Porträt in „Über mich“ und rundes Foto im Steckbrief der Startseite (192 × 192). |
+| `website/portrait-sw.webp`, `website/portrait-klein.webp` | Porträt in „Über mich“ (am Handy zusätzlich im Hero der Startseite, `<picture class="hero-photo">`; am Desktop lädt dort nur das Favicon und bleibt ausgeblendet) und rundes Foto in der Autorzeile der Ratgeber (192 × 192). |
 | `website/.well-known/security.txt` | Kontakt für Sicherheitsmeldungen (RFC 9116). Feld `Expires` (zurzeit 2027-12-06) vor Ablauf um ein Jahr verlängern. `.htaccess` gibt die Datei frei. |
 | `website/kontakt.php` | Formular-Handler: Benachrichtigung an die Kanzlei + zweisprachige Eingangsbestätigung mit Logo. Eigenständig, direkt bearbeiten. |
 | `bearbeiten/fetch_fonts.py` | Lädt die Schriftdateien nach und prüft ihre Prüfsummen. Nur nötig, falls `website/fonts/` je leer ist. |

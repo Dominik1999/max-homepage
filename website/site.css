@@ -1847,3 +1847,54 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .about-close { font-size: 1.0625rem; }
   .about-page ~ .sec .reasons h3 { font-size: 1.375rem; }
 }
+
+/* =================================================================
+   Nur mobil (12.12.2026, arbeitsstand/landing-neu/hero.md)
+   Desktop und Tablet ab 768 px bleiben unverändert.
+   1. Fachseiten, Kosten: kein Button „Erstgespräch anfragen“ unter dem Hero,
+      die Kopfzeile trägt den Button immer.
+   2. Startseite: der erste Bildschirm zeigt nur den Hero (Kicker, H1, Wertzeile, Porträt).
+      Höhe = Bildschirm minus Kopfzeile (sticky, steht im Fluss), die Rechtsgebiete
+      beginnen also erst unterhalb. Porträtgröße folgt der Bildschirmhöhe (--ph),
+      damit auch 375 × 667 ohne Scrollen passt. Rahmen: dünne, versetzte Koralle-Linie.
+      Am Desktop lädt <picture> statt des Porträts nur das 2-KB-Favicon und blendet es aus.
+   3. Block Über mich: Porträt mobil ausgeblendet (steht schon im Hero).
+   ================================================================= */
+.hero-photo, .hero-cue-row { display: none; }
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  .area-hero .hero-actions { display: none; }
+
+  .hero-calm.hero-portrait {
+    min-height: calc(100vh - var(--head-h));
+    min-height: calc(100svh - var(--head-h));
+    display: flex; flex-direction: column;
+    padding-block: 20px 4px;
+  }
+  .hero-portrait > .wrap { width: 100%; }
+  .hero-portrait > .hero-grid { margin-block: auto; gap: 28px; }
+  .hero-portrait .hero-copy { padding-top: 0; }
+  .hero-photo {
+    --ph: clamp(140px, calc(100vh - 480px), 340px);
+    --ph: clamp(140px, calc(100svh - 480px), 340px);
+    display: block; order: -1; position: relative; isolation: isolate;
+    width: min(calc(100% - 10px), calc(var(--ph) * 0.8)); margin: 0 10px 10px 0;
+  }
+  .hero-photo::before {
+    content: ""; position: absolute; inset: 10px -10px -10px 10px; z-index: -1;
+    border: 1.5px solid var(--coral); pointer-events: none;
+  }
+  .hero-photo img { display: block; width: 100%; height: auto; }
+  .hero-cue-row { display: block; }
+  .hero-cue {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+    font-size: .875rem; line-height: 1.4; color: var(--muted); text-decoration: none;
+  }
+  .hero-cue::after { content: "↓"; font-size: 1rem; line-height: 1; color: var(--accent-text); }
+
+  .about-short-photo { display: none; }
+}
+/* Handy quer: Porträt rechts neben dem Text, damit die H1 im ersten Bildschirm bleibt */
+@media screen and (pointer: coarse) and (max-height: 500px) {
+  .hero-portrait > .hero-grid { grid-template-columns: minmax(0, 1fr) auto; column-gap: 40px; align-items: center; }
+  .hero-photo { --ph: clamp(140px, calc(100vh - var(--head-h) - 110px), 260px); --ph: clamp(140px, calc(100svh - var(--head-h) - 110px), 260px); order: 0; }
+}
