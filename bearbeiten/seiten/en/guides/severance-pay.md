@@ -12,11 +12,11 @@ veroeffentlicht: 2026-12-06
 Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
-> - There is **no general statutory right** to severance (_Abfindung_). A claim can arise from section 1a KSchG, a redundancy scheme, a collective agreement or your contract.
-> - Severance is usually the result of a negotiation. Your main source of leverage is an unfair dismissal claim, and you have **three weeks from receipt** of the dismissal to file it.
+> - There is **no general statutory right** to severance (_Abfindung_). An entitlement can arise from section 1a KSchG, a redundancy scheme, a collective agreement or your contract.
+> - Severance is usually the result of a negotiation. Your main source of leverage is a claim challenging the dismissal (_Kündigungsschutzklage_), and you have **three weeks from receipt** of the dismissal to file it.
 > - Half a month's salary per year of service is a common point of reference. It is only binding for an offer under section 1a KSchG.
 > - Severance is taxable. Since 2025, any relief under the one-fifth rule (_Fünftelregelung_) is only applied by the tax office, through your tax return.
-> - If your employment ends before the employer's ordinary notice period would have expired, unemployment benefit can be suspended.
+> - If your employment ends before the employer's ordinary notice period would have expired, unemployment benefit can be put on hold.
 
 Many employees assume they are automatically entitled to severance once they have been dismissed. That is a common misconception. This guide explains when there is a claim, what the amount depends on and what to bear in mind for tax and unemployment benefit.
 
@@ -30,33 +30,33 @@ A claim can arise:
 - from a redundancy scheme (_Sozialplan_) agreed between the employer and the works council to offset the financial impact of changes to the business (section 112(1) BetrVG),
 - from a collective agreement that provides for severance,
 - from your employment contract or a separate agreement,
-- from a judgment in which the labour court ends the employment against payment of severance (sections 9 and 10 KSchG).
+- from a judgment in which the labour court ends the employment in return for severance (sections 9 and 10 KSchG).
 
 So first check whether a redundancy scheme applies in your workplace. Also look at whether your collective agreement or employment contract contains a provision on severance.
 
 ## Severance under section 1a KSchG {m: 0.5 months' pay per year if you don't sue}
 
-If the employer dismisses you for urgent operational reasons, it can offer you severance in the letter of dismissal. To do so, it must state that the dismissal is based on operational reasons. It must also state that you can claim severance if you let the deadline for a claim pass (section 1a(1) KSchG). If you then do not sue, the claim arises when the notice period expires.
+If the employer dismisses you for urgent operational reasons, it can offer you severance in the letter of dismissal. To do so, it must state that the dismissal is based on operational reasons. It must also state that you can claim severance if you let the deadline for a claim pass (section 1a(1) KSchG). If you then do not bring a claim, your entitlement arises when the notice period expires.
 
 The amount is fixed by law: 0.5 months' pay for each year of employment (section 1a(2) KSchG). A period of more than six months is rounded up to a full year. Monthly pay means the money and benefits in kind you are entitled to in your final month (section 10(3) KSchG).
 
 An example: you have worked for seven years and eight months and earn €4,000 gross a month. Eight years are counted, so 8 × 0.5 × €4,000 = €16,000 gross.
 
-The offer is convenient. But if you accept it, you give up the chance to have the dismissal itself reviewed. Have that checked before the three weeks are up.
+The offer is convenient. But if you accept it, you give up the chance to have the dismissal itself reviewed by the court. Have it checked before the three weeks are up.
 
-## How severance usually comes about {m: Claim, default of acceptance, conciliation hearing}
+## How severance usually comes about {m: Claim, back pay risk, conciliation hearing}
 
-In most cases, severance is the result of an agreement. The employer pays to get rid of a litigation risk. How high it rates that risk determines the amount.
+In most cases, severance is the result of an agreement. The employer pays to remove a litigation risk, and how highly it rates that risk determines the amount.
 
-The starting point is almost always an unfair dismissal claim. You must file it with the labour court within three weeks of receiving the written dismissal (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is as a rule deemed valid (section 7 KSchG). What to do in the first few days is set out in the guide [You've been dismissed](/guides/dismissal-first-steps.html).
+The starting point is almost always a claim challenging the dismissal. You must file it with the labour court within three weeks of receiving the written dismissal (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is as a rule deemed valid (section 7 KSchG). What to do in the first few days is set out in the guide [You've been dismissed](/guides/dismissal-first-steps.html).
 
-**The employer's risk: back pay.** If the employer loses the case, as a rule it owes your salary for the time after the notice period ended, although you did not work (section 615 sentence 1 BGB). The longer the proceedings last, the larger this amount becomes.
+**The employer's risk: back pay.** If the employer loses the case, as a rule it owes your salary for the time after the notice period ended, even though you did not work (section 615 sentence 1 BGB). The longer the proceedings last, the larger this amount becomes.
 
 However, anything you earn elsewhere in the meantime, or maliciously fail to earn, is deducted (section 615 sentence 2 BGB, section 11 KSchG). Unemployment benefit is deducted too; the employer reimburses it to the employment agency (section 11 sentence 1 no. 3 and sentence 2 KSchG). A new job therefore reduces the employer's risk, and often its willingness to pay.
 
 **The conciliation hearing.** Proceedings in the labour court begin with a conciliation hearing (_Güteverhandlung_) before the presiding judge (section 54(1) ArbGG). In dismissal cases it is meant to take place within two weeks of the claim being filed (section 61a(2) ArbGG). This is the first opportunity to reach a settlement with the court's help, for example on severance. A settlement is recorded in the minutes (section 54(3) ArbGG).
 
-**What affects the amount.** What matters most is how open to challenge the dismissal is. Questions like these play a part:
+**What affects the amount.** What matters most is how vulnerable the dismissal is to challenge. Questions like these play a part:
 
 - Does the Dismissal Protection Act apply to you? Your employment must have lasted more than six months, and the business must not be a small business (sections 1(1) and 23(1) KSchG).
 - Does the stated reason hold up, and did the employer follow the formal steps, such as consulting the works council?
@@ -86,15 +86,15 @@ Since 1 January 2025, employers no longer apply the one-fifth rule when withhold
 
 Whether the conditions are met in your case also depends on when and how the severance is paid. Discuss this with your tax adviser before you agree on the payment date.
 
-## Unemployment benefit: suspension and benefit ban {m: Respect the notice period, avoid a suspension}
+## Unemployment benefit: benefit on hold and suspension period {m: Respect the notice period, avoid a suspension period}
 
 Two rules can mean that you receive no unemployment benefit for a time even though you are unemployed.
 
-**Suspension if employment ends early.** Suppose you receive severance and your employment ends earlier than it would have with the employer's ordinary notice period. Benefit is then suspended until the day the notice period would have expired (section 158(1) SGB III). The suspension lasts at most one year and is also capped by reference to a share of the severance (section 158(2) SGB III). So make sure the agreed end date respects the notice period.
+**Benefit on hold if employment ends early.** Suppose you receive severance and your employment ends earlier than it would have with the employer's ordinary notice period. Benefit is then put on hold until the day the notice period would have expired (section 158(1) SGB III). This lasts at most one year and is also capped by reference to a share of the severance (section 158(2) SGB III). So make sure the agreed end date respects the notice period.
 
-**Benefit ban if you end it yourself.** You may end the employment yourself, for example by signing a termination agreement (_Aufhebungsvertrag_). Without good cause, you then face a benefit ban (_Sperrzeit_) (section 159(1) sentence 2 no. 1 SGB III). As a rule it lasts twelve weeks (section 159(3) SGB III). In addition, the period for which you receive benefit is shortened, by at least a quarter after a twelve-week ban (section 148(1) no. 4 SGB III). When the employment agency accepts good cause, and what role the amount of severance plays, is explained in the guide [Termination agreement](/guides/termination-agreement.html).
+**Suspension period if you end it yourself.** If you end the employment yourself without good cause, for example by signing a termination agreement (_Aufhebungsvertrag_), you face a suspension period (_Sperrzeit_) (section 159(1) sentence 2 no. 1 SGB III). As a rule it lasts twelve weeks (section 159(3) SGB III). In addition, the period for which you receive benefit is shortened, by at least a quarter after a twelve-week suspension (section 148(1) no. 4 SGB III). When the employment agency accepts good cause, and what role the amount of severance plays, is explained in the guide [Termination agreement](/guides/termination-agreement.html).
 
-Separately, you must register as looking for work at least three months before your employment ends. If you learn of the end date later, you have three days from then (section 38(1) SGB III). This also applies if you go to court. Registering late can lead to a one-week benefit ban (section 159(1) sentence 2 no. 9 and (6) SGB III).
+Separately, you must register as a jobseeker at least three months before your employment ends. If you learn of the end date later, you have three days from then (section 38(1) SGB III). This also applies if you go to court. Registering late can lead to a one-week suspension period (section 159(1) sentence 2 no. 9 and (6) SGB III).
 
 ## What the agreement should cover {m: Amount, due date, end date, waiver clause}
 
@@ -104,9 +104,9 @@ If you agree on severance, the agreement should at least cover:
 - when it is due and whether it passes to your heirs,
 - the end date, aligned with the ordinary notice period,
 - garden leave, remaining holiday, bonuses and your reference,
-- the waiver clause: check which claims it is meant to settle.
+- the general settlement clause: check which claims it is meant to settle.
 
-**Your residence permit.** If your residence permit is tied to your job, please get separate advice early, ideally before you sign anything; I do not advise on residence law.
+**Your residence permit.** If your residence permit is tied to your job, please seek separate advice early, ideally before you sign anything; I do not advise on residence law.
 
 ## Checklist: severance
 
@@ -115,7 +115,7 @@ If you agree on severance, the agreement should at least cover:
 3. Check any redundancy scheme, collective agreement and your contract for severance provisions.
 4. Work out your length of service and your last monthly pay, including benefits in kind.
 5. Have the dismissal reviewed before you accept an offer.
-6. Register as looking for work: at least three months before the end, or within three days of learning of it if the notice is shorter.
+6. Register as a jobseeker: at least three months before the end, or within three days of learning of it if the notice is shorter.
 7. If you settle: compare the end date with the ordinary notice period.
 8. Discuss the tax consequences and the payment date with your tax adviser.
 9. Notify your legal expenses insurer, if you have one.

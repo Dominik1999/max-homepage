@@ -11,14 +11,14 @@ stand: 2026-12-01
 Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
-> - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn** unless a right to do so has been expressly agreed. The law provides for no time to think it over; you have to take that time yourself.
+> - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn** unless a right to do so has been expressly agreed. The law gives you no cooling-off period; you have to take time to think it over yourself.
 > - Without good cause, you risk a **twelve-week suspension** of unemployment benefit, and the period for which you receive benefit is shortened.
 > - You only get severance if it is in the agreement. The amount is a matter for negotiation.
 > - Besides the severance, check above all the end date, garden leave, reference, remaining holiday and the general settlement clause.
 
-A termination agreement ends the employment by mutual consent. That is attractive for employers because they avoid a dismissal and its risks. They need no grounds for dismissal and no consultation of the works council, and there is no threat of an unfair dismissal claim.
+A termination agreement ends the employment by mutual consent. That is attractive for employers because they avoid a dismissal and its risks. They need no grounds for dismissal and no consultation of the works council, and there is no risk of a claim challenging a dismissal.
 
-For you, a termination agreement can make sense, for example if you want to leave anyway or a good severance is on offer. But you should know what you are giving up before you sign.
+For you, a termination agreement can make sense, for example if you want to leave anyway or a good severance package is on offer. But you should know what you are giving up before you sign.
 
 ## No second chance after signing
 
@@ -30,7 +30,7 @@ According to the Federal Labour Court, the mere lack of time to think it over is
 
 Separately, you can rescind the agreement if you were induced to sign it by fraudulent deception or unlawful threat (section 123 BGB). You must do so within one year of discovering the deception or of the coercive situation ending (section 124 BGB).
 
-Both are emergency exits. In practice this means: don't sign at the first meeting. Ask for the draft, take it away and have it checked. A serious offer can withstand that.
+Both are emergency exits. In practice this means: don't sign at the first meeting. Ask for the draft, take it away and have it checked. A serious offer will survive that.
 
 ## Form of the agreement
 
@@ -38,7 +38,7 @@ A termination agreement requires written form; electronic form is excluded (sect
 
 ## Benefit suspension (_Sperrzeit_)
 
-If you end your employment yourself and become unemployed as a result, you will as a rule be given a twelve-week suspension period (_Sperrzeit_). This does not apply if you have good cause (section 159(1) sentence 2 no. 1 and (3) SGB III). Ending it yourself includes, for example, concluding a termination agreement.
+If you end your employment yourself and become unemployed as a result, the employment agency will as a rule impose a twelve-week suspension period (_Sperrzeit_). This does not apply if you have good cause (section 159(1) sentence 2 no. 1 and (3) SGB III). Ending it yourself includes, for example, concluding a termination agreement.
 
 During that time no unemployment benefit is paid. In addition, your entitlement period is shortened, by at least a quarter in the case of a twelve-week suspension (section 148(1) no. 4 SGB III).
 
@@ -53,9 +53,9 @@ and, in addition, severance of up to 0.5 months' salary per year of employment i
 
 The guidelines are internal instructions of the employment agency.
 
-Suppose the employment ends earlier than it would have with ordinary notice from the employer, and you receive severance. Unemployment benefit is then also suspended until the day on which the notice period would have expired. That notice period is counted from the day you conclude the termination agreement (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
+Suppose the employment ends earlier than it would have with ordinary notice from the employer, and you receive severance. Unemployment benefit is then also put on hold until the day on which the notice period would have expired. That notice period is counted from the day you conclude the termination agreement (section 158(1) SGB III). As a rule, the end date should therefore observe the notice period.
 
-With a termination agreement, too, you must register as looking for work within three days if the end is fewer than three months away (section 38(1) SGB III).
+With a termination agreement, too, you must register as a jobseeker within three days if the end is fewer than three months away (section 38(1) SGB III).
 
 ## What the agreement should cover
 
@@ -69,7 +69,7 @@ With a termination agreement, too, you must register as looking for work within 
 
 **Reference.** On request, you are entitled to a qualified reference that also assesses your performance and conduct (section 109 GewO). Agree the overall grade or, better still, the full wording, plus your right to submit your own draft.
 
-**Bonus, company car, company pension, non-compete.** These points are often lost in the rush and frequently involve larger sums than the severance.
+**Bonus, company car, company pension, non-compete.** These points often get lost in the rush and frequently involve more money than the severance.
 
 **General settlement clause.** Many agreements end with a sentence stating that, once the agreement has been performed, all mutual claims are settled. This can also extinguish claims you have not thought of: outstanding bonuses, overtime, commission, expenses. Check what is still outstanding before you sign and include it expressly in the agreement.
 
@@ -87,13 +87,13 @@ With a termination agreement, too, you must register as looking for work within 
 8. Reference: agree a grade or the text.
 9. Bonus, company car, company pension, non-compete dealt with?
 10. General settlement clause: expressly exclude outstanding claims.
-11. Register as looking for work within three days if the end is fewer than three months away.
+11. Register as a jobseeker within three days if the end is fewer than three months away.
 12. Clarify tax questions with your tax adviser.
 
 ## When to get a lawyer involved
 
-Before you sign. After signing, the only routes left are the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
+Before you sign. After signing, the only routes left are a breach of the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
 
-Termination agreements are familiar to me from both sides, from advising employers and employees. In the first consultation we go through the draft together, and you find out where the risks and the room for negotiation lie.
+I know termination agreements from both sides, having advised employers and employees. In the first consultation we go through the draft together, and you find out where the risks and the room for negotiation lie.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

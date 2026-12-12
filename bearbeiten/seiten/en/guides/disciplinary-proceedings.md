@@ -13,18 +13,18 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 
 > **Key points**
 > - You **do not have to comment on the allegations**. Your employer must tell you so at the outset.
-> - In Berlin you have one month for a written statement; at federal level it is **one month at most**. You must say whether you want to give an oral statement within two weeks in Berlin, and within two weeks at most at federal level.
+> - In Berlin you have one month for a written statement; at federal level it is **one month at most**. You must declare whether you wish to make an oral statement within two weeks in Berlin, and within at most two weeks at federal level.
 > - Have the file inspected before you say anything.
 > - Since 1 April 2024, federal authorities can impose any measure themselves, including removal from service. In Berlin, the authority still has to bring a disciplinary action in court for that.
-> - If criminal proceedings are running in parallel, the factual findings of a final criminal judgment also bind the disciplinary proceedings.
+> - If criminal proceedings are running in parallel, the factual findings of a final criminal judgment are also binding in the disciplinary proceedings.
 
-Disciplinary proceedings usually start with a letter. Proceedings have been opened, you are accused of a breach of duty (_Dienstvergehen_), and you are asked to respond. What you do or don't do now often carries through to the end of the proceedings.
+Disciplinary proceedings usually start with a letter. Proceedings have been opened, you are accused of a breach of duty (_Dienstvergehen_), and you are asked to respond. What you do, or fail to do, now often shapes the proceedings to the very end.
 
 This guide covers federal civil servants under the Federal Disciplinary Act (_Bundesdisziplinargesetz_, BDG). It also covers civil servants of the State of Berlin under the Berlin Disciplinary Act (_Disziplinargesetz_, DiszG). Civil servants of other German states are covered by their own state laws.
 
 ## What it is about {m: Breach of duty and possible measures}
 
-Civil servants commit a breach of duty if they culpably fail to meet their obligations. Conduct outside work only counts under narrower conditions. In the individual case, it must be particularly likely to undermine the trust your office depends on (section 47(1) sentence 2 BeamtStG). For federal civil servants, it is also enough if it undermines trust in a way that matters for the standing of the civil service (section 77(1) sentence 2 BBG).
+Civil servants commit a breach of duty if they culpably fail to meet their obligations. Off-duty conduct counts only under narrower conditions. In the individual case, it must be particularly likely to undermine the trust on which your office depends (section 47(1) sentence 2 BeamtStG). For federal civil servants, it is also enough if it undermines trust in a way that matters for the standing of the civil service (section 77(1) sentence 2 BBG).
 
 The possible measures range from a reprimand, a fine and a reduction in pay to demotion and removal from service (section 5(1) BDG, section 5(1) DiszG). Civil servants on probation or on revocable appointment can only be given a reprimand or a fine. They can, however, face dismissal because of the breach of duty (section 5(3) BDG, section 5(3) DiszG).
 
@@ -32,14 +32,14 @@ If there are sufficient factual indications of a breach of duty, the superior mu
 
 ## Your rights at the outset {m: Right to silence, representation, caution}
 
-You must be informed that proceedings have been opened without undue delay, as soon as this is possible without jeopardising the investigation. You must be told which breach of duty you are accused of (section 20(1) BDG, section 20(1) DiszG).
+You must be informed without undue delay that proceedings have been opened, as soon as this is possible without jeopardising the investigation. You must be told which breach of duty you are accused of (section 20(1) BDG, section 20(1) DiszG).
 
 At the same time, you must be told about two rights:
 
 - You are free to make an oral or written statement or not to comment on the allegations at all.
-- You may use an authorised representative or an adviser at any time.
+- You may be assisted by an authorised representative or an adviser at any time.
 
-If this caution was not given or was wrong, your statement may not be used to your disadvantage (section 20(3) BDG, section 20(3) DiszG). So keep the letter opening the proceedings. Also note down whether you were questioned orally beforehand, and by whom.
+If this caution was not given or was incorrect, your statement may not be used to your disadvantage (section 20(3) BDG, section 20(3) DiszG). So keep the letter opening the proceedings. Also note down whether you were questioned orally beforehand, and by whom.
 
 Whether and when you comment is a tactical decision. It often makes sense not to comment on the allegations at first and to decide only after inspecting the file. The same applies to conversations about the allegations with superiors or colleagues.
 
@@ -52,7 +52,7 @@ Your employer sets deadlines for your statement. The wording differs between fed
 
 If you declared in time that you want to make an oral statement, the hearing must take place within three weeks. If compelling reasons prevent you from attending or meeting a deadline, say so without delay; the deadline must then be extended or you must be summoned again. Deadlines and summonses are formally served on you (section 20(2) BDG, section 20(2) DiszG).
 
-Once the investigation is complete, you get the opportunity to make a final statement, subject to the same deadlines (section 30 BDG, section 30 DiszG). By then at the latest, you should know the whole file.
+Once the investigation is complete, you get the opportunity to make a final statement, subject to the same deadlines (section 30 BDG, section 30 DiszG). By then at the latest, you should be familiar with the whole file.
 
 ## File access and evidence {m: Read the file, request evidence}
 
@@ -69,11 +69,11 @@ The authority must investigate both incriminating and exonerating circumstances 
 
 If a breach of duty is not proven or no measure is called for, the proceedings are discontinued (section 32(1) BDG, section 32(1) DiszG). Otherwise a measure follows. Who imposes it depends on whether you are a federal or a Berlin civil servant.
 
-**Federal.** Since 1 April 2024, the authority imposes every disciplinary measure by disciplinary order (_Disziplinarverfügung_) (section 33(1) BDG). Demotion and removal from service are imposed by the highest service authority (section 34(4) BDG). It can delegate this power to the superiors directly below it (section 34(5) BDG). Proceedings opened before 1 April 2024 continue under the old law (section 85 BDG).
+**Federal.** Since 1 April 2024, the authority imposes all disciplinary measures by disciplinary order (_Disziplinarverfügung_) (section 33(1) BDG). Demotion and removal from service are imposed by the highest service authority (section 34(4) BDG). It can delegate this power to the superiors directly below it (section 34(5) BDG). Proceedings opened before 1 April 2024 continue under the old law (section 85 BDG).
 
 **Berlin.** A disciplinary order can only impose a reprimand, a fine or a reduction in pay or pension (section 33(1) DiszG). For demotion, removal from service or withdrawal of pension, the highest service authority must bring a disciplinary action (_Disziplinarklage_) in the administrative court (section 34 DiszG). In Berlin, the court therefore still decides on the most serious measures.
 
-A disciplinary order is not necessarily the authority's final word. Higher superiors or the highest service authority can make it harsher within three months of service (section 35(3) BDG). In Berlin they can also bring a disciplinary action within that period (section 35(3) DiszG).
+A disciplinary order is not necessarily the authority's final word. Higher superiors or the highest service authority can make it harsher within three months of its service (section 35(3) BDG). In Berlin they can also bring a disciplinary action within that period (section 35(3) DiszG).
 
 ## Objection and court action: the deadlines {m: As a rule, one month}
 
@@ -89,11 +89,11 @@ The deadlines only start to run if you were properly informed of your right to c
 
 ## Suspension from duty and withholding of pay {m: Up to 50 per cent of pay}
 
-The authority can suspend you from duty when or after opening the proceedings. This requires that removal from service is likely or, for civil servants on probation or revocable appointment, dismissal. It is also enough if your remaining in post would seriously impair operations or the investigation. The suspension must then not be disproportionate (section 38(1) BDG, section 38(1) DiszG).
+The authority can suspend you from duty when or after opening the proceedings. This requires that you are likely to be removed from service or, if you are on probation or revocable appointment, dismissed. It is also enough if your remaining in post would seriously impair operations or the investigation. The suspension must then not be disproportionate (section 38(1) BDG, section 38(1) DiszG).
 
 If the authority expects removal from service, it can also withhold up to 50 per cent of your monthly pay (section 38(2) BDG, section 38(2) DiszG). At federal level there are further cases, for example criminal proceedings that are likely to lead to loss of civil servant status (section 38(1) sentence 1 no. 2 BDG). If a federal authority itself orders removal from service, it must as a rule suspend you and withhold pay (section 38(1) sentence 2 and (2) sentence 2 BDG).
 
-At federal level, you can apply to the administrative court to suspend the suspension and the withholding of pay. The court will do so if there are serious doubts about their lawfulness (section 63 BDG). The same applies in Berlin by virtue of section 41 DiszG (section 63 BDG in the 2020 version).
+At federal level, you can apply to the administrative court for a stay of the suspension and the withholding of pay. The court will grant it if there are serious doubts about their lawfulness (section 63 BDG). The same applies in Berlin by virtue of section 41 DiszG (section 63 BDG in the 2020 version).
 
 If the proceedings end without removal from service, withheld pay is in principle paid back (section 40 BDG, section 40 DiszG). If removal becomes final, it is forfeited.
 
@@ -101,7 +101,7 @@ If the proceedings end without removal from service, withheld pay is in principl
 
 Some allegations also concern criminal law. If charges are brought over the same facts, the disciplinary proceedings are in principle put on hold (section 22(1) BDG, section 22(1) DiszG). This does not apply if there are no reasonable doubts about the facts. The disciplinary proceedings resume at the latest once the criminal proceedings have been concluded with final effect (section 22(2) BDG, section 22(2) DiszG).
 
-The factual findings of a final criminal judgment are binding in the disciplinary proceedings (section 23(1) BDG, section 23(1) DiszG). What is established in the criminal case can hardly be challenged afterwards. So coordinate what you say in both sets of proceedings from the start.
+The factual findings of a final criminal judgment are binding in the disciplinary proceedings (section 23(1) BDG, section 23(1) DiszG). What is established in the criminal case can scarcely be challenged afterwards. So coordinate what you say in both sets of proceedings from the start.
 
 Sometimes a penalty, regulatory fine or other sanction (_Ordnungsmaßnahme_) has already been imposed with final effect. A reprimand or fine for the same facts is then ruled out. The same applies if the criminal proceedings were discontinued after you met conditions imposed on you (section 153a StPO). A reduction in pay is then only permitted if it is additionally needed to make you comply with your duties (section 14(1) BDG). In Berlin, the same applies to demotion (section 14(1) DiszG). The provision does not rule out removal from service.
 
@@ -109,7 +109,7 @@ After a final acquittal, a measure for the same facts is only possible by way of
 
 ## Duration and costs {m: Court deadline after six months, costs if discontinued}
 
-Disciplinary proceedings must be conducted swiftly (section 4 BDG, section 4 DiszG). If the authority has not concluded the proceedings six months after opening them, you can apply to the administrative court to set a deadline for concluding them (section 62(1) BDG). The same applies in Berlin by virtue of section 41 DiszG. The six-month period does not run while the proceedings are on hold because of criminal proceedings. The court only sets a deadline if it sees no sufficient reason for the delay (section 62(2) BDG).
+Disciplinary proceedings must be conducted swiftly (section 4 BDG, section 4 DiszG). If the authority has not concluded the proceedings within six months of opening them, you can apply to the administrative court to set a deadline for concluding them (section 62(1) BDG). The same applies in Berlin by virtue of section 41 DiszG. The six-month period does not run while the proceedings are on hold because of criminal proceedings. The court only sets a deadline if it sees no sufficient reason for the delay (section 62(2) BDG).
 
 If the proceedings are discontinued, the employer bears the expenses. It then also reimburses your necessary costs, including your representative's fees (section 37(2) and (4) BDG, section 37(2) and (4) DiszG). If the proceedings are discontinued even though there was a breach of duty, you can be ordered to bear some or all of the expenses.
 

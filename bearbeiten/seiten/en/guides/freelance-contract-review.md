@@ -11,11 +11,11 @@ stand: 2026-12-01
 Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
-> - Without a contractual provision, you are liable for any negligence without limit. Liability can be capped, but only within legal limits.
+> - Unless the contract says otherwise, you are liable without limit for any negligence. Liability can be capped, but only within legal limits.
 > - Payment terms of more than 60 days are only valid under narrow conditions. In the client's standard terms, even more than 30 days is presumed to be too long.
 > - Without precise provisions, rights of use only extend as far as the purpose of the contract requires.
-> - Contractual penalties and post-contractual non-competes deserve a second look.
-> - What decides false self-employment is how the work is actually done in practice; the heading "freelance work" alone decides nothing.
+> - Contractual penalties and post-termination non-competes deserve a second look.
+> - What decides false self-employment is how the work is actually done in practice; the heading 'freelance work' alone decides nothing.
 
 Freelance contracts are often signed quickly because the project is pressing. The disputes come later, and they are often about the same few clauses. This guide goes through them one by one. It is aimed at freelancers and at businesses that engage freelancers; their interests are often mirror images of each other.
 
@@ -23,13 +23,13 @@ Freelance contracts are often signed quickly because the project is pressing. Th
 
 If the contract says nothing, the freelancer is liable for intent and any negligence (section 276(1) BGB) and owes full damages (section 280(1) BGB). With consulting, IT or creative services, the client's consequential losses can be many times the fee.
 
-A limitation is common and sensible, for example to the contract value or to the sum insured under professional indemnity insurance. The limits:
+Limiting liability is common and sensible, for example to the contract value or to the sum insured under professional indemnity insurance. The limits:
 
 - Liability for intent cannot be excluded in advance (section 276(3) BGB).
 - In pre-formulated terms (standard terms and conditions), an exclusion or limitation for injury to life, body or health and for gross negligence is invalid (section 309 no. 7 BGB). Section 309 does not apply directly to contracts with businesses. But such clauses can then also be invalid under section 307 BGB (section 310(1) sentence 2 BGB).
-- Some duties are so central that the other party must be able to rely on them, or the purpose of the contract is at risk. Liability for these cannot be limited at will in standard terms either (section 307(2) no. 2 BGB). A cap should therefore cover the typically foreseeable losses.
+- Some duties are so central that the other party must be able to rely on them, because breaching them would put the purpose of the contract at risk. Liability for these cannot be limited at will in standard terms either (section 307(2) no. 2 BGB). A cap should therefore cover the typically foreseeable losses.
 
-As a client, you should conversely make sure that the limitation matches the risk you actually bear.
+Conversely, as a client, make sure that the limitation matches the risk you actually bear.
 
 ## Payment terms
 
@@ -37,15 +37,15 @@ An agreed payment term of more than 60 days after receipt of the work or the inv
 
 If the payment term is in the client's standard terms, a period of more than 30 days is presumed to be unreasonably long (section 308 no. 1a BGB). The same applies to a review or acceptance period of more than 15 days (section 308 no. 1b BGB). Both rules also apply between businesses.
 
-Also look out for interim payments on longer projects and for when work is deemed accepted. What applies if the client still does not pay is described in the guide "Client won't pay".
+Also look out for interim payments on longer projects and for when work is deemed accepted. What applies if the client still does not pay is described in the guide [Client won't pay](/guides/unpaid-invoice.html).
 
 ## Rights of use
 
-With texts, designs, photos or software, as a rule, the freelancer owns the copyright. The client may only use the result to the extent that rights of use have been granted. If the types of use are not expressly specified one by one, the purpose of the contract determines their scope. What counts is the purpose on which both sides based the contract (section 31(5) UrhG, the so-called purpose-of-transfer rule).
+With texts, designs, photos or software, the copyright as a rule belongs to the freelancer. The client may only use the result to the extent that rights of use have been granted. If the types of use are not expressly specified one by one, the purpose of the contract determines their scope. What counts is the purpose on which both sides based the contract (section 31(5) UrhG, the 'purpose of transfer' rule).
 
-For clients, this means: if you want to use the result later for other purposes, in other countries or after editing it, you have to agree this expressly. For freelancers, it means: you can deliberately limit the scope (non-exclusive or exclusive, duration, territory, media) and ask for more for further-reaching rights. It is often agreed that the rights only pass once payment has been made in full.
+For clients, this means: if you want to use the result later for other purposes, in other countries or after editing it, you have to agree this expressly. For freelancers, it means: you can deliberately limit the scope (non-exclusive or exclusive, duration, territory, media) and charge more for wider rights. It is often agreed that the rights only pass once payment has been made in full.
 
-If the agreed fee is not fair, the author can demand that the contract be adjusted accordingly. The contract cannot deviate from this to the author's disadvantage (section 32(1) sentence 3, (3) UrhG).
+If the agreed remuneration is not equitable, the author can demand that the contract be amended accordingly. The contract cannot deviate from this to the author's disadvantage (section 32(1) sentence 3, (3) UrhG).
 
 ## Ending the contract
 
@@ -65,19 +65,19 @@ If the penalty has become payable and is disproportionately high, a court can re
 
 ## Non-competes and client protection
 
-During the term of the contract, a non-compete within narrow limits is common. After the contract ends, it considerably restricts your ability to earn a living.
+During the term of the contract, a non-compete within narrow limits is common. After the contract ends, a non-compete considerably restricts your ability to earn a living.
 
 For commercial employees, the law requires, among other things, compensation of at least half of the remuneration last received. In addition, the ban may last no more than two years (sections 74, 74a HGB). The Federal Court of Justice has applied these rules to economically dependent freelancers because they are similarly in need of protection (Federal Court of Justice, judgment of 10 April 2003, III ZR 196/02). Whether that applies in an individual case depends on how dependent on the client you actually are.
 
-A client protection clause that only bars you from working for certain of the client's customers is also a non-compete. A client protection clause restricts you less than a general ban. But for economically dependent freelancers, it also needs compensation. The Federal Court of Justice case concerned exactly such a clause: without compensation, it was not binding.
+A client protection clause that only bars you from working for certain of the client's customers is also a non-compete. It restricts you less than a general ban, but for economically dependent freelancers it too requires compensation. The Federal Court of Justice case concerned exactly such a clause: without compensation, it was not binding.
 
 ## False self-employment
 
 Whether someone is self-employed or employed is decided by the actual circumstances. Indications of employment are working under instructions and being integrated into the client's work organisation (section 7(1) SGB IV). If the way the work is actually carried out shows an employment relationship, the label in the contract is irrelevant (section 611a(1) BGB).
 
-The risk lies mainly with the client: it owes the total social security contribution (section 28e SGB IV). It can only recover the employee's share to a limited extent through later deductions from pay (section 28g SGB IV). For the freelancer, reclassification can have employment law consequences, for example claims to holiday and protection against dismissal.
+The risk lies mainly with the client: it owes the total social security contribution (section 28e SGB IV). It can only recover the employee's share to a limited extent through later deductions from pay (section 28g SGB IV). For the freelancer, reclassification can have employment law consequences, for example entitlement to holiday and protection against dismissal.
 
-The status determination procedure at the German Pension Insurance (_Deutsche Rentenversicherung Bund_) provides clarity (section 7a SGB IV). Under current law, it can be applied for even before the work begins (section 7a(4a) SGB IV). That rule expires at the end of 30 June 2027 unless the legislature extends it (section 7a(7) SGB IV).
+The status determination procedure before the German Federal Pension Insurance (_Deutsche Rentenversicherung Bund_) provides clarity (section 7a SGB IV). Under current law, it can be applied for even before the work begins (section 7a(4a) SGB IV). That rule expires at the end of 30 June 2027 unless the legislature extends it (section 7a(7) SGB IV).
 
 The Federal Ministry for Economic Affairs and the Federal Ministry of Labour presented key points for a reform in October 2026 that would remove this time limit. There is no draft bill yet (as of December 2026).
 
@@ -87,7 +87,7 @@ Typical warning signs:
 - an email address at the client's domain and integration into team structures like an employee
 - only one client over a long period
 - no equipment of your own
-- no possibility of turning work down
+- no freedom to turn work down
 
 ## Checklist: freelance contract
 
@@ -106,6 +106,6 @@ Typical warning signs:
 
 When the contract comes from the client and liability or rights go far beyond the project. Also when it contains a non-compete or a contractual penalty, or when, as a business, you use several freelancers on a long-term basis. A review before signing usually costs less than a dispute afterwards.
 
-In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together; you find out which clauses I would change and what to expect for a more extensive review.
+In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together; you find out which clauses I would change and what a fuller review would involve.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*
