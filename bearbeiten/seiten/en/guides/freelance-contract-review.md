@@ -16,7 +16,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Without precise provisions, rights of use only extend as far as the purpose of the contract requires.
 > - Contractual penalties and post-contractual non-competes deserve a second look.
 > - What decides false self-employment is how the work is actually done in practice; the heading "freelance work" alone decides nothing.
-> - **Due to sign soon?** Send it to me or call: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 Freelance contracts are often signed quickly because the project is pressing. The disputes come later, and they are often about the same few clauses. This guide goes through them one by one. It is aimed at freelancers and at businesses that engage freelancers; their interests are often mirror images of each other.
 
@@ -107,8 +106,6 @@ Typical warning signs:
 
 When the contract comes from the client and liability or rights go far beyond the project. Also when it contains a non-compete or a contractual penalty, or when, as a business, you use several freelancers on a long-term basis. A review before signing usually costs less than a dispute afterwards.
 
-In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together. I tell you which clauses I would change and what to expect for a more extensive review.
-
-We agree in advance how it will be billed. I usually reply to enquiries within one business day. The first consultation costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter.
+In [business and contract law](/business-and-contract-law.html), I review, draft and negotiate service and cooperation agreements for businesses, founders and freelancers, in English and German. In the first consultation we look at your contract together; you find out which clauses I would change and what to expect for a more extensive review.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

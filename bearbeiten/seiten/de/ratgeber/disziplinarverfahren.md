@@ -1,13 +1,13 @@
 ---
-titel: Disziplinarverfahren: Was Beamte jetzt wissen müssen | 925law
-beschreibung: Disziplinarverfahren eingeleitet? Schweigerecht, Äußerungsfristen, Akteneinsicht, Dienstenthebung und Rechtsschutz für Beamte des Bundes und Berlins.
+titel: Disziplinarverfahren: Was Beamt*innen wissen müssen | 925law
+beschreibung: Disziplinarverfahren eingeleitet? Schweigerecht, Äußerungsfristen, Akteneinsicht, Dienstenthebung und Rechtsschutz für Beamt*innen des Bundes und Berlins.
 paar: artikel-disziplinarverfahren
 nav: ratgeber
 rubrik: Beamtenverhältnis
 stand: 2026-12-06
 veroeffentlicht: 2026-12-06
 ---
-# Disziplinarverfahren: Was Beamte jetzt wissen müssen
+# Disziplinarverfahren: Was Beamt*innen jetzt wissen müssen
 
 Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
@@ -17,19 +17,18 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Lassen Sie die Akte einsehen, bevor Sie sich äußern.
 > - Beim Bund kann die Behörde seit dem 1. April 2024 jede Maßnahme selbst verhängen, auch die Entfernung aus dem Dienst. In Berlin muss sie dafür weiterhin Disziplinarklage erheben.
 > - Läuft parallel ein Strafverfahren, binden die tatsächlichen Feststellungen eines rechtskräftigen Strafurteils auch das Disziplinarverfahren.
-> - **Die Fristen sind kurz.** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Ein Disziplinarverfahren beginnt meist mit einem Schreiben. Ein Verfahren ist eingeleitet, Ihnen wird ein Dienstvergehen vorgeworfen, und Sie sollen sich äußern. Was Sie jetzt tun oder lassen, wirkt oft bis zum Ende des Verfahrens nach.
 
-Dieser Beitrag erklärt den Ablauf für Bundesbeamte nach dem Bundesdisziplinargesetz (BDG) und für Beamte des Landes Berlin nach dem Disziplinargesetz Berlin (DiszG). Für Beamte anderer Länder gelten eigene Landesgesetze.
+Dieser Beitrag erklärt den Ablauf für Bundesbeamt*innen nach dem Bundesdisziplinargesetz (BDG) und für Beamt*innen des Landes Berlin nach dem Disziplinargesetz Berlin (DiszG). Für Beamt*innen anderer Länder gelten eigene Landesgesetze.
 
 ## Worum es geht {m: Dienstvergehen und mögliche Maßnahmen}
 
-Ein Dienstvergehen begehen Beamte, wenn sie schuldhaft ihre Pflichten verletzen. Verhalten außerhalb des Dienstes zählt nur unter engeren Voraussetzungen. Es muss im Einzelfall in besonderem Maße geeignet sein, das für Ihr Amt bedeutsame Vertrauen zu beeinträchtigen (§ 47 Abs. 1 Satz 2 BeamtStG). Für Bundesbeamte genügt auch eine Beeinträchtigung des Vertrauens, die für das Ansehen des Beamtentums bedeutsam ist (§ 77 Abs. 1 Satz 2 BBG).
+Ein Dienstvergehen begehen Beamt*innen, wenn sie schuldhaft ihre Pflichten verletzen. Verhalten außerhalb des Dienstes zählt nur unter engeren Voraussetzungen. Es muss im Einzelfall in besonderem Maße geeignet sein, das für Ihr Amt bedeutsame Vertrauen zu beeinträchtigen (§ 47 Abs. 1 Satz 2 BeamtStG). Für Bundesbeamt*innen genügt auch eine Beeinträchtigung des Vertrauens, die für das Ansehen des Beamtentums bedeutsam ist (§ 77 Abs. 1 Satz 2 BBG).
 
-Mögliche Maßnahmen sind Verweis, Geldbuße, Kürzung der Dienstbezüge, Zurückstufung und Entfernung aus dem Beamtenverhältnis (§ 5 Abs. 1 BDG, § 5 Abs. 1 DiszG). Gegen Beamte auf Probe oder auf Widerruf sind nur Verweis und Geldbuße möglich. Für sie kann aber wegen des Dienstvergehens eine Entlassung drohen (§ 5 Abs. 3 BDG, § 5 Abs. 3 DiszG).
+Mögliche Maßnahmen sind Verweis, Geldbuße, Kürzung der Dienstbezüge, Zurückstufung und Entfernung aus dem Beamtenverhältnis (§ 5 Abs. 1 BDG, § 5 Abs. 1 DiszG). Gegen Beamt*innen auf Probe oder auf Widerruf sind nur Verweis und Geldbuße möglich. Für sie kann aber wegen des Dienstvergehens eine Entlassung drohen (§ 5 Abs. 3 BDG, § 5 Abs. 3 DiszG).
 
-Liegen zureichende tatsächliche Anhaltspunkte für ein Dienstvergehen vor, muss die oder der Dienstvorgesetzte ein Disziplinarverfahren einleiten (§ 17 Abs. 1 BDG, § 17 Abs. 1 DiszG). Ein Ermessen, darüber hinwegzusehen, hat sie oder er dann nicht.
+Liegen zureichende tatsächliche Anhaltspunkte für ein Dienstvergehen vor, muss die*der Dienstvorgesetzte ein Disziplinarverfahren einleiten (§ 17 Abs. 1 BDG, § 17 Abs. 1 DiszG). Ein Ermessen, darüber hinwegzusehen, hat sie*er dann nicht.
 
 ## Ihre Rechte zu Beginn {m: Schweigerecht, Beistand, Belehrung}
 
@@ -38,11 +37,11 @@ Sie sind über die Einleitung unverzüglich zu unterrichten, sobald das ohne Gef
 Gleichzeitig muss man Sie auf zwei Rechte hinweisen:
 
 - Es steht Ihnen frei, sich mündlich oder schriftlich zu äußern oder nicht zur Sache auszusagen.
-- Sie dürfen sich jederzeit einer oder eines Bevollmächtigten oder eines Beistands bedienen.
+- Sie dürfen sich jederzeit einer bevollmächtigten Person oder eines Beistands bedienen.
 
 Ist diese Belehrung unterblieben oder falsch, darf Ihre Aussage nicht zu Ihrem Nachteil verwertet werden (§ 20 Abs. 3 BDG, § 20 Abs. 3 DiszG). Heben Sie das Einleitungsschreiben deshalb auf. Notieren Sie außerdem, ob Sie vorher schon mündlich befragt wurden, und von wem.
 
-Ob und wann Sie sich äußern, ist eine taktische Entscheidung. Oft ist es sinnvoll, sich zunächst nicht zur Sache zu äußern und erst nach Einsicht in die Akte zu entscheiden. Das gilt auch für Gespräche mit Vorgesetzten oder Kollegen über den Vorwurf.
+Ob und wann Sie sich äußern, ist eine taktische Entscheidung. Oft ist es sinnvoll, sich zunächst nicht zur Sache zu äußern und erst nach Einsicht in die Akte zu entscheiden. Das gilt auch für Gespräche mit Vorgesetzten oder Kolleg*innen über den Vorwurf.
 
 ## Die Fristen für Ihre Äußerung {m: Bund höchstens, Berlin fest: ein Monat und zwei Wochen}
 
@@ -68,7 +67,7 @@ Die Behörde muss belastende und entlastende Umstände ermitteln (§ 21 Abs. 1 B
 
 ## Wie das Verfahren endet: Bund und Berlin {m: Disziplinarverfügung oder Disziplinarklage}
 
-Ist ein Dienstvergehen nicht erwiesen oder eine Maßnahme nicht angezeigt, wird das Verfahren eingestellt (§ 32 Abs. 1 BDG, § 32 Abs. 1 DiszG). Andernfalls kommt es zu einer Maßnahme. Wer sie verhängt, hängt davon ab, ob Sie Bundes- oder Landesbeamter sind.
+Ist ein Dienstvergehen nicht erwiesen oder eine Maßnahme nicht angezeigt, wird das Verfahren eingestellt (§ 32 Abs. 1 BDG, § 32 Abs. 1 DiszG). Andernfalls kommt es zu einer Maßnahme. Wer sie verhängt, hängt davon ab, ob Sie Bundes- oder Landesbeamt*in sind.
 
 **Bund.** Seit dem 1. April 2024 spricht die Behörde jede Disziplinarmaßnahme durch Disziplinarverfügung aus (§ 33 Abs. 1 BDG). Zurückstufung und Entfernung aus dem Beamtenverhältnis verhängt die oberste Dienstbehörde (§ 34 Abs. 4 BDG). Sie kann diese Befugnis auf unmittelbar nachgeordnete Dienstvorgesetzte übertragen (§ 34 Abs. 5 BDG).
 
@@ -90,7 +89,7 @@ Die Fristen beginnen nur mit einer ordnungsgemäßen Rechtsbehelfsbelehrung. Feh
 
 ## Vorläufige Dienstenthebung und Einbehaltung von Bezügen {m: Bis zu 50 Prozent der Bezüge}
 
-Die Behörde kann Sie mit oder nach der Einleitung vorläufig des Dienstes entheben. Das setzt voraus, dass voraussichtlich die Entfernung aus dem Beamtenverhältnis erfolgt, bei Beamten auf Probe oder Widerruf die Entlassung. Es genügt auch, wenn Ihr Verbleiben den Dienstbetrieb oder die Ermittlungen wesentlich beeinträchtigen würde. Die Maßnahme darf dann nicht außer Verhältnis stehen (§ 38 Abs. 1 BDG, § 38 Abs. 1 DiszG).
+Die Behörde kann Sie mit oder nach der Einleitung vorläufig des Dienstes entheben. Das setzt voraus, dass voraussichtlich die Entfernung aus dem Beamtenverhältnis erfolgt, bei Beamt*innen auf Probe oder Widerruf die Entlassung. Es genügt auch, wenn Ihr Verbleiben den Dienstbetrieb oder die Ermittlungen wesentlich beeinträchtigen würde. Die Maßnahme darf dann nicht außer Verhältnis stehen (§ 38 Abs. 1 BDG, § 38 Abs. 1 DiszG).
 
 Erwartet die Behörde die Entfernung, kann sie zusätzlich bis zu 50 Prozent Ihrer monatlichen Bezüge einbehalten (§ 38 Abs. 2 BDG, § 38 Abs. 2 DiszG). Beim Bund kommen weitere Fälle hinzu, etwa ein Strafverfahren, das voraussichtlich zum Verlust der Beamtenrechte führt (§ 38 Abs. 1 Satz 1 Nr. 2 BDG). Spricht die Bundesbehörde die Entfernung selbst aus, muss sie Sie in der Regel vorläufig entheben und Bezüge einbehalten (§ 38 Abs. 1 Satz 2, Abs. 2 Satz 2 BDG).
 
@@ -112,14 +111,14 @@ Nach einem rechtskräftigen Freispruch ist eine Maßnahme wegen desselben Sachve
 
 Disziplinarverfahren sind beschleunigt durchzuführen (§ 4 BDG, § 4 DiszG). Ist das behördliche Verfahren sechs Monate nach der Einleitung nicht abgeschlossen, können Sie beim Verwaltungsgericht beantragen, eine Frist zum Abschluss zu setzen (§ 62 Abs. 1 BDG). In Berlin gilt das über § 41 DiszG ebenso. Während einer Aussetzung wegen eines Strafverfahrens ist die Sechsmonatsfrist gehemmt. Das Gericht setzt eine Frist nur, wenn es keinen zureichenden Grund für die Verzögerung sieht (§ 62 Abs. 2 BDG).
 
-Wird das Verfahren eingestellt, trägt der Dienstherr die Auslagen. Er erstattet dann auch Ihre notwendigen Aufwendungen, einschließlich der Gebühren Ihres Bevollmächtigten (§ 37 Abs. 2 und 4 BDG, § 37 Abs. 2 und 4 DiszG). Wird trotz eines Dienstvergehens eingestellt, können Ihnen die Auslagen ganz oder teilweise auferlegt werden.
+Wird das Verfahren eingestellt, trägt der Dienstherr die Auslagen. Er erstattet dann auch Ihre notwendigen Aufwendungen, einschließlich der Gebühren einer bevollmächtigten Person (§ 37 Abs. 2 und 4 BDG, § 37 Abs. 2 und 4 DiszG). Wird trotz eines Dienstvergehens eingestellt, können Ihnen die Auslagen ganz oder teilweise auferlegt werden.
 
 ## Checkliste: die ersten Schritte
 
 1. Zustelldatum des Einleitungsschreibens notieren und alle Fristen in den Kalender eintragen.
 2. Prüfen: Wurden Sie über Ihr Schweigerecht und Ihr Recht auf einen Beistand belehrt?
-3. Sich nicht spontan zur Sache äußern, auch nicht im Gespräch mit Vorgesetzten oder Kollegen.
-4. Akteneinsicht beantragen, am besten über Ihren Bevollmächtigten.
+3. Sich nicht spontan zur Sache äußern, auch nicht im Gespräch mit Vorgesetzten oder Kolleg*innen.
+4. Akteneinsicht beantragen, am besten über Ihre bevollmächtigte Person.
 5. Bei zwingender Verhinderung sofort Fristverlängerung beantragen.
 6. Entscheiden: schriftlich äußern, mündlich äußern oder schweigen.
 7. Klären, ob auch strafrechtlich ermittelt wird, und die Äußerungen in beiden Verfahren abstimmen.
@@ -131,8 +130,6 @@ Wird das Verfahren eingestellt, trägt der Dienstherr die Auslagen. Er erstattet
 
 Am besten, sobald Sie von dem Verfahren erfahren, und in jedem Fall vor Ihrer ersten Äußerung zur Sache. Eine spontane Stellungnahme lässt sich kaum zurücknehmen. Wie das Verfahren ausgeht, hängt vom Einzelfall ab und lässt sich zu Beginn selten absehen.
 
-Ich habe selbst im öffentlichen Dienst gearbeitet und kenne die Abläufe in einer Behörde. Im Erstgespräch gehe ich den Vorwurf und die bisherigen Schreiben mit Ihnen durch. Sie erfahren, welche Fristen laufen, wie ich vorgehen würde und was das kosten würde.
+Die Abläufe in einer Behörde kenne ich aus eigener Tätigkeit im öffentlichen Dienst. Im Erstgespräch gehen wir den Vorwurf und die bisherigen Schreiben gemeinsam durch. Sie erfahren, welche Fristen laufen, wie ich vorgehen würde und was das kosten würde.
 
-Das Erstgespräch kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags, auf Deutsch oder Englisch.
-
-*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026 für Beamte des Bundes und des Landes Berlin. Er ersetzt keine Beratung im Einzelfall.*
+*Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026 für Beamt*innen des Bundes und des Landes Berlin. Er ersetzt keine Beratung im Einzelfall.*

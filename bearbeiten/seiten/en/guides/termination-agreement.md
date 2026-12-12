@@ -15,7 +15,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Without good cause, you risk a **twelve-week suspension** of unemployment benefit, and the period for which you receive benefit is shortened.
 > - You only get severance if it is in the agreement. The amount is a matter for negotiation.
 > - Besides the severance, check above all the end date, garden leave, reference, remaining holiday and the general settlement clause.
-> - **Asked to sign soon?** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 A termination agreement ends the employment by mutual consent. That is attractive for employers because they avoid a dismissal and its risks. They need no grounds for dismissal and no consultation of the works council, and there is no threat of an unfair dismissal claim.
 
@@ -95,6 +94,6 @@ With a termination agreement, too, you must register as looking for work within 
 
 Before you sign. After signing, the only routes left are the duty to negotiate fairly or rescission, and both are hard to prove. Before you sign, on the other hand, everything is still open to negotiation.
 
-I know termination agreements from both sides, from advising employers and employees. In the first consultation I go through the draft with you and tell you where I see risks and room for negotiation. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+Termination agreements are familiar to me from both sides, from advising employers and employees. In the first consultation we go through the draft together, and you find out where the risks and the room for negotiation lie.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

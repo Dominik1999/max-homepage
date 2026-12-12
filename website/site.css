@@ -1610,6 +1610,125 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .area-main > section#erstgespraech.m-acc.is-folded > .m-teaser, .area-main > section#first-consultation.m-acc.is-folded > .m-teaser { display: block; margin: -6px 0 12px; font-size: .875rem; line-height: 1.5; color: var(--muted); }
 }
 
+/* =================================================================
+   Tester-Runde 10.12.2026 (arbeitsstand/tester-runde/design.md)
+   (7) Logo überall als Doppelring: zwei Ringe in Koralle (nur Linie), "925" in Tinte.
+       Bezugsgeometrie im 120er-Raster: r 54 / r 45 (Markup in build_site.py MARK, Signatur, Steckbrief).
+       Strichstärken so, dass die Lücke auch bei 32–36 px offen bleibt (36 px: Ringe 1,5 / 1,05 px, Lücke 1,4 px).
+   (1) Mehr Luft: größere Abstände zwischen Zeilen, Blöcken und Absätzen; mobil 24 px Seitenrand.
+       Schriftgrößen (vier mobil), Akkordeon, Koralle-Regeln und Tippziele unverändert.
+   ================================================================= */
+.brand-mark circle { fill: none; stroke-width: 5; }
+.brand-mark circle.inner { stroke-width: 3.5; }
+.brand-mark text { font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+.sig-mark circle { stroke-width: 3.5; }
+.sig-mark circle.inner { stroke-width: 2.5; }
+.hallmark .ring-i { stroke-width: 2; }
+
+/* Luft auf allen Breiten: Absätze, Listen, Fragen, Tabellen */
+.prose > * + * { margin-top: 1.25em; }
+.prose > h3, .prose > h4 { margin-top: 1.75em; }
+.bullets li + li { margin-top: .75em; }
+.keypoints ul { gap: 14px; }
+.fee-table th, .fee-table td { padding-block: 13px; }
+
+@media (min-width: 768px) {
+  .area-main > section { padding-top: clamp(64px, 8vw, 112px); }
+  .services-plain li { padding-block: 22px; }
+  .numbered li { padding-block: 20px; }
+  .numbered li::before { top: 18px; }
+  .faq summary { padding-block: 22px; }
+  .faq-a { padding-bottom: 28px; }
+  .rule { padding-block: 20px; }
+  .steps li { padding-bottom: 32px; }
+  .form { gap: 28px; }
+}
+
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  /* Seitenrand 24 px (bei 320 px Breite 20 px), damit der Text nicht bis an die Kante läuft */
+  :root { --gutter: clamp(20px, 6.2vw, 24px); }
+
+  /* Startseite, erster Bildschirm: jedes Element bekommt Abstand */
+  .hero { padding-top: 48px; padding-bottom: 72px; }
+  .hero .kicker { margin-bottom: 20px; }
+  .hero-value { margin-top: 28px; line-height: 1.6; }
+  .hero-actions { margin-top: 36px; gap: 12px; }
+  .deadline { margin-top: 40px; line-height: 1.65; }
+  .hero-grid { gap: 56px; }
+  .certificate { padding: 28px 24px; }
+  .cert-areas { margin-top: 16px; line-height: 1.6; }
+  .m-more-cert { margin-top: 8px; }
+  .cert-lines > *, .cert-lines li { padding-block: 8px; }
+
+  /* Unterseiten-Kopf */
+  .area-hero { padding-top: 40px; padding-bottom: 40px; }
+  .area-hero .hero-lead + .hero-lead { margin-top: 16px; }
+  .hero-copy:has(.hero-deadline) .hero-actions { margin-top: 32px; }
+  .hero-lead { line-height: 1.65; }
+
+  /* Zugeklappte Zeilen: mehr Höhe je Zeile, Vorschau mit Abstand zur nächsten Linie */
+  .sec.m-acc.is-folded { padding-block: 14px; }
+  .hero + .sec.m-acc { padding-top: 20px; }
+  .sec.m-acc .m-acc-head > .m-acc-btn, .area-main > section.m-acc > h2 > .m-acc-btn { padding-block: 18px; }
+  .sec.m-acc.is-folded .m-teaser { margin: -8px 0 18px; line-height: 1.55; }
+  .area-main > section.m-acc.is-folded { padding-block: 10px; }
+  .m-acc-on .area-main { padding-top: 32px; padding-bottom: 72px; }
+
+  /* Geöffnete Zeile: Abstand unter dem Titel und am Ende */
+  .sec.m-acc:not(.is-folded) { padding-bottom: 88px; }
+  .sec.m-acc:not(.is-folded) .sec-body { margin-top: 32px; }
+  .area-main > section.m-acc:not(.is-folded) { padding-bottom: 64px; }
+  .area-main > section.m-acc:not(.is-folded) > h2 { margin-bottom: 16px; }
+
+  /* Inhalte: eine Aussage je Block, mehr Abstand zwischen Listenpunkten und Fällen */
+  .lead, .prose p, .prose li, .letter-text p, .contact-intro p, .faq-a p, .fee-info p { line-height: 1.7; }
+  .services-plain { margin-top: 28px; }
+  .services-plain li { padding-block: 16px; }
+  .services-plain li::before { top: calc(16px + .85em); }
+  .numbered li { padding-block: 20px; }
+  .numbered li::before { top: 18px; }
+  .sec .case { padding: 24px 0; }
+  .area-main .case { padding: 20px 0; }
+  .steps li, .steps li:first-child { padding-bottom: 36px; }
+  .reasons li { padding: 24px 0; }
+  .pillar { padding: 40px 0; }
+  .pillar-list li { padding-block: 16px; }
+  .letter-body { gap: 40px; padding-top: 32px; }
+  .signature { margin-top: 36px; }
+  .area-main .faq summary { padding-block: 16px; }
+  .area-main .faq-a { padding-bottom: 28px; }
+  .rule { padding-block: 20px; }
+  .keypoints { margin-block: 8px 16px; }
+  .keypoints-h { margin-bottom: 14px; }
+  .article-intro { margin-bottom: 40px; }
+  .fees { margin-top: 56px; }
+
+  /* Kontakt */
+  .sec.contact { padding-top: 56px; padding-bottom: 88px; }
+  .contact-intro p + p { margin-top: 18px; }
+  .contact-grid { gap: 48px; }
+  .form { gap: 28px; }
+  .direct { padding-top: 32px; }
+
+  /* Fußzeile */
+  .foot { padding-top: 72px; padding-bottom: 56px; }
+  .foot-grid { gap: 48px 24px; }
+  .footnote { margin-top: 24px; line-height: 1.65; }
+}
+
+/* Tester-Runde, Nachkontrolle 12.12.2026 (arbeitsstand/tester-runde/design-kritik.md)
+   Nach dem Entfernen von Elementen (zweiter Hero-Button, Link im Preiskasten, Telefon im Fristhinweis):
+   keine Restabstände, Telefonnummer im Kontaktblock nicht größer als eine Zwischenüberschrift. */
+.fee-main > :last-child { margin-bottom: 0; }
+.direct .direct-tel { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.012em; }
+@media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
+  /* Kontaktbereich mobil immer auf getöntem Grund (vorher je nach Abschnittsfolge mal getönt, mal nicht) */
+  .sec.contact { background: var(--tint); }
+  /* Hero → erste Zeile und letzte Zeile → Kontakt: nicht größer als die übrigen Abschnittswechsel */
+  .hero { padding-bottom: 56px; }
+  .m-acc-on .area-main { padding-bottom: 48px; }
+}
+
 @media print {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .masthead { position: static; }

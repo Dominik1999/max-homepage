@@ -11,12 +11,11 @@ stand: 2026-12-01
 Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 > **Das Wichtigste in Kürze**
-> - Gegen eine Kündigung können Sie nur innerhalb von **drei Wochen ab Zugang** Klage beim Arbeitsgericht erheben. Danach gilt sie in aller Regel als wirksam.
+> - Gegen eine Kündigung können Sie nur innerhalb von **drei Wochen ab Zugang** Klage beim Arbeitsgericht erheben, also ab dem Tag, an dem sie bei Ihnen ankommt. Danach gilt sie in aller Regel als wirksam.
 > - Melden Sie sich **innerhalb von drei Tagen** bei der Agentur für Arbeit arbeitsuchend, wenn bis zum Ende des Arbeitsverhältnisses weniger als drei Monate bleiben.
 > - Unterschreiben Sie in den ersten Tagen nichts außer einer bloßen Empfangsbestätigung.
 > - Prüfen Sie die Form: Eine Kündigung per E-Mail, WhatsApp, Fax oder als Scan ist unwirksam.
 > - Sammeln Sie Ihre Unterlagen und lassen Sie die Kündigung früh prüfen, solange alle Optionen offen sind.
-> - **Die Frist läuft ab dem Tag, an dem die Kündigung bei Ihnen ankommt.** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
 Eine Kündigung trifft die meisten Menschen unvorbereitet. Wer das Schreiben erst einmal liegen lässt, verliert Zeit, die das Gesetz knapp bemisst. Dieser Beitrag zeigt, was Sie in der ersten Woche erledigen sollten.
 
@@ -34,7 +33,7 @@ Bewahren Sie den Umschlag auf und notieren Sie, wann und wie Sie das Schreiben e
 
 Wichtig: Die Drei-Wochen-Frist gilt auch in Kleinbetrieben und in den ersten sechs Monaten. Sie gilt also auch dann, wenn das Kündigungsschutzgesetz im Übrigen nicht anwendbar ist (§ 23 Abs. 1 KSchG). Auch andere Mängel, etwa eine fehlende Betriebsratsanhörung, müssen Sie innerhalb dieser Frist geltend machen.
 
-Die Frist beginnt nicht zu laufen, wenn die Kündigung gar nicht schriftlich erklärt wurde. Braucht die Kündigung die Zustimmung einer Behörde, läuft die Frist erst ab Bekanntgabe der behördlichen Entscheidung an Sie (§ 4 Satz 4 KSchG). Das ist etwa der Fall, wenn der Arbeitgeber von Ihrer Schwangerschaft oder Schwerbehinderung wusste.
+Die Frist beginnt nicht zu laufen, wenn die Kündigung gar nicht schriftlich erklärt wurde. Braucht die Kündigung die Zustimmung einer Behörde, läuft die Frist erst ab Bekanntgabe der behördlichen Entscheidung an Sie (§ 4 Satz 4 KSchG). Das ist etwa der Fall, wenn die Arbeitgeberseite von Ihrer Schwangerschaft oder Schwerbehinderung wusste.
 
 Verlassen Sie sich nicht auf diese Ausnahmen. Rechnen Sie immer mit drei Wochen ab Zugang.
 
@@ -48,7 +47,7 @@ Die Arbeitsuchendmeldung ist nicht dasselbe wie die spätere Arbeitslosmeldung. 
 
 ## 3. Nichts unterschreiben, was über den Empfang hinausgeht
 
-Manche Arbeitgeber legen mit der Kündigung ein weiteres Papier vor. Das kann ein Aufhebungsvertrag sein, eine „Ausgleichsquittung“, eine Erklärung, keine Klage zu erheben, oder eine Bestätigung, die Kündigung „zur Kenntnis genommen und akzeptiert“ zu haben. Damit können Sie Rechte verlieren, die Sie noch gar nicht kennen.
+Manchmal liegt der Kündigung ein weiteres Papier bei. Das kann ein Aufhebungsvertrag sein, eine „Ausgleichsquittung“, eine Erklärung, keine Klage zu erheben, oder eine Bestätigung, die Kündigung „zur Kenntnis genommen und akzeptiert“ zu haben. Damit können Sie Rechte verlieren, die Sie noch gar nicht kennen.
 
 Den Erhalt dürfen Sie bestätigen. Für alles andere nehmen Sie sich Zeit, bis Sie Ihre Lage geprüft haben.
 
@@ -60,23 +59,23 @@ Ob das Angebot gut ist, lässt sich erst nach Prüfung der Kündigung beurteilen
 
 Eine Kündigung des Arbeitsverhältnisses braucht die Schriftform; die elektronische Form ist ausgeschlossen (§ 623 BGB). Sie braucht also ein Papier mit eigenhändiger Unterschrift (§ 126 Abs. 1 BGB). Eine E-Mail, eine Nachricht im Messenger, ein Fax oder eine Kopie reichen nicht.
 
-Hat ein Bevollmächtigter für den Arbeitgeber unterschrieben und liegt keine Original-Vollmacht bei, können Sie die Kündigung aus diesem Grund zurückweisen. Das muss unverzüglich geschehen, also innerhalb weniger Tage (§ 174 BGB). Die Zurückweisung ist ausgeschlossen, wenn der Arbeitgeber Sie vorher über die Bevollmächtigung informiert hatte (§ 174 Satz 2 BGB). Ob das der Fall war, etwa bei einer Personalleitung, prüfe ich im Einzelfall.
+Hat eine bevollmächtigte Person für die Arbeitgeberseite unterschrieben und liegt keine Original-Vollmacht bei, können Sie die Kündigung aus diesem Grund zurückweisen. Das muss unverzüglich geschehen, also innerhalb weniger Tage (§ 174 BGB). Die Zurückweisung ist ausgeschlossen, wenn die Arbeitgeberseite Sie vorher über die Bevollmächtigung informiert hatte (§ 174 Satz 2 BGB). Ob das der Fall war, etwa bei einer Personalleitung, prüfe ich im Einzelfall.
 
 ## 5. Betriebsrat und Sonderkündigungsschutz als Prüfpunkte
 
 Gibt es in Ihrem Betrieb einen Betriebsrat, muss er vor jeder Kündigung angehört werden. Eine Kündigung ohne Anhörung ist unwirksam (§ 102 Abs. 1 BetrVG). Ob die Anhörung stattgefunden hat und ordnungsgemäß war, sehen Sie dem Kündigungsschreiben meist nicht an.
 
-Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen der Arbeitgeber eine Abschrift der Stellungnahme zusammen mit der Kündigung geben (§ 102 Abs. 4 BetrVG).
+Notieren Sie, ob es einen Betriebsrat gibt, und fragen Sie dort nach. Hat der Betriebsrat widersprochen, muss Ihnen die Arbeitgeberseite eine Abschrift der Stellungnahme zusammen mit der Kündigung geben (§ 102 Abs. 4 BetrVG).
 
 Für einige Gruppen gilt besonderer Schutz.
 
-- Schwangeren darf grundsätzlich nicht gekündigt werden (§ 17 Abs. 1 MuSchG). Wusste Ihr Arbeitgeber nichts von der Schwangerschaft, teilen Sie sie ihm innerhalb von zwei Wochen nach Zugang mit. Haben Sie die Frist unverschuldet versäumt, etwa weil Sie selbst noch nichts wussten, holen Sie die Mitteilung unverzüglich nach.
+- Schwangeren darf grundsätzlich nicht gekündigt werden (§ 17 Abs. 1 MuSchG). Wusste die Arbeitgeberseite nichts von der Schwangerschaft, teilen Sie sie ihr innerhalb von zwei Wochen nach Zugang mit. Haben Sie die Frist unverschuldet versäumt, etwa weil Sie selbst noch nichts wussten, holen Sie die Mitteilung unverzüglich nach.
 - Während der Elternzeit besteht grundsätzlich ein Kündigungsverbot (§ 18 BEEG).
 - Schwerbehinderten und ihnen gleichgestellten Menschen kann nach den ersten sechs Monaten des Arbeitsverhältnisses grundsätzlich nur mit vorheriger Zustimmung des Integrationsamts gekündigt werden. Die Schwerbehinderung muss dafür in der Regel bei Zugang der Kündigung nachgewiesen oder beantragt sein (§§ 151 Abs. 3, 168, 173 SGB IX).
 
-Ob das Kündigungsschutzgesetz insgesamt gilt, hängt vor allem von zwei Punkten ab. Erstens: Ihr Arbeitsverhältnis besteht länger als sechs Monate (§ 1 Abs. 1 KSchG). Zweitens: Im Betrieb arbeiten in der Regel mehr als zehn Arbeitnehmer, wobei Teilzeitkräfte anteilig zählen (§ 23 Abs. 1 KSchG). Dann braucht der Arbeitgeber einen Grund in Ihrer Person, in Ihrem Verhalten oder dringende betriebliche Erfordernisse (§ 1 Abs. 2 KSchG).
+Ob das Kündigungsschutzgesetz insgesamt gilt, hängt vor allem von zwei Punkten ab. Erstens: Ihr Arbeitsverhältnis besteht länger als sechs Monate (§ 1 Abs. 1 KSchG). Zweitens: Im Betrieb arbeiten in der Regel mehr als zehn Arbeitnehmer*innen, wobei Teilzeitkräfte anteilig zählen (§ 23 Abs. 1 KSchG). Dann braucht die Arbeitgeberseite einen Grund in Ihrer Person, in Ihrem Verhalten oder dringende betriebliche Erfordernisse (§ 1 Abs. 2 KSchG).
 
-Was in den ersten sechs Monaten gilt, erkläre ich im Ratgeber [Kündigung in der Probezeit](/de/ratgeber/kuendigung-probezeit.html).
+Was in den ersten sechs Monaten gilt, erklärt der Ratgeber [Kündigung in der Probezeit](/de/ratgeber/kuendigung-probezeit.html).
 
 **Aufenthaltstitel.** Hängt Ihr Aufenthaltstitel an Ihrer Stelle, kann sich das Ende des Arbeitsverhältnisses darauf auswirken, und gegenüber der Ausländerbehörde können kurze Mitteilungsfristen gelten. Zum Aufenthaltsrecht berate ich nicht. Lassen Sie sich dazu bitte gesondert und früh beraten, möglichst bevor Sie ein Enddatum vereinbaren oder etwas unterschreiben.
 
@@ -94,7 +93,7 @@ Für eine belastbare Einschätzung brauche ich in der Regel:
 - Ihren aktuellen Urlaubsstand und eventuelle Überstunden
 - Ihre Rechtsschutzversicherung, falls Sie eine haben
 
-## 7. Kosten realistisch einplanen {m: Erstgespräch 225 € inkl. USt.; 1. Instanz: jede Seite zahlt selbst}
+## 7. Kosten realistisch einplanen {m: 1. Instanz: Jede Seite zahlt selbst; Rechtsschutz}
 
 In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskosten selbst, auch wer gewinnt (§ 12a Abs. 1 ArbGG). Das sollten Sie bei der Entscheidung berücksichtigen. Eine Rechtsschutzversicherung, die Arbeitsrecht einschließt, kann diese Kosten übernehmen. Fragen Sie früh, ob sie zahlt (Deckungszusage).
 
@@ -114,6 +113,6 @@ In der ersten Instanz vor dem Arbeitsgericht trägt jede Seite ihre Anwaltskoste
 
 Spätestens dann, wenn Sie die Kündigung für unberechtigt halten, eine Abfindung im Raum steht oder Ihnen ein weiteres Papier zur Unterschrift vorgelegt wird. Je früher, desto mehr Möglichkeiten bleiben: Eine Zurückweisung nach § 174 BGB etwa muss innerhalb weniger Tage erfolgen.
 
-Im Erstgespräch sehe ich mir Ihre Kündigung und Ihre Unterlagen an. Sie erfahren, welche Fristen laufen, wo ich Ansatzpunkte sehe und was ein Vorgehen kosten würde. Es kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags, auf Deutsch oder Englisch.
+Im Erstgespräch sehe ich mir Ihre Kündigung und Ihre Unterlagen an. Sie erfahren, welche Fristen laufen, wo Ansatzpunkte liegen und was ein Vorgehen kosten würde.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

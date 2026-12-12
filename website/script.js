@@ -263,8 +263,8 @@
   //      Das Script setzt nur Klassen, Buttons und hidden="until-found"; versteckt wird per CSS
   //      (Mobil-Block in site.css, nur für den Bildschirm). Ohne JavaScript, am Desktop und im Druck ist alles offen.
   var EN = /^en/i.test(document.documentElement.lang || '');
-  var T = EN ? { firm: 'Languages, admission, address', glance: 'Languages, admission, who it’s for' }
-             : { firm: 'Sprachen, Zulassung, Adresse', glance: 'Sprachen, Zulassung, für wen' };
+  var T = EN ? { firm: 'Admission, address, reply time', glance: 'Key facts' }
+             : { firm: 'Zulassung, Adresse, Antwortzeit', glance: 'Eckdaten' };
   var FIND = 'onbeforematch' in document.documentElement;   // Suche auf der Seite findet zugeklappten Text
   var uid = 0;
   var idOf = function (el) { if (!el.id) el.id = 'mf-' + (++uid); return el.id; };

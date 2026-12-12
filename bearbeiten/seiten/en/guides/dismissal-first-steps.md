@@ -11,12 +11,11 @@ stand: 2026-12-01
 Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
 
 > **Key points**
-> - You can only challenge a dismissal by filing a claim with the labour court **within three weeks of receiving it**. After that, it is as a rule treated as valid.
+> - You can only challenge a dismissal by filing a claim with the labour court **within three weeks of receiving it**; the deadline runs from the day it reaches you. After that, it is as a rule treated as valid.
 > - Register as looking for work with the employment agency (_Agentur für Arbeit_) **within three days** if fewer than three months remain until your employment ends.
 > - In the first few days, sign nothing except a plain acknowledgement of receipt.
 > - Check the form: a dismissal by email, WhatsApp, fax or as a scan is invalid.
 > - Gather your documents and have the dismissal reviewed early, while all options are still open.
-> - **The deadline runs from receipt.** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 A dismissal catches most people unprepared. If you leave the letter in a drawer for a few days, you lose time you cannot spare: the deadlines are short. This guide shows what you should get done in the first week.
 
@@ -106,7 +105,7 @@ For a reliable assessment I usually need:
 - your current holiday balance and any overtime
 - your legal expenses insurance, if you have one
 
-## 8. Plan realistically for costs {m: First consultation €225 incl. VAT; first instance: own costs}
+## 8. Plan realistically for costs {m: First instance: own costs; legal expenses insurance}
 
 At first instance in the labour court, each side bears its own lawyer's fees, even the side that wins (section 12a(1) ArbGG). You should take that into account in your decision. Legal expenses insurance that includes employment cover may pay these costs; ask for confirmation of cover early.
 
@@ -126,6 +125,6 @@ At first instance in the labour court, each side bears its own lawyer's fees, ev
 
 At the latest when you think the dismissal is unjustified, severance is on the table or you are handed a further document to sign. The earlier, the more options remain: a rejection under section 174 BGB, for example, has to be made within a few days.
 
-In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where I see grounds to challenge it and what taking action would cost. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
+In the first consultation I look at your dismissal and your documents. You find out which deadlines are running, where there are grounds to challenge it and what taking action would cost.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

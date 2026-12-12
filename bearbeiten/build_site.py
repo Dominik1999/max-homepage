@@ -66,7 +66,8 @@ TEL_SVG = ('<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><
            '7.7 9.1a14 14 0 0 0 7.2 7.2l2.5-1.7 3.8 2.8-1.4 3.4c-.3.7-1 1.1-1.8 1A18.5 18.5 0 0 1 2.2 '
            '6c-.1-.8.3-1.5 1-1.8Z"/></svg>')
 MARK = ('<svg class="brand-mark" width="36" height="36" viewBox="0 0 120 120" aria-hidden="true">'
-        '<circle cx="60" cy="60" r="53"/><text x="60" y="74" text-anchor="middle">925</text></svg>')
+        '<circle cx="60" cy="60" r="54"/><circle cx="60" cy="60" r="45" class="inner"/>'
+        '<text x="60" y="74" text-anchor="middle">925</text></svg>')
 TEL_TEXT = {"de": "030&nbsp;75003173", "en": "+49&nbsp;30&nbsp;75003173"}
 
 
@@ -455,6 +456,8 @@ def contact_section(page):
 
 def footer(page):
     R, lang = RAHMEN[page["lang"]], page["lang"]
+    # Auf der Startseite erklärt der Kasten im Hero „925“ bereits; die Fußnote entfällt dort (keine Doppelung).
+    footnote = "" if page.get("is_home") else '      <p class="footnote" id="fussnote">%s</p>' % R["footnote"]
     def links(items):
         return "\n".join('        <li><a href="%s"%s>%s</a></li>'
                          % (h, ' aria-current="page"' if h == page["url"] else "", t) for h, t in items)
@@ -466,7 +469,7 @@ def footer(page):
         {MARK}
         925law
       </p>
-      <p class="footnote" id="fussnote">{R["footnote"]}</p>
+{footnote}
     </div>
     <div class="foot-col">
       <p class="foot-h">{R["foot_office_h"]}</p>

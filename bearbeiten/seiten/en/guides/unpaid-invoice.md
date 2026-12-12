@@ -13,10 +13,9 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > **Key points**
 > - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder makes it happen sooner.
 > - From default onwards, businesses owe **9 percentage points above the base rate** and a **flat fee of €40**.
-> - Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52%. So default interest between businesses for that period is 10.52% a year.
+> - For the second half of 2026, that is 10.52% a year between businesses.
 > - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable court order if the client doesn't object.
-> - Most claims become time-barred three years after the end of the year in which they arose. **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
-> - **Is the claim about to become time-barred at year end?** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
+> - **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
 
 For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If not, the steps towards an enforceable title (a court order you can enforce), such as an enforcement order or a judgment, are clearly laid down.
 
@@ -89,8 +88,8 @@ The suspension ends six months after the proceedings end or, if nobody pursues t
 
 ## When to get a lawyer involved
 
-When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, they can be obliged to reimburse the cost of a lawyer's letter as damages for delay. As a rule, this only applies up to the amount of the statutory fees under the RVG.
+When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, they can be obliged to reimburse your lawyer’s fees, as a rule up to the statutory fees (details under step 2).
 
-In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents and tell you which route I recommend and what costs to expect. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day.
+In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents; you find out which route I recommend and what costs to expect.
 
-*This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case. The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank publishes the current rate.*
+*This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

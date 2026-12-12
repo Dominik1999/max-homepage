@@ -181,15 +181,16 @@ def save_png(img, path, exact=()):
     pal.save(path, "PNG", optimize=True)
 
 
-def draw_ring_mark(draw, cx, cy, diameter, ring, ink, face, scale, text_size, stroke, inner=None):
-    """Kreis mit "925" wie das Logo/der Stempel der Seite (Ring in Koralle, Ziffern in Tinte)."""
+def draw_ring_mark(draw, cx, cy, diameter, ring, ink, face, scale, text_size, stroke, inner=None, inner_stroke=None):
+    """Doppelring mit "925" wie das Logo/der Stempel der Seite (Ringe in Koralle, Ziffern in Tinte).
+    Bezugsgeometrie wie auf der Website: äußerer Ring r 54, innerer r 45 (inner = 45 / 54)."""
     r = diameter / 2
     w = max(1, round(stroke * scale))
     draw.ellipse([(cx - r) * scale, (cy - r) * scale, (cx + r) * scale, (cy + r) * scale], outline=ring, width=w)
     if inner:
         ri = r * inner
         draw.ellipse([(cx - ri) * scale, (cy - ri) * scale, (cx + ri) * scale, (cy + ri) * scale],
-                     outline=ring, width=max(1, round(stroke * 0.5 * scale)))
+                     outline=ring, width=max(1, round((inner_stroke or stroke * 0.5) * scale)))
     width = face.width(STAMP_TEXT, text_size, -0.02)
     face.draw(draw, cx - width / 2, cy + text_size * 0.36, STAMP_TEXT, text_size, ink, tracking=-0.02, scale=scale)
 
@@ -206,13 +207,13 @@ def build_card(filename, kicker, headline, tagline, colors, faces):
     left, right = 84, W - 84
 
     # Logo oben links: Ring + Wortmarke (wie die Kopfzeile)
-    draw_ring_mark(d, left + 24, 96, 48, coral, ink, faces["a800"], SS, 19, 3.2)
+    draw_ring_mark(d, left + 24, 96, 48, coral, ink, faces["a800"], SS, 17, 2.4, inner=45 / 54, inner_stroke=1.8)
     faces["a700"].draw(d, left + 64, 106, BRAND, 30, ink, tracking=-0.01, scale=SS)
 
     # Stempel rechts (wie im Steckbrief der Startseite)
     stamp_d = 170
     stamp_cx, stamp_cy = right - stamp_d / 2, 228
-    draw_ring_mark(d, stamp_cx, stamp_cy, stamp_d, coral, ink, faces["a700"], SS, 50, 2.6, inner=0.857)
+    draw_ring_mark(d, stamp_cx, stamp_cy, stamp_d, coral, ink, faces["a700"], SS, 50, 3.2, inner=45 / 54, inner_stroke=2.4)
 
     # Kicker (IBM Plex Sans 600, Versalien, gesperrt, gedeckte Farbe)
     k_size, k_track = 20, 0.12

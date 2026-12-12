@@ -15,17 +15,16 @@ Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 > - Ohne wichtigen Grund droht beim Arbeitslosengeld eine **Sperrzeit von zwölf Wochen**, und die Bezugsdauer verkürzt sich.
 > - Eine Abfindung gibt es nur, wenn sie im Vertrag steht. Ihre Höhe ist Verhandlungssache.
 > - Prüfen Sie neben der Abfindung vor allem Beendigungsdatum, Freistellung, Zeugnis, Resturlaub und die Ausgleichsklausel.
-> - **Sie sollen bald unterschreiben?** Rufen Sie mich an: [030 75003173](tel:+493075003173) · [Anfrage senden](#kontakt)
 
-Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für Arbeitgeber ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Der Arbeitgeber braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht.
+Ein Aufhebungsvertrag beendet das Arbeitsverhältnis im Einvernehmen. Für die Arbeitgeberseite ist das attraktiv, weil eine Kündigung mit ihren Risiken entfällt. Die Arbeitgeberseite braucht keinen Kündigungsgrund und keine Betriebsratsanhörung, und eine Kündigungsschutzklage droht nicht.
 
 Für Sie kann ein Aufhebungsvertrag sinnvoll sein, etwa wenn Sie ohnehin gehen wollen oder eine gute Abfindung angeboten wird. Was Sie dabei aufgeben, sollten Sie aber vor der Unterschrift kennen.
 
 ## Keine zweite Chance nach der Unterschrift
 
-Das Bundesarbeitsgericht hat entschieden, dass ein arbeitsrechtlicher Aufhebungsvertrag nicht nach den Regeln für Verbraucherverträge widerrufen werden kann (BAG, Urteil vom 7. Februar 2019, 6 AZR 75/18). Das gilt auch, wenn er in der Wohnung des Arbeitnehmers geschlossen wurde. Ein gesetzliches Widerrufsrecht gibt es also nicht.
+Das Bundesarbeitsgericht hat entschieden, dass ein arbeitsrechtlicher Aufhebungsvertrag nicht nach den Regeln für Verbraucherverträge widerrufen werden kann (BAG, Urteil vom 7. Februar 2019, 6 AZR 75/18). Das gilt auch, wenn er in der Wohnung der*des Beschäftigten geschlossen wurde. Ein gesetzliches Widerrufsrecht gibt es also nicht.
 
-Dasselbe Urteil zieht eine Grenze: Ein Aufhebungsvertrag ist unwirksam, wenn er unter Missachtung des **Gebots fairen Verhandelns** zustande gekommen ist. Das ist der Fall, wenn der Arbeitgeber eine psychische Drucksituation schafft oder ausnutzt, die Ihnen eine freie und überlegte Entscheidung erheblich erschwert. Beispiele sind eine Überrumpelung oder das Ausnutzen einer erkennbaren Krankheit oder Schwäche.
+Dasselbe Urteil zieht eine Grenze: Ein Aufhebungsvertrag ist unwirksam, wenn er unter Missachtung des **Gebots fairen Verhandelns** zustande gekommen ist. Das ist der Fall, wenn die Arbeitgeberseite eine psychische Drucksituation schafft oder ausnutzt, die Ihnen eine freie und überlegte Entscheidung erheblich erschwert. Beispiele sind eine Überrumpelung oder das Ausnutzen einer erkennbaren Krankheit oder Schwäche.
 
 Allein das Fehlen einer Bedenkzeit oder eine fehlende Ankündigung des Angebots reicht nach dem BAG dafür nicht aus. Wer sich auf einen Verstoß beruft, muss ihn beweisen.
 
@@ -43,7 +42,7 @@ Wer sein Beschäftigungsverhältnis selbst löst und dadurch arbeitslos wird, be
 
 Wann die Agentur für Arbeit einen wichtigen Grund anerkennt, regeln ihre Fachlichen Weisungen zu § 159 SGB III (gültig ab 1. Juli 2026). Danach liegt ein wichtiger Grund für einen Aufhebungsvertrag unter anderem vor, wenn
 
-- der Arbeitgeber eine Kündigung mit Bestimmtheit in Aussicht gestellt hat,
+- die Arbeitgeberseite eine Kündigung mit Bestimmtheit in Aussicht gestellt hat,
 - diese auf betriebliche oder personenbezogene Gründe gestützt würde, nicht auf Ihr Verhalten,
 - die Kündigung zum selben oder einem früheren Zeitpunkt wirksam geworden wäre und die Kündigungsfrist eingehalten ist,
 - Sie nicht unkündbar waren,
@@ -52,7 +51,7 @@ und zusätzlich eine Abfindung von bis zu 0,5 Monatsgehältern pro Beschäftigun
 
 Die Weisungen sind interne Vorgaben der Agentur für Arbeit.
 
-Angenommen, das Arbeitsverhältnis endet früher, als es bei einer ordentlichen Arbeitgeberkündigung geendet hätte, und Sie erhalten eine Abfindung. Dann ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre. Die Kündigungsfrist wird dabei ab dem Tag gerechnet, an dem Sie den Aufhebungsvertrag schließen (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
+Angenommen, das Arbeitsverhältnis endet früher, als es bei einer ordentlichen Kündigung durch die Arbeitgeberseite geendet hätte, und Sie erhalten eine Abfindung. Dann ruht das Arbeitslosengeld außerdem bis zu dem Tag, an dem die Kündigungsfrist abgelaufen wäre. Die Kündigungsfrist wird dabei ab dem Tag gerechnet, an dem Sie den Aufhebungsvertrag schließen (§ 158 Abs. 1 SGB III). Das Beendigungsdatum sollte die Kündigungsfrist deshalb in der Regel einhalten.
 
 Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbeitsuchend zu melden, wenn das Ende weniger als drei Monate entfernt ist (§ 38 Abs. 1 SGB III).
 
@@ -60,7 +59,7 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 **Beendigungsdatum.** Im Regelfall das Datum, zu dem auch eine ordentliche Kündigung gewirkt hätte (siehe oben).
 
-**Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest (ob die Abfindung auch Ihren Erben zusteht). Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
+**Abfindung.** Einen gesetzlichen Anspruch auf eine Abfindung gibt es nur in besonderen Fällen. Im Aufhebungsvertrag ist sie Verhandlungssache. Halten Sie Betrag, Brutto oder Netto, Fälligkeit und Vererblichkeit fest (ob die Abfindung auch Ihren Erb*innen zusteht). Die steuerliche Behandlung klären Sie am besten mit Ihrer Steuerberatung.
 
 **Freistellung.** Regeln Sie, ob Sie bis zum Ende freigestellt werden und ob die Freistellung unwiderruflich ist. Klären Sie auch, ob das Gehalt einschließlich variabler Bestandteile weiterläuft und ob Resturlaub und Überstunden damit verrechnet werden.
 
@@ -93,6 +92,6 @@ Auch beim Aufhebungsvertrag gilt die Pflicht, sich innerhalb von drei Tagen arbe
 
 Bevor Sie unterschreiben. Nach der Unterschrift bleiben nur noch die Wege über das Gebot fairen Verhandelns oder die Anfechtung, und beide sind schwer zu beweisen. Vor der Unterschrift ist dagegen noch alles verhandelbar.
 
-Ich kenne Aufhebungsverträge von beiden Seiten, aus der Beratung von Arbeitgebern wie von Arbeitnehmern. Im Erstgespräch gehe ich den Entwurf mit Ihnen durch und sage Ihnen, wo ich Risiken und Verhandlungsspielraum sehe. Es kostet zum Festpreis 225 € inkl. USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen. Auf Anfragen antworte ich in der Regel innerhalb eines Arbeitstags.
+Aufhebungsverträge kenne ich von beiden Seiten, aus der Beratung von Arbeitgeber*innen wie von Arbeitnehmer*innen. Im Erstgespräch gehen wir den Entwurf gemeinsam durch, und Sie erfahren, wo Risiken und Verhandlungsspielraum liegen.
 
 *Dieser Beitrag gibt einen allgemeinen Überblick über die Rechtslage im Dezember 2026. Er ersetzt keine Beratung im Einzelfall.*

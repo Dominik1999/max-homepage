@@ -17,7 +17,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - A dismissal must still be on paper with a handwritten signature, and a works council, if there is one, must be consulted first.
 > - Protection during pregnancy and parental leave does not depend on how long you have worked there.
 > - If you want to challenge the dismissal, your claim must reach the labour court **within three weeks of receiving it**, during probation too.
-> - **The deadline runs from receipt.** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 Many employment contracts in Germany begin with a probationary period of up to six months. Being dismissed during that time feels final, and in many cases the employer does not have to give a reason. Some rules still apply, though, and the deadline for going to court runs just as it would later on.
 
@@ -55,12 +54,12 @@ With two weeks' notice, there will almost always be fewer than three months unti
 
 You can send me the dismissal and any other German letter as it is, also as a photo or scan. I explain in English what it says and work out the deadline with you. German terms you will meet are explained in my guide [German employment law terms, explained in English](/guides/german-employment-law-terms.html).
 
-**Your residence permit.** If your residence permit is tied to your job, the end of your employment can affect it, and you may have to inform the immigration office (_Ausländerbehörde_) within a short period. I do not advise on residence law. Please get separate advice on this early, ideally before you agree on an end date or sign anything.
+**Your residence permit.** If your residence permit is tied to your job, please get separate advice early, ideally before you sign anything; I do not advise on residence law.
 
 ## When to get a lawyer involved
 
 As soon as you have received the dismissal. During probation, the question is rarely whether your employer had a good reason. It is whether the dismissal has a formal defect or breaches special protection. That can be checked quickly, but it has to be raised within the three weeks.
 
-In the first consultation I look at your dismissal, your contract and the circumstances. You find out whether there is a point of attack and what taking action would cost. It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter, and it can also take place by video or phone. I usually reply to enquiries within one business day, in English or German.
+In the first consultation I look at your dismissal, your contract and the circumstances. You find out whether there is a point of attack and what taking action would cost.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

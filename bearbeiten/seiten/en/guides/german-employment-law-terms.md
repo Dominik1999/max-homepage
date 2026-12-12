@@ -14,7 +14,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - A dismissal (_Kündigung_) is only valid on paper with a handwritten signature.
 > - The deadline for challenging it in court is **three weeks from receipt**, during probation too.
 > - Register with the employment agency as soon as you know your job will end.
-> - **Received a German letter and not sure what it means?** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 If you work in Germany but did not grow up with German employment law, the letters and contracts you receive are full of terms that have no exact English equivalent. This guide explains the ones you are most likely to meet, sorted by topic and alphabetically within each topic. The German term comes first, because that is the word you will see on paper.
 
@@ -76,6 +75,6 @@ I advise on employment and contract law, in English and German. I do not advise 
 
 As soon as you receive a dismissal, a termination agreement or a letter whose meaning you are not sure about. Many deadlines in German employment law are short, and some, such as the three weeks for a claim, cannot be made up later.
 
-Send me the letter as it is, also as a photo or scan. I tell you in English what it means and whether a deadline is running. The first consultation costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter, and it can also take place by video or phone.
+Send me the letter as it is, also as a photo or scan. I tell you in English what it means and whether a deadline is running.
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case.*

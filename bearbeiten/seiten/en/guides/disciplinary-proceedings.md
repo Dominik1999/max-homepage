@@ -17,7 +17,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Have the file inspected before you say anything.
 > - Since 1 April 2024, federal authorities can impose any measure themselves, including removal from service. In Berlin, the authority still has to bring a disciplinary action in court for that.
 > - If criminal proceedings are running in parallel, the factual findings of a final criminal judgment also bind the disciplinary proceedings.
-> - **The deadlines are short.** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 Disciplinary proceedings usually start with a letter. Proceedings have been opened, you are accused of a breach of duty (_Dienstvergehen_), and you are asked to respond. What you do or don't do now often carries through to the end of the proceedings.
 
@@ -131,8 +130,8 @@ If the proceedings are discontinued, the employer bears the expenses. It then al
 
 Ideally as soon as you learn of the proceedings, and in any event before you first comment on the allegations. A spontaneous statement is hard to take back. How the proceedings end depends on the individual case and can rarely be predicted at the start.
 
-I have worked in the public sector myself and know how an authority operates. In the first consultation we go through the allegations and the letters you have received so far. You find out which deadlines are running, how I would proceed and what that would cost.
+I know from my own work in the public sector how an authority operates. In the first consultation we go through the allegations and the letters you have received so far. You find out which deadlines are running, how I would proceed and what that would cost.
 
-It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
+
 
 *This guide gives a general overview of the law as of December 2026 for federal civil servants and civil servants of the State of Berlin. It is not a substitute for advice on your individual case.*

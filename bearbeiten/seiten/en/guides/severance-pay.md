@@ -17,7 +17,6 @@ Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 202
 > - Half a month's salary per year of service is a common point of reference. It is only binding for an offer under section 1a KSchG.
 > - Severance is taxable. Since 2025, any relief under the one-fifth rule (_Fünftelregelung_) is only applied by the tax office, through your tax return.
 > - If your employment ends before the employer's ordinary notice period would have expired, unemployment benefit can be suspended.
-> - **The claim deadline runs from receipt of the dismissal.** Call me: [+49 30 75003173](tel:+493075003173) · [Send enquiry](#kontakt)
 
 Many employees assume they are automatically entitled to severance once they have been dismissed. That is a common misconception. This guide explains when there is a claim, what the amount depends on and what to bear in mind for tax and unemployment benefit.
 
@@ -51,7 +50,7 @@ In most cases, severance is the result of an agreement. The employer pays to get
 
 The starting point is almost always an unfair dismissal claim. You must file it with the labour court within three weeks of receiving the written dismissal (section 4 sentence 1 KSchG). If you miss the deadline, the dismissal is as a rule deemed valid (section 7 KSchG). What to do in the first few days is set out in the guide [You've been dismissed](/guides/dismissal-first-steps.html).
 
-**The employer's risk: back pay.** If the employer loses the case, your employment continues. As a rule, the employer then owes your salary for the time after the notice period ended, although you did not work (section 615 sentence 1 BGB). The longer the proceedings last, the larger this amount becomes.
+**The employer's risk: back pay.** If the employer loses the case, as a rule it owes your salary for the time after the notice period ended, although you did not work (section 615 sentence 1 BGB). The longer the proceedings last, the larger this amount becomes.
 
 However, anything you earn elsewhere in the meantime, or maliciously fail to earn, is deducted (section 615 sentence 2 BGB, section 11 KSchG). Unemployment benefit is deducted too; the employer reimburses it to the employment agency (section 11 sentence 1 no. 3 and sentence 2 KSchG). A new job therefore reduces the employer's risk, and often its willingness to pay.
 
@@ -107,7 +106,7 @@ If you agree on severance, the agreement should at least cover:
 - garden leave, remaining holiday, bonuses and your reference,
 - the waiver clause: check which claims it is meant to settle.
 
-**Your residence permit.** If your residence permit is tied to your job, the end of your employment can affect it, and you may have to inform the immigration office (_Ausländerbehörde_) within a short period. I do not advise on residence law. Please get separate advice on this early, ideally before you agree on an end date or sign anything.
+**Your residence permit.** If your residence permit is tied to your job, please get separate advice early, ideally before you sign anything; I do not advise on residence law.
 
 ## Checklist: severance
 
@@ -125,8 +124,8 @@ If you agree on severance, the agreement should at least cover:
 
 At the latest when you receive a dismissal or are offered severance. The three weeks after receipt decide whether you keep your main source of leverage. After that, there is as a rule little room left.
 
-I know the employer side from advising employers, and I know which risks a business prices into a severance negotiation. In the first consultation I look at your dismissal and your documents. You find out where I see grounds to challenge it, how much room there is to negotiate and what taking action would cost.
+From advising employers, I know which risks a business prices into a severance negotiation. In the first consultation I look at your dismissal and your documents. You find out where there are grounds to challenge it, how much room there is to negotiate and what taking action would cost.
 
-It costs a fixed €225 incl. VAT, credited in full if you then instruct me in the same matter. I usually reply to enquiries within one business day, in English or German.
+
 
 *This guide gives a general overview of the law as of December 2026. It is not a substitute for advice on your individual case, including tax advice.*
