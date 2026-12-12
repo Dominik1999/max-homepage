@@ -9,7 +9,7 @@ veroeffentlicht: 2026-12-08
 ---
 # Dismissed during probation: what still protects you
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - Probation (_Probezeit_) shortens the notice period to two weeks. It does not make every dismissal valid.

@@ -185,6 +185,7 @@ $T = [
     'tel'     => '030 75003173',
     'p3'      => 'Bitte beachten Sie: Diese automatische Bestätigung ist noch keine Rechtsberatung. Eine rechtliche Einschätzung erhalten Sie erst, nachdem ich Ihr Anliegen persönlich geprüft habe.',
     'signoff' => 'Mit freundlichen Grüßen',
+    'title'   => 'Rechtsanwalt',
     'auto'    => 'Diese E-Mail wurde automatisch erzeugt. Falls Sie keine Nachricht über 925law.de gesendet haben, ignorieren Sie diese E-Mail bitte.',
     'phone'   => 'Telefon',
     'imprint' => 'Impressum',
@@ -203,6 +204,7 @@ $T = [
     'tel'     => '+49 30 75003173',
     'p3'      => 'Please note: this automated confirmation is not legal advice. You will only receive a legal assessment once I have personally reviewed your matter.',
     'signoff' => 'Kind regards',
+    'title'   => 'Lawyer',
     'auto'    => 'This is an automated confirmation. If you did not submit a message via 925law.de, please ignore this email.',
     'phone'   => 'Phone',
     'imprint' => 'Legal notice (Impressum)',
@@ -229,12 +231,12 @@ foreach ($order as $i => $l) {
     $t['p_docs'] . "\n\n" .
     $t['p_fee'] . "\n\n" .
     $t['p3'] . "\n\n" .
-    $t['signoff'] . "\nMax Englhard\nRechtsanwalt\n\n" .
+    $t['signoff'] . "\nMax Englhard\n" . $t['title'] . "\n\n" .
     $t['auto'] . "\n";
 }
 $replyText .=
   "\n" . $line . "\n" .
-  "925law · Max Englhard, Rechtsanwalt\n" .
+  "925law · Max Englhard, " . $first['title'] . "\n" .
   "Kaiserkorso 2, 12101 Berlin\n" .
   $T['de']['phone'] . ' / ' . $T['en']['phone'] . ": +49 30 75003173\n" .
   "E-Mail / Email: kontakt@925law.de\n" .
@@ -266,7 +268,7 @@ foreach ($order as $i => $l) {
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p_docs'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p_fee'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '<p style="' . $pStyle . '">' . htmlspecialchars($t['p3'], ENT_QUOTES, 'UTF-8') . '</p>' .
-    '<p style="' . $pStyle . '">' . htmlspecialchars($t['signoff'], ENT_QUOTES, 'UTF-8') . '<br>Max Englhard<br>Rechtsanwalt</p>' .
+    '<p style="' . $pStyle . '">' . htmlspecialchars($t['signoff'], ENT_QUOTES, 'UTF-8') . '<br>Max Englhard<br>' . $t['title'] . '</p>' .
     '<p style="' . $smallP . 'color:#888888;">' . htmlspecialchars($t['auto'], ENT_QUOTES, 'UTF-8') . '</p>' .
     '</td></tr>';
 }
@@ -284,7 +286,7 @@ $replyHtml =
   $sections .
   '<tr><td style="padding:28px 0 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>' .
   '<td style="border-top:1px solid #e3e3e3;padding:16px 0 0 0;">' .
-  '<p style="' . $smallP . '"><strong style="color:#161616;">925law</strong> · Max Englhard, Rechtsanwalt<br>' .
+  '<p style="' . $smallP . '"><strong style="color:#161616;">925law</strong> · Max Englhard, ' . $first['title'] . '<br>' .
   'Kaiserkorso 2, 12101 Berlin<br>' .
   $T['de']['phone'] . ' / ' . $T['en']['phone'] . ': <a href="tel:+493075003173" style="color:#6b6b6b;text-decoration:underline;white-space:nowrap;">+49 30 75003173</a><br>' .
   'E-Mail / Email: <a href="mailto:kontakt@925law.de" style="color:#6b6b6b;text-decoration:underline;">kontakt@925law.de</a><br>' .

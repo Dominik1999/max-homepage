@@ -8,7 +8,7 @@ veroeffentlicht: 2026-12-08
 ---
 # German employment law terms, explained in English
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - A dismissal (_Kündigung_) is only valid on paper with a handwritten signature.

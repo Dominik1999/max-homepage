@@ -6,9 +6,9 @@ nav: ratgeber
 rubrik: Employment
 stand: 2026-12-01
 ---
-# You've been dismissed: what to do in the first few days
+# You've been dismissed: what to do in the first days
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - You can only challenge a dismissal by filing a claim with the labour court **within three weeks of receiving it**; the deadline runs from the day it reaches you. After that, it is as a rule treated as valid.

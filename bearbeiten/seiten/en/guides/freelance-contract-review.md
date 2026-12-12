@@ -6,9 +6,9 @@ nav: ratgeber
 rubrik: Business
 stand: 2026-12-01
 ---
-# Reviewing a freelance contract: the clauses that matter
+# Freelance contract review: the clauses that matter
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - Unless the contract says otherwise, you are liable without limit for any negligence. Liability can be capped, but only within legal limits.

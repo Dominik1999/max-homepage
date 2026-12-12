@@ -6,9 +6,9 @@ nav: ratgeber
 rubrik: Business
 stand: 2026-12-01
 ---
-# Client won't pay: your steps from reminder to enforceable court order
+# Unpaid invoice: your steps from reminder to enforceable court order
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder can bring this forward.

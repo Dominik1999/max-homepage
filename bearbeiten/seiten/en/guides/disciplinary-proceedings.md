@@ -7,9 +7,9 @@ rubrik: Civil service
 stand: 2026-12-06
 veroeffentlicht: 2026-12-06
 ---
-# Disciplinary proceedings: what civil servants need to know now
+# Civil service discipline: what you need to know now
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - You **do not have to comment on the allegations**. Your employer must tell you so at the outset.

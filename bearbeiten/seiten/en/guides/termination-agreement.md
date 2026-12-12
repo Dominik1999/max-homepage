@@ -6,9 +6,9 @@ nav: ratgeber
 rubrik: Employment
 stand: 2026-12-01
 ---
-# Termination agreement: what to check before you sign
+# Termination agreement: what to check before you sign it
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - Once signed, a termination agreement (_Aufhebungsvertrag_) **cannot be withdrawn** unless a right to do so has been expressly agreed. The law gives you no cooling-off period; you have to take time to think it over yourself.

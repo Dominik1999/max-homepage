@@ -512,7 +512,7 @@ PERSON_ID = DOMAIN + "/#max-englhard"
 
 
 def jsonld_person(lang):
-    return {"@type": "Person", "@id": PERSON_ID, "name": "Max Englhard", "jobTitle": "Rechtsanwalt",
+    return {"@type": "Person", "@id": PERSON_ID, "name": "Max Englhard", "jobTitle": "Rechtsanwalt" if lang == "de" else "Lawyer",
             "url": DOMAIN + home_of(lang), "worksFor": {"@id": ORG_ID}, "knowsLanguage": ["de", "en"]}
 
 
@@ -535,7 +535,8 @@ def jsonld_attorney(page):
                        "Disziplinarverfahren", "Scheinselbstständigkeit", "Arbeitnehmerüberlassung",
                        "Contract law", "Employment law"],
         "founder": jsonld_person(page["lang"]),
-        "memberOf": {"@type": "Organization", "name": "Rechtsanwaltskammer Berlin"},
+        "memberOf": ({"@type": "Organization", "name": "Rechtsanwaltskammer Berlin"} if page["lang"] == "de" else
+                     {"@type": "Organization", "name": "Berlin Bar", "alternateName": "Rechtsanwaltskammer Berlin"}),
         "address": {"@type": "PostalAddress", "streetAddress": "Kaiserkorso 2", "postalCode": "12101",
                     "addressLocality": "Berlin", "addressCountry": "DE"},
     }

@@ -7,9 +7,9 @@ rubrik: Employment
 stand: 2026-12-06
 veroeffentlicht: 2026-12-06
 ---
-# Severance pay: when you are entitled to it and how it is negotiated
+# Severance pay: when you are owed it and how to negotiate it
 
-Max Englhard, Rechtsanwalt (German lawyer), Berlin · Last updated: December 2026
+Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
 > - There is **no general statutory right** to severance (_Abfindung_). An entitlement can arise from section 1a KSchG, a redundancy scheme, a collective agreement or your contract.

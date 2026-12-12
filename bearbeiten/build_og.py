@@ -51,7 +51,7 @@ TAGLINE_DE = [
     "Selbstständige, Führungskräfte und Angestellte.",
 ]
 
-KICKER_EN = "MAX ENGLHARD, RECHTSANWALT · BERLIN"
+KICKER_EN = "MAX ENGLHARD · LAWYER IN BERLIN"
 HEADLINE_EN = [
     "When something goes",
     "wrong between *9* and *5*.",

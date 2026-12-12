@@ -1027,7 +1027,7 @@ h2 .acc { color: var(--coral); }
 h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 /* Nur die große H1 trennt automatisch; Zeilentitel, Fragen und Regeln nie (Mobil-Audit 04.12.2026, texte.md Nr. 1) */
 @media (max-width: 479px) {
-  :lang(de) h1 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }
+  h1 { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; }   /* DE und EN gleich (de-en-gleich 12.12.2026) */
 }
 .area-hero h1 { max-width: 16ch; font-size: clamp(2.125rem, 1.3rem + 3.4vw, 4rem); }
 
@@ -1959,3 +1959,26 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 @media screen and (pointer: coarse) and (max-height: 500px) {
   .hero-portrait .hero-photo { --ph: 72px; width: 72px; height: 72px; order: 0; justify-self: start; margin: 16px 0 20px 11.5px; }
 }
+
+/* =================================================================
+   DE/EN gleich (12.12.2026, arbeitsstand/de-en-gleich/bericht.md)
+   Kopfleiste: Menüpunkte, Telefon und Button haben in beiden Sprachen dieselbe Breite,
+   damit beim Sprachwechsel nichts springt. Breite = die längere der beiden Fassungen
+   („Rechtsgebiete“/„Practice areas“, „Über mich“/„About“, „Ablauf & Kosten“/„Process & costs“,
+   „Ratgeber“/„Guides“; „030 75003173“/„+49 30 75003173“; „Erstgespräch“/„Consultation“).
+   Bei geänderten Menütexten die Werte neu messen.
+   ================================================================= */
+.nav li:nth-child(1) { min-width: 7.25rem; }
+.nav li:nth-child(2) { min-width: 5.5625rem; }
+.nav li:nth-child(3) { min-width: 8rem; }
+.nav li:nth-child(4) { min-width: 5.0625rem; }
+@media (min-width: 640px) { .masthead-actions .tel { min-width: 10.5rem; justify-content: flex-start; } }
+@media (max-width: 639px) { .btn-head { min-width: 7rem; } }
+/* Startseite ab Tablet: Wertzeile immer zwei Zeilen hoch (EN hat zwei Sätze, DE einen),
+   damit Steckbrief und nächster Abschnitt in beiden Sprachen gleich stehen */
+@media (min-width: 768px) { .hero-calm .hero-value { min-height: 3.1em; min-height: 2lh; } }
+/* Rechtsseiten, schmale Handys: „Datenschutzerklärung“ bleibt einzeilig wie „Privacy policy“ */
+.legal h1 { font-size: min(clamp(2.25rem, 1.5rem + 3vw, 3.5rem), 9.25vw); }
+/* 900–1199 px: Steckbrief oben bündig statt mittig, weil sein Text in DE und EN unterschiedlich umbricht
+   (ab 1200 px sind beide gleich hoch und bleiben mittig) */
+@media (min-width: 900px) and (max-width: 1199px) { .hero-calm .certificate { align-self: start; } }
