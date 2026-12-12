@@ -1946,3 +1946,16 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
   .d-only { display: none !important; }
   .m-tint { background: var(--tint); }
 }
+
+/* Desktop: rundes Foto zwischen Namenszeile und Überschrift; kleines Foto im Steckbrief entfällt (Max, 13.12.2026) */
+@media not all and (max-width: 767px) {
+  .hero-photo { display: block; width: 132px; height: 132px; margin: 32px 0 40px 11.5px; }
+  .hero-photo img {
+    display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+    box-shadow: 0 0 0 5px var(--bg), 0 0 0 6.5px var(--coral), 0 0 0 10px var(--bg), 0 0 0 11.5px var(--coral);
+  }
+  .cert-person img { display: none; }
+}
+@media screen and (pointer: coarse) and (max-height: 500px) {
+  .hero-portrait .hero-photo { --ph: 72px; width: 72px; height: 72px; order: 0; justify-self: start; margin: 16px 0 20px 11.5px; }
+}
