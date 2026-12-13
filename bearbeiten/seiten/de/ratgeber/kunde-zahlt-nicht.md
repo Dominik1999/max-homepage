@@ -11,65 +11,67 @@ stand: 2026-12-01
 Max Englhard, Rechtsanwalt, Berlin · Stand: Dezember 2026
 
 > **Das Wichtigste in Kürze**
-> - Im Geschäftsverkehr ist die Gegenseite spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung automatisch in Verzug. Mit einer Mahnung geht es schneller.
+> - Zahlt die Gegenseite nicht, gerät sie bei Entgeltforderungen spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung in Verzug; gegenüber Verbraucher*innen nur mit Hinweis in der Rechnung. Mit einer Mahnung geht es schneller.
 > - Im Geschäftsverkehr schuldet die Gegenseite ab Verzug **9 Prozentpunkte über dem Basiszinssatz** und eine **Pauschale von 40 €**.
-> - Im zweiten Halbjahr 2026 sind das im Geschäftsverkehr 10,52 % pro Jahr.
-> - Der gerichtliche Mahnbescheid ist ein günstiger Weg zum Vollstreckungstitel, wenn die Gegenseite nicht widerspricht.
-> - **Am 31. Dezember jedes Jahres verjähren in der Regel die Forderungen, die drei Jahre zuvor entstanden sind.**
+> - Vom 1. Juli bis 31. Dezember 2026 sind das im Geschäftsverkehr 10,52 % pro Jahr.
+> - Widerspricht die Gegenseite einem Mahnbescheid nicht, können Sie einen Vollstreckungsbescheid beantragen. Er ist ein Vollstreckungstitel.
+> - **Für Forderungen mit regelmäßiger Verjährungsfrist endet die Frist mit Ablauf des 31. Dezember im dritten Jahr nach ihrer Entstehung, sofern Sie die Umstände und Ihre Schuldner*in noch im Jahr der Entstehung kennen oder ohne grobe Fahrlässigkeit kennen müssten.**
 
-Eine offene Rechnung ist für Selbstständige und kleine Unternehmen schnell ein Liquiditätsproblem. Mit einem klaren Ablauf lässt sich vieles ohne Gericht lösen. Wenn nicht, sind die Schritte bis zum Vollstreckungstitel, etwa einem Vollstreckungsbescheid oder Urteil, klar geregelt.
+Eine offene Rechnung ist für Selbstständige und kleine Unternehmen schnell ein Liquiditätsproblem. Mit einem klaren Ablauf lässt sich vieles ohne Gericht lösen. Wenn nicht, sind die Schritte bis zum Vollstreckungstitel, etwa einem Vollstreckungsbescheid oder Urteil, gesetzlich geregelt.
 
 ## Schritt 1: Wann tritt Verzug ein?
 
-Auf den Verzug kommt es an, denn erst ab dann schuldet die Gegenseite Zinsen und Ersatz weiterer Kosten. In Verzug gerät sie vor allem auf drei Wegen:
+Ab Verzug ist eine Geldschuld zu verzinsen (§ 288 Abs. 1 BGB), und Schadensersatz wegen Verzögerung der Leistung setzt Verzug voraus (§ 280 Abs. 2 BGB). In Verzug gerät die Gegenseite unter anderem auf drei Wegen:
 
-- **Mahnung:** Zahlt die Gegenseite nach Fälligkeit auf eine Mahnung nicht, ist sie ab der Mahnung in Verzug (§ 286 Abs. 1 BGB).
-- **Kalenderdatum:** Ist für die Zahlung ein Termin nach dem Kalender bestimmt, etwa im Vertrag „zahlbar bis 15. Dezember“, braucht es keine Mahnung (§ 286 Abs. 2 Nr. 1 BGB). Dasselbe gilt, wenn der Vertrag eine Frist ab einem Ereignis vorsieht, etwa „zahlbar 14 Tage nach Zugang der Rechnung“ (§ 286 Abs. 2 Nr. 2 BGB). Ein Datum, das Sie nur einseitig auf die Rechnung schreiben, sollten Sie dafür nicht ohne Weiteres genügen lassen; mahnen Sie nach Ablauf sicherheitshalber.
-- **30-Tage-Regel:** Bei Entgeltforderungen tritt Verzug spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ein (§ 286 Abs. 3 BGB). Gegenüber Verbraucher*innen gilt das nur, wenn die Rechnung auf diese Folge besonders hinweist.
+- **Mahnung:** Zahlt die Gegenseite nach Fälligkeit auf eine Mahnung nicht, kommt sie durch die Mahnung in Verzug (§ 286 Abs. 1 Satz 1 BGB).
+- **Kalenderdatum:** Ist für die Zahlung eine Zeit nach dem Kalender bestimmt, etwa im Vertrag „zahlbar bis 15. Dezember“, braucht es keine Mahnung (§ 286 Abs. 2 Nr. 1 BGB). Dasselbe gilt, wenn der Zahlung ein Ereignis vorauszugehen hat und eine angemessene Zeit ab diesem Ereignis nach dem Kalender bestimmt ist, etwa im Vertrag „zahlbar 14 Tage nach Zugang der Rechnung“ (§ 286 Abs. 2 Nr. 2 BGB). Steht ein Datum nur auf Ihrer Rechnung, mahnen Sie nach Ablauf sicherheitshalber trotzdem.
+- **30-Tage-Regel:** Bei Entgeltforderungen tritt Verzug spätestens ein, wenn nicht innerhalb von 30 Tagen nach Fälligkeit und Zugang der Rechnung gezahlt wird (§ 286 Abs. 3 Satz 1 BGB). Gegenüber Verbraucher*innen gilt das nur, wenn die Rechnung auf diese Folge besonders hinweist.
 
-Eine Mahnung braucht keine bestimmte Form, sollte aber beweisbar zugehen, etwa per Einschreiben, per Bote oder per E-Mail, deren Eingang die Gegenseite bestätigt. Nennen Sie Rechnungsnummer, Betrag und eine kurze Zahlungsfrist. Eine Kaskade aus drei Mahnungen schreibt das Gesetz nicht vor.
+Kein Verzug tritt ein, solange die Zahlung infolge eines Umstands unterbleibt, den die Gegenseite nicht zu vertreten hat (§ 286 Abs. 4 BGB).
+
+Die Mahnung sollte beweisbar zugehen, etwa per Einschreiben, per Bote oder per E-Mail, deren Eingang die Gegenseite bestätigt. Nennen Sie Rechnungsnummer, Betrag und eine kurze Zahlungsfrist. Eine Kaskade aus mehreren Mahnungen verlangt das Gesetz nicht; schon eine Mahnung begründet den Verzug (§ 286 Abs. 1 Satz 1 BGB).
 
 ## Schritt 2: Zinsen und Pauschale berechnen
 
 Während des Verzugs ist eine Geldschuld zu verzinsen. Der Zinssatz beträgt fünf Prozentpunkte über dem Basiszinssatz (§ 288 Abs. 1 BGB). Bei Entgeltforderungen aus Geschäften ohne Beteiligung von Verbraucher*innen sind es neun Prozentpunkte (§ 288 Abs. 2 BGB).
 
-Der Basiszinssatz wird zum 1. Januar und 1. Juli jedes Jahres angepasst (§ 247 BGB); den jeweils geltenden Wert veröffentlicht die Deutsche Bundesbank. Beispiel: Für die Zeit vom 1. Juli bis 31. Dezember 2026 hat die Bundesbank einen Basiszinssatz von 1,52 % bekanntgegeben. Daraus ergeben sich für diesen Zeitraum 10,52 % pro Jahr im Geschäftsverkehr und 6,52 % gegenüber Verbraucher*innen.
+Der Basiszinssatz verändert sich zum 1. Januar und 1. Juli jedes Jahres; die Deutsche Bundesbank gibt den geltenden Wert bekannt (§ 247 BGB). Für die Zeit vom 1. Juli bis 31. Dezember 2026 beträgt er nach Angabe der Bundesbank 1,52 %. Daraus ergeben sich für diesen Zeitraum 10,52 % pro Jahr im Geschäftsverkehr und 6,52 % gegenüber Verbraucher*innen.
 
-Handelt die Gegenseite nicht als Verbraucher*in, können Sie zusätzlich eine Pauschale von 40 € verlangen, auch für Abschlagszahlungen (§ 288 Abs. 5 BGB). Sie wird auf spätere Rechtsverfolgungskosten angerechnet. Eine im Voraus vereinbarte Klausel, die Verzugszinsen ausschließt, ist unwirksam (§ 288 Abs. 6 BGB).
+Ist die Gegenseite kein*e Verbraucher*in, können Sie zusätzlich eine Pauschale von 40 € verlangen, auch für Abschlagszahlungen (§ 288 Abs. 5 Satz 1 und 2 BGB). Gegenüber Nicht-Verbraucher*innen ist eine im Voraus getroffene Vereinbarung, die den Anspruch auf Verzugszinsen ausschließt, unwirksam (§ 288 Abs. 6 Satz 1 und 4 BGB).
 
-Ist die Gegenseite schon in Verzug, muss sie Ihnen meist auch die Kosten einer anwaltlichen Vertretung ersetzen, die Sie danach beauftragen (§§ 280 Abs. 1 und 2, 286, 288 Abs. 4 BGB). Das gilt in der Regel bis zur Höhe der gesetzlichen Gebühren nach dem RVG. Die 40-€-Pauschale wird darauf angerechnet (§ 288 Abs. 5 Satz 3 BGB). Die Kosten der ersten Mahnung, die den Verzug erst begründet, gehören nicht dazu, weil sie vor Verzugseintritt entstehen.
+Neben den Zinsen können Sie Ersatz eines weiteren Verzugsschadens verlangen (§ 288 Abs. 4, § 280 Abs. 1 und 2, § 286 BGB). Dazu können nach dem Gesetz auch Kosten der Rechtsverfolgung gehören; die 40-€-Pauschale wird darauf angerechnet (§ 288 Abs. 5 Satz 3 BGB).
 
 ## Schritt 3: Letzte Zahlungsaufforderung
 
-Bevor Sie das Gericht einschalten, lohnt sich oft ein letztes Schreiben mit konkreter Frist und der Ankündigung gerichtlicher Schritte, auf Wunsch von mir. Ist der Betrag streitig, weil die Gegenseite Mängel rügt, sollten Sie die Einwände vor dem nächsten Schritt prüfen lassen.
+Bevor Sie das Gericht einschalten, kann sich ein letztes Schreiben mit konkreter Frist und der Ankündigung gerichtlicher Schritte lohnen, auf Wunsch von mir. Ist der Betrag streitig, weil die Gegenseite Mängel rügt, sollten Sie die Einwände vor dem nächsten Schritt prüfen lassen.
 
 ## Schritt 4: Gerichtliches Mahnverfahren
 
-Für Geldforderungen in Euro gibt es das gerichtliche Mahnverfahren (§ 688 Abs. 1 ZPO). Der Antrag wird in der Regel über das Portal „Online-Mahnantrag“ gestellt. Wer in Berlin oder Brandenburg wohnt oder seinen Geschäftssitz hat, richtet ihn an das Zentrale Mahngericht beim Amtsgericht Wedding.
+Für Ansprüche auf Zahlung einer bestimmten Geldsumme in Euro gibt es das gerichtliche Mahnverfahren (§ 688 Abs. 1 ZPO). Es wird von den Amtsgerichten durchgeführt; ausschließlich zuständig ist das Amtsgericht, bei dem Sie als Antragsteller*in Ihren allgemeinen Gerichtsstand haben (§ 689 Abs. 1 Satz 1, Abs. 2 Satz 1 ZPO). Die Länder können Mahnverfahren bei einem Amtsgericht bündeln (§ 689 Abs. 3 ZPO).
 
-Das Gericht prüft nicht, ob die Forderung besteht (§ 692 Abs. 1 Nr. 2 ZPO). Das Verfahren ist deshalb meist schneller und günstiger als eine Klage.
+Das Gericht prüft nicht, ob Ihnen die Forderung zusteht; darauf weist der Mahnbescheid ausdrücklich hin (§ 692 Abs. 1 Nr. 2 ZPO).
 
 So läuft es ab:
 
-1. **Mahnbescheid:** Das Gericht stellt ihn der Gegenseite zu; diese hat zwei Wochen Zeit, zu zahlen oder zu widersprechen (§ 692 Abs. 1 Nr. 3 ZPO). Möglich ist ein Widerspruch, solange kein Vollstreckungsbescheid verfügt ist (§ 694 Abs. 1 ZPO).
-2. **Vollstreckungsbescheid:** Widerspricht die Gegenseite nicht, beantragen Sie den Vollstreckungsbescheid (§ 699 ZPO), spätestens innerhalb von sechs Monaten ab Zustellung des Mahnbescheids (§ 701 ZPO). Er steht einem vorläufig vollstreckbaren Versäumnisurteil gleich (§ 700 Abs. 1 ZPO) und ist ein Vollstreckungstitel (§ 794 Abs. 1 Nr. 4 ZPO). Gegen ihn ist binnen zwei Wochen Einspruch möglich (§§ 700 Abs. 1, 339 Abs. 1 ZPO).
-3. **Widerspruch oder Einspruch:** Nach einem Widerspruch wird die Sache auf Antrag einer Partei an das zuständige Gericht abgegeben (§ 696 Abs. 1 ZPO). Nach einem Einspruch geschieht das automatisch (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihre Forderung wie in einer Klage begründen.
+1. **Mahnbescheid:** Die Gegenseite wird aufgefordert, innerhalb von zwei Wochen seit Zustellung zu zahlen oder mitzuteilen, ob sie widerspricht (§ 692 Abs. 1 Nr. 3 ZPO). Möglich ist ein Widerspruch, solange kein Vollstreckungsbescheid verfügt ist (§ 694 Abs. 1 ZPO).
+2. **Vollstreckungsbescheid:** Widerspricht die Gegenseite nicht rechtzeitig, beantragen Sie den Vollstreckungsbescheid, frühestens nach Ablauf der Widerspruchsfrist (§ 699 Abs. 1 ZPO). Beantragen Sie ihn nicht binnen sechs Monaten ab Zustellung des Mahnbescheids, fällt dessen Wirkung weg (§ 701 Satz 1 ZPO). Der Vollstreckungsbescheid steht einem für vorläufig vollstreckbar erklärten Versäumnisurteil gleich (§ 700 Abs. 1 ZPO) und ist ein Vollstreckungstitel (§ 794 Abs. 1 Nr. 4 ZPO). Gegen ihn ist binnen zwei Wochen ab Zustellung Einspruch möglich (§§ 700 Abs. 1, 338, 339 Abs. 1 ZPO).
+3. **Widerspruch oder Einspruch:** Nach einem rechtzeitigen Widerspruch wird die Sache an das zuständige Gericht abgegeben, wenn eine Partei das streitige Verfahren beantragt (§ 696 Abs. 1 ZPO). Nach einem Einspruch geschieht das von Amts wegen (§ 700 Abs. 3 ZPO). Dann müssen Sie Ihren Anspruch in einer der Klageschrift entsprechenden Form begründen (§ 697 Abs. 1 ZPO).
 
-Das Mahnverfahren findet nicht statt, wenn die Forderung von einer noch nicht erbrachten Gegenleistung abhängt (§ 688 Abs. 2 Nr. 2 ZPO). Rechnen Sie fest mit Einwänden der Gegenseite, ist oft die direkte Klage der kürzere Weg.
+Das Mahnverfahren findet nicht statt, wenn die Forderung von einer noch nicht erbrachten Gegenleistung abhängt (§ 688 Abs. 2 Nr. 2 ZPO).
 
 ## Schritt 5: Klage
 
-Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig (§ 23 Nr. 1 GVG), darüber das Landgericht (§ 71 Abs. 1 GVG). Vor dem Landgericht müssen Sie sich anwaltlich vertreten lassen (§ 78 Abs. 1 ZPO). Wer den Prozess verliert, trägt grundsätzlich die Gerichtskosten und die gesetzlichen Anwaltskosten beider Seiten (§ 91 ZPO).
+Bei Forderungen bis 10.000 € ist das Amtsgericht zuständig, soweit die Sache nicht ohne Rücksicht auf den Wert dem Landgericht zugewiesen ist (§ 23 Nr. 1 GVG); darüber ist es das Landgericht (§ 71 Abs. 1 GVG). Vor dem Landgericht müssen Sie sich anwaltlich vertreten lassen (§ 78 Abs. 1 Satz 1 ZPO). Wer den Prozess verliert, trägt die Kosten des Rechtsstreits und hat der Gegenseite insbesondere die gesetzlichen Gebühren und Auslagen ihres Anwalts zu erstatten (§ 91 Abs. 1 Satz 1, Abs. 2 Satz 1 ZPO).
 
-Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Ein Urteil zu Ihren Gunsten ist ein Vollstreckungstitel, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
+Für die Klage brauchen Sie Belege: Vertrag oder Auftrag, Leistungsnachweise, Rechnung, Mahnung, Korrespondenz. Aus einem Urteil kann vollstreckt werden, sobald es rechtskräftig oder für vorläufig vollstreckbar erklärt ist (§ 704 ZPO).
 
 ## Verjährung im Blick behalten
 
-Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB). Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und Sie von den Umständen und der schuldenden Person Kenntnis hatten oder ohne grobe Fahrlässigkeit hätten haben müssen (§ 199 Abs. 1 BGB). Beispiel: Eine Forderung, die im März 2026 entstanden ist und deren Schuldner*in Sie kennen, verjährt danach in der Regel mit Ablauf des 31. Dezember 2029.
+Die regelmäßige Verjährungsfrist beträgt drei Jahre (§ 195 BGB). Sie beginnt mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und Sie von den Umständen und der schuldenden Person Kenntnis erlangt haben oder ohne grobe Fahrlässigkeit hätten erlangen müssen (§ 199 Abs. 1 BGB). Beispiel: Eine Forderung, die im März 2026 entstanden ist und deren Schuldner*in Sie kennen, verjährt danach mit Ablauf des 31. Dezember 2029.
 
-Mahnungen per Brief oder E-Mail halten die Verjährung nicht auf. Gehemmt wird sie unter anderem durch Klageerhebung oder die Zustellung eines Mahnbescheids (§ 204 Abs. 1 Nr. 1, 3 BGB). Wird der Mahnbescheid demnächst zugestellt, wirkt die Hemmung schon ab Eingang des Antrags (§ 167 ZPO).
+Gehemmt wird die Verjährung unter anderem durch Klageerhebung oder die Zustellung eines Mahnbescheids (§ 204 Abs. 1 Nr. 1 und 3 BGB). Wird der Mahnbescheid demnächst zugestellt, wirkt die Hemmung schon ab Eingang des Antrags (§ 167 ZPO).
 
-Die Hemmung endet sechs Monate, nachdem das Verfahren beendet ist oder, wenn niemand es weiter betreibt, nach der letzten Verfahrenshandlung (§ 204 Abs. 2 BGB). Nach einem Widerspruch sollten Sie das streitige Verfahren deshalb zügig beantragen. Ein Anerkenntnis der Gegenseite, etwa eine Abschlagszahlung, lässt die Verjährung neu beginnen (§ 212 Abs. 1 Nr. 1 BGB).
+Die Hemmung endet sechs Monate nach der rechtskräftigen Entscheidung oder anderweitigen Beendigung des Verfahrens. Gerät das Verfahren in Stillstand, weil die Parteien es nicht betreiben, tritt an die Stelle der Beendigung die letzte Verfahrenshandlung (§ 204 Abs. 2 Satz 1 und 2 BGB). Nach einem Widerspruch sollten Sie das streitige Verfahren deshalb zügig beantragen. Erkennt die Gegenseite den Anspruch an, etwa durch eine Abschlagszahlung, beginnt die Verjährung neu (§ 212 Abs. 1 Nr. 1 BGB).
 
 ## Checkliste: offene Rechnung
 
@@ -86,7 +88,7 @@ Die Hemmung endet sechs Monate, nachdem das Verfahren beendet ist oder, wenn nie
 
 ## Wann anwaltliche Hilfe sinnvoll ist
 
-Wenn die Gegenseite Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist die Gegenseite schon in Verzug, kann sie verpflichtet sein, Ihnen die Anwaltskosten zu ersetzen, in der Regel bis zur Höhe der gesetzlichen Gebühren (Einzelheiten unter Schritt 2).
+Wenn die Gegenseite Mängel oder Gegenforderungen einwendet, wenn es um größere Beträge geht oder wenn die Verjährung zum Jahresende droht. Ist die Gegenseite schon in Verzug, können zum ersatzfähigen Verzugsschaden auch Kosten der Rechtsverfolgung gehören (Einzelheiten unter Schritt 2).
 
 Im [Wirtschafts- und Vertragsrecht](/de/wirtschafts-und-vertragsrecht.html) setze ich Forderungen außergerichtlich und gerichtlich durch, für Unternehmen, Gründer*innen und Freelancer*innen. Im Erstgespräch prüfe ich Ihre Unterlagen; Sie erfahren, welchen Weg ich empfehle und womit Sie bei den Kosten rechnen müssen.
 

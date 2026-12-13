@@ -11,67 +11,67 @@ stand: 2026-12-01
 Max Englhard, lawyer in Berlin · Last updated: December 2026
 
 > **Key points**
-> - A business client is automatically in default no later than 30 days after the invoice is due and received. A reminder can bring this forward.
+> - If the client does not pay a payment claim, they are in default no later than 30 days after the invoice is due and received; consumers only if the invoice points this out. A reminder can bring this forward.
 > - From the moment of default, businesses owe interest at **9 percentage points above the base rate** and a **flat fee of €40**.
-> - For the second half of 2026, that is 10.52 per cent a year between businesses.
-> - The court payment order (_Mahnbescheid_) is an inexpensive route to an enforceable court order if the client doesn't object.
-> - **On 31 December each year, the claims that arose three years earlier generally become time-barred.**
+> - From 1 July to 31 December 2026, that is 10.52 per cent a year between businesses.
+> - If the client does not object to a court payment order (_Mahnbescheid_), you can apply for an enforcement order. It is an enforceable title.
+> - **For claims subject to the standard limitation period, the period ends at the end of 31 December in the third year after the claim arose, provided that, in the year the claim arose, you know the circumstances and the debtor or ought to know them but for gross negligence.**
 
-For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If that fails, the steps towards an enforceable title (a court order you can enforce), such as an enforcement order or a judgment, are clearly laid down.
+For the self-employed and small businesses, an unpaid invoice quickly becomes a cash-flow problem. With a clear process, a lot can be resolved without going to court. If that fails, the steps towards an enforceable title (a court order you can enforce), such as an enforcement order or a judgment, are laid down by law.
 
 ## Step 1: When is the client in default?
 
-Default (_Verzug_) is what matters, because only from then on does the client owe interest and compensation for further costs. There are three main ways it begins:
+From default (_Verzug_), a money debt bears interest (section 288(1) BGB), and damages for delay require default (section 280(2) BGB). The client goes into default in three ways, among others:
 
-- **Reminder:** if the client does not pay in response to a reminder sent after the payment fell due, they are in default from the reminder (section 286(1) BGB).
-- **Calendar date:** if a date has been set for payment by the calendar, for example 'payable by 15 December' in the contract, no reminder is needed (section 286(2) no. 1 BGB). The same applies if the contract sets a period running from an event, such as 'payable 14 days after receipt of the invoice' (section 286(2) no. 2 BGB). A date you only put on the invoice yourself is generally not enough on its own. To be safe, send a reminder once it has passed.
-- **30-day rule:** for payment claims, default begins no later than 30 days after the due date and receipt of the invoice (section 286(3) BGB). With consumers, this only applies if the invoice specifically points out this consequence.
+- **Reminder:** if the client does not pay in response to a reminder sent after the payment fell due, the reminder puts them in default (section 286(1) sentence 1 BGB).
+- **Calendar date:** if a time for payment has been set by the calendar, for example 'payable by 15 December' in the contract, no reminder is needed (section 286(2) no. 1 BGB). The same applies if payment is to be preceded by an event and a reasonable period from that event is set by the calendar, for example 'payable 14 days after receipt of the invoice' in the contract (section 286(2) no. 2 BGB). If a date only appears on your invoice, send a reminder once it has passed to be safe.
+- **30-day rule:** for payment claims, default begins no later than when payment is not made within 30 days after the due date and receipt of the invoice (section 286(3) sentence 1 BGB). With consumers, this only applies if the invoice specifically points out this consequence.
 
-A reminder needs no particular form, but you should be able to prove it arrived. Options include registered post, a courier or an email whose receipt the client confirms. State the invoice number, the amount and a short deadline for payment. The law does not require a series of three reminders.
+There is no default as long as payment is not made because of a circumstance for which the client is not responsible (section 286(4) BGB).
+
+Make sure you can prove the reminder arrived. Options include registered post, a courier or an email whose receipt the client confirms. State the invoice number, the amount and a short deadline for payment. The law does not require a series of reminders; a single reminder puts the client in default (section 286(1) sentence 1 BGB).
 
 ## Step 2: Calculate interest and the flat fee
 
 While the client is in default, a money debt bears interest. The rate is five percentage points above the base rate (section 288(1) BGB). For payment claims (_Entgeltforderungen_) from transactions not involving a consumer, it is nine percentage points (section 288(2) BGB).
 
-The base rate is adjusted on 1 January and 1 July each year (section 247 BGB); the Deutsche Bundesbank publishes the current figure. Example: for 1 July to 31 December 2026, the Bundesbank announced a base rate of 1.52 per cent. That means 10.52 per cent a year in business transactions and 6.52 per cent with consumers for that period.
+The base rate changes on 1 January and 1 July each year; the Deutsche Bundesbank announces the current figure (section 247 BGB). According to the Bundesbank, it is 1.52 per cent for 1 July to 31 December 2026. That means 10.52 per cent a year in business transactions and 6.52 per cent with consumers for that period.
 
-From businesses, you can also claim a flat fee of €40, including for instalment payments (section 288(5) BGB). It is set off against later costs of legal action. A clause agreed in advance that excludes default interest is invalid (section 288(6) BGB).
+If the client is not a consumer, you can also claim a flat fee of €40, including for instalment payments (section 288(5) sentences 1 and 2 BGB). With clients who are not consumers, an agreement made in advance that excludes default interest is invalid (section 288(6) sentences 1 and 4 BGB).
 
-If the client is already in default, they may also have to reimburse the fees of a lawyer you instruct after that point. These count as damages for delay (sections 280(1) and (2), 286 BGB, section 288(4) BGB). As a rule, this only applies up to the amount of the statutory fees under the RVG. The €40 flat fee is set off against them (section 288(5) sentence 3 BGB).
-
-The cost of the first reminder, which is what puts the client in default, is not included, because it arises before default begins.
+In addition to interest, you can claim compensation for further loss caused by the delay (section 288(4), section 280(1) and (2), section 286 BGB). Under the statute, this can include the costs of legal action; the €40 flat fee is set off against them (section 288(5) sentence 3 BGB).
 
 ## Step 3: Final demand for payment
 
-Before you involve the court, a final letter with a specific deadline and a warning that you will go to court is often worthwhile. I can send it for you if you prefer. If the amount is disputed because the client is complaining of defects, you should have those objections checked before taking the next step.
+Before you involve the court, a final letter with a specific deadline and a warning that you will go to court can be worthwhile. I can send it for you if you prefer. If the amount is disputed because the client is complaining of defects, you should have those objections checked before taking the next step.
 
 ## Step 4: Court payment order procedure
 
-For money claims in euros, the court payment order procedure (_Mahnverfahren_) is available (section 688(1) ZPO). The application is usually made via the online portal (_Online-Mahnantrag_). If you live or have your business in Berlin or Brandenburg, it goes to the central payment order court at the Wedding local court (_Amtsgericht Wedding_).
+For claims for payment of a specific sum of money in euros, the court payment order procedure (_Mahnverfahren_) is available (section 688(1) ZPO). It is handled by the local courts; the local court where you as the applicant have your general place of jurisdiction has exclusive jurisdiction (section 689(1) sentence 1, (2) sentence 1 ZPO). The federal states can concentrate payment order proceedings at one local court (section 689(3) ZPO).
 
-The court does not check whether the claim exists (section 692(1) no. 2 ZPO). The procedure is therefore usually faster and cheaper than an ordinary court claim.
+The court does not check whether you are entitled to the claim; the payment order says so expressly (section 692(1) no. 2 ZPO).
 
 How it works:
 
-1. **Payment order (_Mahnbescheid_):** the court serves it on the debtor. The debtor has two weeks to pay or object (section 692(1) no. 3 ZPO). An objection (_Widerspruch_) is possible as long as no enforcement order has been issued (section 694(1) ZPO).
-2. **Enforcement order (_Vollstreckungsbescheid_):** if the debtor does not object, you apply for the enforcement order (section 699 ZPO). You must do so within six months of service of the payment order (section 701 ZPO). It has the same effect as a provisionally enforceable default judgment (section 700(1) ZPO) and is an enforceable title (section 794(1) no. 4 ZPO). The debtor can file an objection (_Einspruch_) against it within two weeks (sections 700(1), 339(1) ZPO).
-3. **Objection to the payment order or the enforcement order:** after an objection to the payment order, the case is transferred to the competent court on the application of either party (section 696(1) ZPO). After an objection to the enforcement order, this happens automatically (section 700(3) ZPO). You then have to substantiate your claim as in ordinary court proceedings.
+1. **Payment order (_Mahnbescheid_):** the debtor is called upon to pay within two weeks of service or to tell the court whether they object (section 692(1) no. 3 ZPO). An objection (_Widerspruch_) is possible as long as no enforcement order has been issued (section 694(1) ZPO).
+2. **Enforcement order (_Vollstreckungsbescheid_):** if the debtor does not object in time, you apply for the enforcement order, at the earliest once the objection period has expired (section 699(1) ZPO). If you do not apply within six months of service of the payment order, the payment order loses its effect (section 701 sentence 1 ZPO). The enforcement order has the same effect as a default judgment declared provisionally enforceable (section 700(1) ZPO) and is an enforceable title (section 794(1) no. 4 ZPO). The debtor can file an objection (_Einspruch_) against it within two weeks of service (sections 700(1), 338, 339(1) ZPO).
+3. **Objection to the payment order or the enforcement order:** after a timely objection to the payment order, the case is transferred to the competent court if either party applies for contentious proceedings (section 696(1) ZPO). After an objection to the enforcement order, this happens automatically (section 700(3) ZPO). You then have to substantiate your claim in a form corresponding to a statement of claim (section 697(1) ZPO).
 
-The court payment order procedure is not available if the claim depends on a counter-performance that has not yet been rendered (section 688(2) no. 2 ZPO). If you fully expect the client to object, bringing a claim in court straight away is often the shorter route.
+The court payment order procedure is not available if the claim depends on a counter-performance that has not yet been rendered (section 688(2) no. 2 ZPO).
 
 ## Step 5: Court claim
 
-Claims up to €10,000 go to the local court (_Amtsgericht_) (section 23 no. 1 GVG); above that, to the regional court (_Landgericht_) (section 71(1) GVG). Before the regional court, you must be represented by a lawyer (section 78(1) ZPO). As a rule, the losing party bears the court fees and the statutory legal fees of both sides (section 91 ZPO).
+Claims up to €10,000 go to the local court (_Amtsgericht_), unless the matter is assigned to the regional court regardless of value (section 23 no. 1 GVG); above that, they go to the regional court (_Landgericht_) (section 71(1) GVG). Before the regional court, you must be represented by a lawyer (section 78(1) sentence 1 ZPO). The losing party bears the costs of the proceedings and must in particular reimburse the other side's statutory legal fees and expenses (section 91(1) sentence 1, (2) sentence 1 ZPO).
 
-For a court claim you need evidence: contract or order, proof of the work done, invoice, reminder, correspondence. A judgment in your favour is an enforceable title as soon as it is final or has been declared provisionally enforceable (section 704 ZPO).
+For a court claim you need evidence: contract or order, proof of the work done, invoice, reminder, correspondence. A judgment can be enforced as soon as it is final or has been declared provisionally enforceable (section 704 ZPO).
 
 ## Keep an eye on limitation
 
-The standard limitation period is three years (section 195 BGB). It begins at the end of the year in which the claim arose and you knew, or without gross negligence ought to have known, of the circumstances and the debtor (section 199(1) BGB). Example: a claim arose in March 2026, and you know who the debtor is. As a rule, it will therefore become time-barred at the end of 31 December 2029.
+The standard limitation period is three years (section 195 BGB). It begins at the end of the year in which the claim arose and you obtained, or without gross negligence ought to have obtained, knowledge of the circumstances and the debtor (section 199(1) BGB). Example: a claim arose in March 2026, and you know who the debtor is. It will therefore become time-barred at the end of 31 December 2029.
 
-Reminders by letter or email do not stop the limitation period. It is suspended, among other things, by bringing a claim in court or by service of a payment order (section 204(1) nos. 1 and 3 BGB). If the payment order is served promptly, the suspension takes effect from the date the application was received (section 167 ZPO).
+Limitation is suspended, among other things, by bringing a claim in court or by service of a payment order (section 204(1) nos. 1 and 3 BGB). If the payment order is served promptly, the suspension takes effect from the date the application was received (section 167 ZPO).
 
-The suspension ends six months after the proceedings end or, if nobody pursues them, after the last procedural step (section 204(2) BGB). After an objection, you should therefore apply for the case to proceed promptly. An acknowledgement by the debtor, such as an instalment payment, makes the limitation period start again (section 212(1) no. 1 BGB).
+The suspension ends six months after a final decision or other termination of the proceedings. If the proceedings come to a standstill because the parties do not pursue them, the last procedural step takes the place of termination (section 204(2) sentences 1 and 2 BGB). After an objection, you should therefore apply for the case to proceed promptly. If the debtor acknowledges the claim, for example by an instalment payment, the limitation period starts again (section 212(1) no. 1 BGB).
 
 ## Checklist: unpaid invoice
 
@@ -88,7 +88,7 @@ The suspension ends six months after the proceedings end or, if nobody pursues t
 
 ## When to get a lawyer involved
 
-When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, they may have to reimburse your lawyer’s fees, as a rule up to the statutory fees (details under step 2).
+When the client raises defects or counterclaims, when larger sums are involved, or when a claim is about to become time-barred at the end of the year. If the debtor is already in default, the recoverable loss caused by the delay can include the costs of legal action (details under step 2).
 
 In [business and contract law](/business-and-contract-law.html), I recover claims out of court and in court for businesses, founders and freelancers. In the first consultation I review your documents; you find out which route I recommend and what costs to expect.
 
