@@ -79,15 +79,15 @@ A disciplinary order is not necessarily the authority's final word. Higher super
 
 ## Objection and court action {m: Federal: objection, Berlin: straight to court}
 
-**Federal.** You must first lodge an objection (_Widerspruch_) against a disciplinary order (section 41(1) sentence 1 BDG). This does not apply if the highest service authority made the decision itself, as it usually does for demotion and removal. The objection must be lodged within one month of notification (section 41(2) BDG, section 70(1) VwGO).
+**Federal.** You must first lodge an objection (_Widerspruch_) against a disciplinary order (section 41(1) sentence 1 BDG). This does not apply if the highest service authority made the decision itself. The objection must be lodged within one month of notification (section 41(2) BDG, section 70(1) VwGO).
 
 An action in the administrative court must then be brought within one month of service of the objection decision. Without objection proceedings, it is one month from notification of the order (section 52 sentence 1 BDG, section 74(1) VwGO).
 
 The objection decision may not change the order to your disadvantage (section 42(2) sentence 1 BDG). The power to make it harsher under section 35(3) BDG remains unaffected, however.
 
-**Berlin.** There are no objection proceedings (section 42 DiszG). The court proceedings are governed by Part 4 of the BDG in an older version, as it stood in June 2020 (section 41 DiszG). You therefore bring an action against a disciplinary order directly in the administrative court. Note the deadline stated in the order’s information on legal remedies straight away.
+**Berlin.** There are no objection proceedings (section 42 DiszG). The court proceedings are governed by Part 4 of the BDG in an older version, as it stood in June 2020 (section 41 DiszG). You therefore bring an action against a disciplinary order directly in the administrative court, within one month of notification (section 52(2) BDG in that older version, section 74(1) VwGO).
 
-At federal level, the deadlines only start to run if you were properly informed of your right to challenge the decision. If that information is missing or wrong, a one-year deadline generally applies (section 3 BDG, section 58 VwGO). Do not rely on this; assume one month.
+**Federal and Berlin.** The deadlines only start to run if you were properly informed of your right to challenge the decision. If that information is missing or wrong, a one-year deadline generally applies (section 3 BDG, section 3 DiszG, section 58 VwGO). Do not rely on this; assume one month.
 
 ## Suspension from duty and withholding of pay {m: Up to 50 per cent of pay}
 
@@ -95,7 +95,7 @@ The authority can suspend you from duty when or after opening the proceedings. T
 
 If the authority expects removal from service, it can also withhold up to 50 per cent of your monthly pay (section 38(2) BDG, section 38(2) DiszG). At federal level there are further cases, for example criminal proceedings that are likely to lead to loss of civil servant status (section 38(1) sentence 1 no. 2 BDG). If a federal authority itself orders removal from service, it must as a rule suspend you and withhold pay (section 38(1) sentence 2 and (2) sentence 2 BDG).
 
-At federal level, you can apply to the administrative court for a stay of the suspension and the withholding of pay. The court will grant it if there are serious doubts about their lawfulness (section 45 sentence 1, section 63(1) and (2) BDG).
+You can apply to the administrative court for a stay of the suspension and the withholding of pay. The court will grant it if there are serious doubts about their lawfulness (section 45 sentence 1, section 63(1) and (2) BDG; in Berlin these provisions apply in their 2020 version under section 41 DiszG).
 
 If the proceedings end without removal from service, withheld pay is in principle paid back. If they lead to removal, it is forfeited (section 40 BDG, section 40 DiszG).
 
@@ -111,7 +111,7 @@ After a final acquittal, a measure for the same facts is only possible by way of
 
 ## Duration and costs {m: Court deadline after six months, costs if discontinued}
 
-Disciplinary proceedings must be conducted swiftly (section 4 BDG, section 4 DiszG). If the authority has not concluded the proceedings within six months of opening them, you can, as a federal civil servant, apply to the administrative court to set a deadline for concluding them (section 62(1) BDG). The six-month period does not run while the proceedings are on hold because of criminal proceedings. The court only sets a deadline if it sees no sufficient reason for the delay (section 62(2) BDG).
+Disciplinary proceedings must be conducted swiftly (section 4 BDG, section 4 DiszG). If the authority has not concluded the proceedings within six months of opening them, you can apply to the administrative court to set a deadline for concluding them (section 62(1) BDG; in Berlin, section 62 BDG applies in its 2020 version under section 41 DiszG). The six-month period does not run while the proceedings are on hold because of criminal proceedings. The court only sets a deadline if it sees no sufficient reason for the delay (section 62(2) BDG).
 
 If the proceedings are discontinued, the employer bears the expenses. It then also reimburses your necessary costs, including your representative's fees (section 37(2) and (4) BDG, section 37(2) and (4) DiszG). If the proceedings are discontinued even though there was a breach of duty, you can be ordered to bear some or all of the expenses.
 

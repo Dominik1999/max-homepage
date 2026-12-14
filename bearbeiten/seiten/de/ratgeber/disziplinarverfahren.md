@@ -79,13 +79,13 @@ Eine Disziplinarverfügung ist nicht unbedingt das letzte Wort der Behörde. Hö
 
 ## Widerspruch und Klage {m: Bund: Widerspruch, Berlin: direkt Klage}
 
-**Bund.** Gegen eine Disziplinarverfügung müssen Sie zunächst Widerspruch einlegen (§ 41 Abs. 1 Satz 1 BDG). Das entfällt, wenn die oberste Dienstbehörde selbst entschieden hat, wie in der Regel bei Zurückstufung und Entfernung. Der Widerspruch ist innerhalb eines Monats nach Bekanntgabe einzulegen (§ 41 Abs. 2 BDG, § 70 Abs. 1 VwGO). Die Klage beim Verwaltungsgericht folgt innerhalb eines Monats nach Zustellung des Widerspruchsbescheids (§ 52 Satz 1 BDG, § 74 Abs. 1 VwGO). Ohne Widerspruchsverfahren läuft der Monat ab Bekanntgabe der Verfügung.
+**Bund.** Gegen eine Disziplinarverfügung müssen Sie zunächst Widerspruch einlegen (§ 41 Abs. 1 Satz 1 BDG). Das entfällt, wenn die oberste Dienstbehörde selbst entschieden hat. Der Widerspruch ist innerhalb eines Monats nach Bekanntgabe einzulegen (§ 41 Abs. 2 BDG, § 70 Abs. 1 VwGO). Die Klage beim Verwaltungsgericht folgt innerhalb eines Monats nach Zustellung des Widerspruchsbescheids (§ 52 Satz 1 BDG, § 74 Abs. 1 VwGO). Ohne Widerspruchsverfahren läuft der Monat ab Bekanntgabe der Verfügung.
 
 Im Widerspruchsbescheid darf die Verfügung nicht zu Ihrem Nachteil geändert werden (§ 42 Abs. 2 Satz 1 BDG). Die Befugnis zur Verschärfung nach § 35 Abs. 3 BDG bleibt davon allerdings unberührt.
 
-**Berlin.** Ein Widerspruchsverfahren findet nicht statt (§ 42 DiszG). Für das gerichtliche Verfahren gilt Teil 4 des BDG in einer älteren Fassung, Stand Juni 2020 (§ 41 DiszG). Gegen eine Disziplinarverfügung klagen Sie deshalb direkt beim Verwaltungsgericht. Notieren Sie die Frist aus der Rechtsbehelfsbelehrung der Verfügung sofort.
+**Berlin.** Ein Widerspruchsverfahren findet nicht statt (§ 42 DiszG). Für das gerichtliche Verfahren gilt Teil 4 des BDG in einer älteren Fassung, Stand Juni 2020 (§ 41 DiszG). Gegen eine Disziplinarverfügung klagen Sie deshalb direkt beim Verwaltungsgericht, innerhalb eines Monats nach Bekanntgabe (§ 52 Abs. 2 BDG in dieser älteren Fassung, § 74 Abs. 1 VwGO).
 
-Beim Bund beginnen die Fristen nur mit einer ordnungsgemäßen Rechtsbehelfsbelehrung. Fehlt sie oder ist sie falsch, gilt grundsätzlich eine Jahresfrist (§ 3 BDG, § 58 VwGO). Verlassen Sie sich nicht darauf und rechnen Sie mit einem Monat.
+**Bund und Berlin.** Die Fristen beginnen nur mit einer ordnungsgemäßen Rechtsbehelfsbelehrung. Fehlt sie oder ist sie falsch, gilt grundsätzlich eine Jahresfrist (§ 3 BDG, § 3 DiszG, § 58 VwGO). Verlassen Sie sich nicht darauf und rechnen Sie mit einem Monat.
 
 ## Vorläufige Dienstenthebung und Einbehaltung von Bezügen {m: Bis zu 50 Prozent der Bezüge}
 
@@ -93,7 +93,7 @@ Die Behörde kann Sie mit oder nach der Einleitung vorläufig des Dienstes enthe
 
 Erwartet die Behörde die Entfernung, kann sie zusätzlich bis zu 50 Prozent Ihrer monatlichen Bezüge einbehalten (§ 38 Abs. 2 BDG, § 38 Abs. 2 DiszG). Beim Bund kommen weitere Fälle hinzu, etwa ein Strafverfahren, das voraussichtlich zum Verlust der Beamtenrechte führt (§ 38 Abs. 1 Satz 1 Nr. 2 BDG). Spricht die Bundesbehörde die Entfernung selbst aus, muss sie Sie in der Regel vorläufig entheben und Bezüge einbehalten (§ 38 Abs. 1 Satz 2, Abs. 2 Satz 2 BDG).
 
-Beim Bund können Sie beim Verwaltungsgericht beantragen, Dienstenthebung und Einbehaltung auszusetzen. Das Gericht setzt sie aus, wenn ernstliche Zweifel an ihrer Rechtmäßigkeit bestehen (§ 45 Satz 1, § 63 Abs. 1 und 2 BDG).
+Sie können beim Verwaltungsgericht beantragen, Dienstenthebung und Einbehaltung auszusetzen. Das Gericht setzt sie aus, wenn ernstliche Zweifel an ihrer Rechtmäßigkeit bestehen (§ 45 Satz 1, § 63 Abs. 1 und 2 BDG; in Berlin gelten diese Vorschriften über § 41 DiszG in der Fassung von 2020).
 
 Endet das Verfahren ohne Entfernung, werden einbehaltene Bezüge grundsätzlich nachgezahlt. Führt es zur Entfernung, verfallen sie (§ 40 BDG, § 40 DiszG).
 
@@ -109,7 +109,7 @@ Nach einem rechtskräftigen Freispruch ist eine Maßnahme wegen desselben Sachve
 
 ## Dauer und Kosten {m: Fristsetzung nach sechs Monaten, Erstattung bei Einstellung}
 
-Disziplinarverfahren sind beschleunigt durchzuführen (§ 4 BDG, § 4 DiszG). Ist das behördliche Verfahren sechs Monate nach der Einleitung nicht abgeschlossen, können Sie als Bundesbeamt*in beim Verwaltungsgericht beantragen, eine Frist zum Abschluss zu setzen (§ 62 Abs. 1 BDG). Während einer Aussetzung wegen eines Strafverfahrens ist die Sechsmonatsfrist gehemmt. Das Gericht setzt eine Frist nur, wenn es keinen zureichenden Grund für die Verzögerung sieht (§ 62 Abs. 2 BDG).
+Disziplinarverfahren sind beschleunigt durchzuführen (§ 4 BDG, § 4 DiszG). Ist das behördliche Verfahren sechs Monate nach der Einleitung nicht abgeschlossen, können Sie beim Verwaltungsgericht beantragen, eine Frist zum Abschluss zu setzen (§ 62 Abs. 1 BDG; in Berlin gilt § 62 BDG über § 41 DiszG in der Fassung von 2020). Während einer Aussetzung wegen eines Strafverfahrens ist die Sechsmonatsfrist gehemmt. Das Gericht setzt eine Frist nur, wenn es keinen zureichenden Grund für die Verzögerung sieht (§ 62 Abs. 2 BDG).
 
 Wird das Verfahren eingestellt, trägt der Dienstherr die Auslagen. Er erstattet dann auch Ihre notwendigen Aufwendungen, einschließlich der Gebühren einer bevollmächtigten Person (§ 37 Abs. 2 und 4 BDG, § 37 Abs. 2 und 4 DiszG). Wird trotz eines Dienstvergehens eingestellt, können Ihnen die Auslagen ganz oder teilweise auferlegt werden.
 
