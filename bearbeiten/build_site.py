@@ -690,6 +690,17 @@ def toc_details(body):
                        '        <ul class="toc">%s</ul>\n      </details>' % (m.group(1), m.group(2)), body)
 
 
+def name_einzeilig(page_html):
+    """„Max Englhard“ steht nie auf zwei Zeilen: im sichtbaren Text (nicht in Attributen, <head>, <script>, <svg>)
+    in <span class="nobr"> gesetzt. Das verhindert auch die automatische Trennung „Engl-hard“."""
+    head, sep, body = page_html.partition("<body")
+    parts = re.split(r"(<script\b.*?</script>|<svg\b.*?</svg>|<option\b.*?</option>|<[^>]+>)", sep + body, flags=re.S)
+    for i, p in enumerate(parts):
+        if not p.startswith("<"):
+            parts[i] = re.sub(r"\bMax(?:\s|&nbsp;)+Englhard\b", '<span class="nobr">Max Englhard</span>', p)
+    return head + "".join(parts)
+
+
 def render(page):
     lang = page["lang"]
     ld = []
@@ -871,6 +882,7 @@ def main():
     for url, out in outputs.items():
         f = file_of(url)
         f.parent.mkdir(parents=True, exist_ok=True)
+        out = name_einzeilig(out)
         f.write_text(out, encoding="utf-8")
 
     # robots.txt + Sitemap (ohne Rechtsseiten: noindex)
