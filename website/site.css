@@ -946,7 +946,8 @@ h2 .hl { color: var(--hl-fg); background: var(--hl-bg); padding: 0 .06em; }
 .foot .brand-mark circle { stroke: var(--foot-accent); fill: none; }
 .foot .brand-mark text { fill: var(--foot-text); }
 .hero h1 .hl { padding: 0; margin: 0; }
-.acc, .fee-price { text-decoration: none; color: var(--coral); }
+.acc { text-decoration: none; color: var(--coral); }
+.fee-price { text-decoration: none; color: var(--ink); }   /* Preis: schwarz wegen des Kontrasts (WCAG 1.4.3) */
 h2 .acc { color: var(--coral); }
 
 /* =================================================================
