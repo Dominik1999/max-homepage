@@ -1993,9 +1993,10 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
    Bildschirmhöhe, damit der Startbereich den Bildschirm füllt (Max, 14.12.2026) */
 @media screen and (max-width: 767px) and (min-height: 501px) {
   .hero-portrait > .hero-grid { flex: 1; margin-block: 0; padding-top: 12px; align-content: space-evenly; }
-  .hero-photo { --ph: clamp(84px, calc(100svh - 560px), 180px); margin-block: 12px; }
+  .hero-photo { --ph: clamp(96px, calc(100svh - 520px), 200px); margin-block: 12px; }
   .hero-calm.hero-portrait h1 { font-size: clamp(2.125rem, min(11.8vw, 6svh), 3.5rem); }
-  .hero-portrait .hero-areas { order: 4; font-size: clamp(1.0625rem, 2.4svh, 1.25rem); line-height: 1.5; color: var(--ink); margin: 12px 0 0; text-wrap: pretty; }
+  .hero-portrait .hero-areas { order: 4; font-size: clamp(1.0625rem, 2.4svh, 1.25rem); line-height: 1.5; color: var(--ink); margin: 12px 0 0; text-wrap: pretty; min-height: 2lh; }   /* 2 Zeilen: DE und EN gleich hoch */
   .hero-portrait .hero-value { order: 5; margin: 8px 0 0; }
 }
+@media screen and (max-width: 374px) and (min-height: 501px) { .hero-portrait .hero-value { min-height: 2lh; } }
 @media screen and (pointer: coarse) and (max-height: 500px) { .hero-areas { margin-top: 16px; } }
