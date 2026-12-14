@@ -83,7 +83,7 @@ What applies in the first six months is explained in my guide on [dismissal duri
 
 The rules in this guide apply to you just as they do to anyone else working in Germany under a German employment contract. Three points are worth adding.
 
-First, you can send me the dismissal and any other German letter as it is; a photo or scan is fine. I explain in English what it says and work out the deadline with you. You and I correspond in English; letters to your employer's side and court filings are in German.
+First, you can send me the dismissal and any other German letter as it is; a photo or scan is fine. I explain in English what it says and work out the deadline with you. You and I correspond in English; I write to your employer's side in German, or in English if you prefer. Court filings are in German.
 
 Second, if your contract is in English or says that another country's law applies, send it to me anyway. I check which law applies in your case.
 
