@@ -4,7 +4,7 @@ beschreibung: Disciplinary proceedings opened against you? Right to silence, dea
 paar: artikel-disziplinarverfahren
 nav: ratgeber
 rubrik: Civil service
-kontakt_text: Briefly describe your matter and tell me the deadline given in your authority’s letter. Until we have spoken, it is best not to comment on the allegations. || The first consultation can also take place by video or phone. You will usually hear back within one working day.
+kontakt_text: Briefly describe your matter and tell me the deadline given in your authority’s letter. Until we have spoken, it is best not to comment on the allegations. || The first consultation can also take place by phone. You will usually hear back within one working day.
 kontakt_hinweis: The easiest way to send me your authority’s letter is by email.
 stand: 2026-12-14
 veroeffentlicht: 2026-12-06

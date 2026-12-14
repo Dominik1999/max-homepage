@@ -90,7 +90,7 @@
     "keypoints_fallback": "Das Wichtigste in Kürze",
     "contact_label": "Kontakt",
     "contact_h": "Erstgespräch anfragen",
-    "kontakt_text_standard": "Schildern Sie kurz Ihr Anliegen und nennen Sie jede Frist, die Sie kennen: bei einer Kündigung den Tag, an dem sie Ihnen zuging, bei einem Vertrag den Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 225&nbsp;€ inkl.&nbsp;USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen; es ist auch per Video oder Telefon möglich. Antwort erhalten Sie in der Regel innerhalb eines Arbeitstags, gern auch auf Englisch.",
+    "kontakt_text_standard": "Schildern Sie kurz Ihr Anliegen und nennen Sie jede Frist, die Sie kennen: bei einer Kündigung den Tag, an dem sie Ihnen zuging, bei einem Vertrag den Tag, bis zu dem Sie unterschreiben sollen. || Das Erstgespräch kostet 225&nbsp;€ inkl.&nbsp;USt. und wird voll angerechnet, wenn Sie mich danach in derselben Sache beauftragen; es ist auch telefonisch möglich. Antwort erhalten Sie in der Regel innerhalb eines Arbeitstags, gern auch auf Englisch.",
     "kontakt_hinweis_standard": "Verträge, Schreiben und andere Unterlagen schicken Sie mir am einfachsten per E-Mail, gern auch als Foto oder Scan.",
     "f_hp": "Bitte leer lassen",
     "f_name": "Name",
@@ -150,7 +150,7 @@
     "legal_title_suffix": " | 925law",
     "og_locale": "de_DE",
     "og_image": "/og-925law-de.png",
-    "og_image_alt": "925law: Wenn zwischen 9 und 5 etwas schiefläuft. Rechtsanwalt Max Englhard, Berlin",
+    "og_image_alt": "925law: Wenn bei Ihnen zwischen 9 und 5 etwas schiefläuft. Rechtsanwalt Max Englhard, Berlin",
     "foot_more_h": "Mehr",
     "foot_more": [
       [
@@ -264,7 +264,7 @@
     "keypoints_fallback": "Key points",
     "contact_label": "Contact",
     "contact_h": "Request a consultation",
-    "kontakt_text_standard": "Briefly describe your matter and mention any deadline you know of: after a dismissal, the date you received it; for a contract, the date by which you are expected to sign. || The first consultation costs €225 incl. VAT and is credited in full if you then instruct me in the same matter; it can also take place by video or phone. You will usually hear back within one working day, in English or German.",
+    "kontakt_text_standard": "Briefly describe your matter and mention any deadline you know of: after a dismissal, the date you received it; for a contract, the date by which you are expected to sign. || The first consultation costs €225 incl. VAT and is credited in full if you then instruct me in the same matter; it can also take place by phone. You will usually hear back within one working day, in English or German.",
     "kontakt_hinweis_standard": "You can send me contracts, letters and other documents by email; a photo or scan is fine.",
     "f_hp": "Please leave empty",
     "f_name": "Name",
@@ -324,7 +324,7 @@
     "legal_title_suffix": " | 925law",
     "og_locale": "en_GB",
     "og_image": "/og-925law-en.png",
-    "og_image_alt": "925law: When something goes wrong between 9 and 5. Max Englhard, lawyer in Berlin",
+    "og_image_alt": "925law: When something goes wrong in your 9 to 5. Max Englhard, lawyer in Berlin",
     "foot_more_h": "More",
     "foot_more": [
       [

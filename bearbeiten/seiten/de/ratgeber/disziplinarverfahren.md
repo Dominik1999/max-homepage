@@ -5,7 +5,7 @@ paar: artikel-disziplinarverfahren
 nav: ratgeber
 rubrik: Beamtenverhältnis
 kontakt_hinweis: Das Schreiben Ihrer Behörde schicken Sie mir am einfachsten per E-Mail.
-kontakt_text: Schildern Sie kurz Ihr Anliegen und nennen Sie die Frist aus dem Schreiben Ihrer Behörde. Bis wir gesprochen haben, äußern Sie sich besser nicht zur Sache. || Das Erstgespräch ist auch per Video oder Telefon möglich. Antwort erhalten Sie in der Regel innerhalb eines Arbeitstags.
+kontakt_text: Schildern Sie kurz Ihr Anliegen und nennen Sie die Frist aus dem Schreiben Ihrer Behörde. Bis wir gesprochen haben, äußern Sie sich besser nicht zur Sache. || Das Erstgespräch ist auch telefonisch möglich. Antwort erhalten Sie in der Regel innerhalb eines Arbeitstags.
 stand: 2026-12-14
 veroeffentlicht: 2026-12-06
 ---

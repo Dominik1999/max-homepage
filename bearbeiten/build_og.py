@@ -43,8 +43,8 @@ STAMP_TEXT = "925"
 
 KICKER_DE = "RECHTSANWALT MAX ENGLHARD · BERLIN"
 HEADLINE_DE = [
-    "Wenn zwischen *9* und *5*",
-    "etwas schiefläuft.",
+    "Wenn bei Ihnen zwischen",
+    "*9* und *5* etwas schiefläuft.",
 ]
 TAGLINE_DE = [
     "Wirtschafts-, Vertrags- und Arbeitsrecht für Unternehmen,",
@@ -54,7 +54,7 @@ TAGLINE_DE = [
 KICKER_EN = "MAX ENGLHARD · LAWYER IN BERLIN"
 HEADLINE_EN = [
     "When something goes",
-    "wrong between *9* and *5*.",
+    "wrong in your *9* to *5*.",
 ]
 TAGLINE_EN = [
     "Business, contract and employment law for companies,",
