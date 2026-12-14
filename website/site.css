@@ -1870,7 +1870,7 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
       Am Desktop lädt <picture> statt des Porträts nur das 2-KB-Favicon und blendet es aus.
    3. Block Über mich: Porträt mobil ausgeblendet (steht schon im Hero).
    ================================================================= */
-.hero-photo, .hero-cue-row { display: none; }
+.hero-photo { display: none; }
 @media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
   .area-hero .hero-actions { display: none; }
 
@@ -1894,12 +1894,6 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
     border: 1.5px solid var(--coral); pointer-events: none;
   }
   .hero-photo img { display: block; width: 100%; height: auto; }
-  .hero-cue-row { display: block; }
-  .hero-cue {
-    display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
-    font-size: .875rem; line-height: 1.4; color: var(--muted); text-decoration: none;
-  }
-  .hero-cue::after { content: "↓"; font-size: 1rem; line-height: 1; color: var(--accent-text); }
 
   .about-short-photo { display: none; }
 }
@@ -1992,6 +1986,12 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 /* Nur mobil, Startseite: Beratungszeile unter der Überschrift; Foto, Überschrift und Abstände wachsen mit der
    Bildschirmhöhe, damit der Startbereich den Bildschirm füllt (Max, 14.12.2026) */
 @media screen and (max-width: 767px) and (min-height: 501px) {
+  /* Höhe = großer Viewport (lvh): auch bei eingeklappten Browserleisten ist vom nächsten Abschnitt nichts zu sehen.
+     Der Inhalt bleibt im kleinen Viewport (svh), also über der Safari-Leiste. */
+  .hero-calm.hero-portrait {
+    min-height: calc(100vh - var(--head-h)); min-height: calc(100lvh - var(--head-h));
+    padding-bottom: 24px; padding-bottom: calc(24px + 100lvh - 100svh);
+  }
   .hero-portrait > .hero-grid { flex: 1; margin-block: 0; padding-top: 12px; align-content: space-evenly; }
   .hero-photo { --ph: clamp(96px, calc(100svh - 520px), 200px); margin-block: 12px; }
   .hero-calm.hero-portrait h1 { font-size: clamp(2.125rem, min(11.8vw, 6svh), 3.5rem); }
