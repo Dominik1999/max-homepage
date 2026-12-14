@@ -4,7 +4,7 @@ beschreibung: Abfindung nach Kündigung? Anspruchsgrundlagen, § 1a KSchG, Faust
 paar: artikel-abfindung
 nav: ratgeber
 rubrik: Arbeitsverhältnis
-stand: 2026-12-06
+stand: 2026-12-13
 veroeffentlicht: 2026-12-06
 ---
 # Abfindung: Wann sie Ihnen zusteht und wie sie verhandelt wird

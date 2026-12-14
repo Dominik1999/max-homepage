@@ -88,6 +88,7 @@ def nb(text):
         t = re.sub(r"(§§?) ", r"\1&nbsp;", t)
         t = re.sub(r"\b(Abs\.|Art\.|S\.|Nr\.|lit\.) ", r"\1&nbsp;", t)
         t = re.sub(r"\b([Ss]ections?) (?=\d)", r"\1&nbsp;", t)
+        t = re.sub(r"\b(Satz|Sätze|sentence|nos?\.) (?=\d)", r"\1&nbsp;", t)
         t = re.sub(r"(\d) %", r"\1&nbsp;%", t)
         t = re.sub(r"\bSGB ([IVX]+)\b", r"SGB&nbsp;\1", t)
         t = re.sub(r"(\d[a-z]?\)?) (%s)\b" % LAW_ACTS, r"\1&nbsp;\2", t)   # „§ 4 KSchG“, „(2) KSchG“

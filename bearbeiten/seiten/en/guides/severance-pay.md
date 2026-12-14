@@ -4,7 +4,7 @@ beschreibung: Severance after dismissal? Legal bases, section 1a KSchG, the rule
 paar: artikel-abfindung
 nav: ratgeber
 rubrik: Employment
-stand: 2026-12-06
+stand: 2026-12-13
 veroeffentlicht: 2026-12-06
 ---
 # Severance pay: when you are owed it and how to negotiate it

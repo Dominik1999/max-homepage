@@ -4,7 +4,7 @@ beschreibung: Kündigung im Briefkasten? Drei Wochen Klagefrist, Meldung bei der
 paar: artikel-kuendigung
 nav: ratgeber
 rubrik: Arbeitsverhältnis
-stand: 2026-12-01
+stand: 2026-12-13
 ---
 # Kündigung erhalten: Was Sie in den ersten Tagen tun sollten
 

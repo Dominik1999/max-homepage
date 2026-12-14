@@ -4,7 +4,7 @@ beschreibung: Aufhebungsvertrag angeboten? Kein gesetzliches Widerrufsrecht, Spe
 paar: artikel-aufhebungsvertrag
 nav: ratgeber
 rubrik: Arbeitsverhältnis
-stand: 2026-12-01
+stand: 2026-12-13
 ---
 # Aufhebungsvertrag: Worauf Sie vor der Unterschrift achten sollten
 

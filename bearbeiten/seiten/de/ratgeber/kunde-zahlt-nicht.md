@@ -4,7 +4,7 @@ beschreibung: Rechnung offen? Wann Verzug eintritt, welche Zinsen und 40-Euro-Pa
 paar: artikel-zahlung
 nav: ratgeber
 rubrik: Geschäftsleben
-stand: 2026-12-01
+stand: 2026-12-13
 ---
 # Offene Rechnung: Ihre Schritte von der Mahnung bis zum Gericht
 

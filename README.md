@@ -160,9 +160,8 @@ Apache die Anmeldung vor der HTTPS-Weiterleitung prüft. Ein `<If "%{HTTPS} == '
 Apache 2.4 nach den `<FilesMatch>`-Regeln ausgewertet und deren Sperren (z. B. `.json`, `.htpasswd`) für
 angemeldete Nutzer aufheben; ohne Test auf dem Server deshalb nicht eingebaut. Betrifft nur die Zeit bis zum Livegang.
 
-Auf dem Server liegen noch Dateien der alten Fassung, die nicht mehr verwendet werden (das Skript löscht nichts):
-`legal.css`, `portrait.webp`, `og-image.png`, `og-image-en.png` sowie der Ordner `entwuerfe/` (Entwürfe, hinter dem
-Passwort). Vor dem Livegang von Hand löschen.
+Die Dateien der alten Fassung (`legal.css`, `portrait.webp`, `og-image*.png`, `entwuerfe/`) sind auf dem Server gelöscht
+(geprüft am 14.12.2026 mit `--list`).
 
 ## Vor dem Livegang
 

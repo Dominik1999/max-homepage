@@ -4,7 +4,7 @@ beschreibung: Kundenvertrag auf dem Tisch? Haftung, Zahlungsziel, Nutzungsrechte
 paar: artikel-freelancer
 nav: ratgeber
 rubrik: Geschäftsleben
-stand: 2026-12-01
+stand: 2026-12-14
 ---
 # Freelancer-Vertrag prüfen: Die Klauseln, auf die es ankommt
 
@@ -33,7 +33,7 @@ Als Auftraggeber*in achten Sie umgekehrt darauf, dass die Begrenzung zu dem Risi
 
 ## Zahlungsziel
 
-Ein vereinbartes Zahlungsziel von mehr als 60 Tagen nach Erhalt der Leistung (oder, wenn die Rechnung erst danach zugeht, nach ihrem Zugang) ist nur unter zwei Voraussetzungen wirksam. Es muss ausdrücklich getroffen worden sein und darf für Sie als Freelancer*in nicht grob unbillig sein (§ 271a Abs. 1 BGB). Bei öffentlichen Auftraggebern sind mehr als 30 Tage nur ausnahmsweise wirksam, mehr als 60 Tage nie (§ 271a Abs. 2 BGB). Für Abschlagszahlungen und gegenüber Verbraucher*innen gelten diese Regeln nicht (§ 271a Abs. 5 BGB).
+Ein vereinbartes Zahlungsziel von mehr als 60 Tagen nach Erhalt der Leistung (oder, wenn die Rechnung erst danach zugeht, nach ihrem Zugang) ist nur unter zwei Voraussetzungen wirksam. Es muss ausdrücklich vereinbart worden sein und darf für Sie als Freelancer*in nicht grob unbillig sein (§ 271a Abs. 1 BGB). Bei öffentlichen Auftraggebern sind mehr als 30 Tage nur ausnahmsweise wirksam, mehr als 60 Tage nie (§ 271a Abs. 2 BGB). Für Abschlagszahlungen und gegenüber Verbraucher*innen gelten diese Regeln nicht (§ 271a Abs. 5 BGB).
 
 Steht das Zahlungsziel in den AGB der Auftraggeberseite und ist diese kein*e Verbraucher*in, ist eine Frist von mehr als 30 Tagen im Zweifel unangemessen lang (§ 308 Nr. 1a BGB). Dasselbe gilt für eine Prüf- oder Abnahmefrist von mehr als 15 Tagen (§ 308 Nr. 1b BGB). Beide Regeln gelten auch gegenüber Unternehmer*innen (§ 310 Abs. 1 Satz 1 BGB nimmt Nr. 1a und 1b nicht aus).
 

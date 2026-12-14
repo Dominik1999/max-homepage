@@ -4,7 +4,7 @@ beschreibung: Probation (Probezeit) in Germany: two weeks' notice, why the three
 paar: artikel-probezeit
 nav: ratgeber
 rubrik: Employment
-stand: 2026-12-08
+stand: 2026-12-13
 veroeffentlicht: 2026-12-08
 ---
 # Dismissed during probation: what still protects you

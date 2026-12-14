@@ -4,7 +4,7 @@ beschreibung: Received notice of dismissal? Three weeks to file a claim, registe
 paar: artikel-kuendigung
 nav: ratgeber
 rubrik: Employment
-stand: 2026-12-01
+stand: 2026-12-14
 ---
 # You've been dismissed: what to do in the first days
 

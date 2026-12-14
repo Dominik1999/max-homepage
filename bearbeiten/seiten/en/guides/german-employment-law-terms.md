@@ -3,7 +3,7 @@ titel: German employment law terms, explained in English | 925law
 beschreibung: Kündigung, Probezeit, Abfindung, Aufhebungsvertrag: the German employment law terms you will come across, explained in English, with key deadlines.
 nav: ratgeber
 rubrik: Employment
-stand: 2026-12-08
+stand: 2026-12-14
 veroeffentlicht: 2026-12-08
 ---
 # German employment law terms, explained in English

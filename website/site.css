@@ -964,6 +964,8 @@ h2 .acc { color: var(--coral); }
 .services-plain p { color: var(--ink-2); max-width: 44em; }
 .services-plain strong { color: var(--ink); font-weight: 600; }
 @media (min-width: 768px) { .services-plain li { grid-template-columns: 1fr; } }
+/* Leistungsliste mit zwei Absätzen je Punkt: auch der zweite steht in der Textspalte */
+@media (min-width: 768px) { .services:not(.services-plain) li > p + p { grid-column: 2; margin-top: -16px; } }
 
 /* Typische Situationen als Einzeiler */
 .case .case-line { font-family: var(--display); font-weight: 500; font-size: clamp(1.125rem, 1.05rem + .35vw, 1.3125rem); line-height: 1.35; letter-spacing: -0.012em; color: var(--ink); }
@@ -1982,3 +1984,6 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
 /* 900–1199 px: Steckbrief oben bündig statt mittig, weil sein Text in DE und EN unterschiedlich umbricht
    (ab 1200 px sind beide gleich hoch und bleiben mittig) */
 @media (min-width: 900px) and (max-width: 1199px) { .hero-calm .certificate { align-self: start; } }
+
+/* Mobil: Pfeil bleibt beim letzten Wort */
+@media (max-width: 767px) { .more::after { display: inline; content: "\00a0→"; margin-left: 2px; } }

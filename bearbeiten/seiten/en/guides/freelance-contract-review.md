@@ -4,7 +4,7 @@ beschreibung: Received a contract from a client? Liability, payment terms, right
 paar: artikel-freelancer
 nav: ratgeber
 rubrik: Business
-stand: 2026-12-01
+stand: 2026-12-14
 ---
 # Freelance contract review: the clauses that matter
 
@@ -37,7 +37,7 @@ An agreed payment term of more than 60 days after receipt of the work (or, if th
 
 If the payment term is in the standard terms of a client who is not a consumer, a period of more than 30 days is presumed to be unreasonably long (section 308 no. 1a BGB). The same applies to a review or acceptance period of more than 15 days (section 308 no. 1b BGB). Both rules also apply between businesses (section 310(1) sentence 1 BGB does not exclude nos. 1a and 1b).
 
-Also look out for interim payments on longer projects and for when work is deemed accepted. What applies if the client still does not pay is described in the guide [Client won't pay](/guides/unpaid-invoice.html).
+Also look out for interim payments on longer projects and for when work is deemed accepted. What applies if the client still does not pay is described in the guide [Unpaid invoice](/guides/unpaid-invoice.html).
 
 ## Rights of use
 

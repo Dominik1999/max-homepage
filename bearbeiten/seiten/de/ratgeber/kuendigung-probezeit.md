@@ -4,7 +4,7 @@ beschreibung: Kündigung in der Probezeit: zwei Wochen Frist, warum die Klagefri
 paar: artikel-probezeit
 nav: ratgeber
 rubrik: Arbeitsverhältnis
-stand: 2026-12-08
+stand: 2026-12-13
 veroeffentlicht: 2026-12-08
 ---
 # Kündigung in der Probezeit: Was Sie trotzdem schützt

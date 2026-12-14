@@ -4,7 +4,7 @@ beschreibung: Invoice unpaid? When default begins, the interest and €40 flat f
 paar: artikel-zahlung
 nav: ratgeber
 rubrik: Business
-stand: 2026-12-01
+stand: 2026-12-13
 ---
 # Unpaid invoice: your steps from reminder to enforceable court order
 

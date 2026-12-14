@@ -4,7 +4,7 @@ beschreibung: Offered a termination agreement (Aufhebungsvertrag)? No statutory 
 paar: artikel-aufhebungsvertrag
 nav: ratgeber
 rubrik: Employment
-stand: 2026-12-01
+stand: 2026-12-13
 ---
 # Termination agreement: what to check before you sign it
 

@@ -114,7 +114,8 @@
     var fields = form.querySelectorAll('input[required]:not([type=checkbox]), textarea[required]');
     var consent = form.querySelector('input[name=consent]');
     var check = function (el) {
-      var ok = el.checkValidity();
+      // Adressen ohne Endung (a@b) lässt der Browser durch, kontakt.php lehnt sie ab
+      var ok = el.checkValidity() && (el.type !== 'email' || /\.[^.\s@]+$/.test(el.value.trim()));
       var wrap = el.closest('.field');
       var err = wrap && wrap.querySelector('.field-err');
       if (wrap) wrap.classList.toggle('is-invalid', !ok);
