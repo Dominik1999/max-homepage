@@ -1872,7 +1872,7 @@ h1, h2, h3 { overflow-wrap: normal; hyphens: manual; -webkit-hyphens: manual; }
    ================================================================= */
 .hero-photo { display: none; }
 @media screen and (max-width: 767px), screen and (pointer: coarse) and (max-height: 500px) {
-  .area-hero .hero-actions { display: none; }
+  .area-hero:not(.notfound) .hero-actions { display: none; }   /* 404: Knöpfe zur Startseite bleiben */
 
   .hero-calm.hero-portrait {
     min-height: calc(100vh - var(--head-h));
